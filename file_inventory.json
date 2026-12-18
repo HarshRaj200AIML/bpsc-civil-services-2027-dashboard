@@ -6990,5 +6990,1301 @@
     "size": 46,
     "category": "Daily Study Trackers",
     "type": "CSV"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/02_MASTER_DATABASE__FLAGGED_QUESTIONS.pdf",
+    "name": "02_MASTER_DATABASE__FLAGGED_QUESTIONS.pdf",
+    "ext": ".pdf",
+    "size": 31515,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/02_MASTER_DATABASE__MASTER_PRELIMS_PYQ_DATABASE.pdf",
+    "name": "02_MASTER_DATABASE__MASTER_PRELIMS_PYQ_DATABASE.pdf",
+    "ext": ".pdf",
+    "size": 1399914,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/02_MASTER_DATABASE__OCR_CORRECTIONS_LOG.pdf",
+    "name": "02_MASTER_DATABASE__OCR_CORRECTIONS_LOG.pdf",
+    "ext": ".pdf",
+    "size": 564204,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/02_MASTER_DATABASE__OFFICIAL_ANSWER_KEY_AUDIT.pdf",
+    "name": "02_MASTER_DATABASE__OFFICIAL_ANSWER_KEY_AUDIT.pdf",
+    "ext": ".pdf",
+    "size": 64438,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/02_MASTER_DATABASE__QUESTION_ID_MAPPING.pdf",
+    "name": "02_MASTER_DATABASE__QUESTION_ID_MAPPING.pdf",
+    "ext": ".pdf",
+    "size": 460831,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/02_MASTER_DATABASE__SYLLABUS_MASTER.pdf",
+    "name": "02_MASTER_DATABASE__SYLLABUS_MASTER.pdf",
+    "ext": ".pdf",
+    "size": 26532,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/02_MASTER_DATABASE__VERIFICATION_REGISTER.pdf",
+    "name": "02_MASTER_DATABASE__VERIFICATION_REGISTER.pdf",
+    "ext": ".pdf",
+    "size": 23822,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/06_BIHAR_SPECIAL__BIH_Bihar_Special.pdf",
+    "name": "06_BIHAR_SPECIAL__BIH_Bihar_Special.pdf",
+    "ext": ".pdf",
+    "size": 41648,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/07_TREND_ANALYSIS__PAPER_WISE_QUESTION_COUNTS.pdf",
+    "name": "07_TREND_ANALYSIS__PAPER_WISE_QUESTION_COUNTS.pdf",
+    "ext": ".pdf",
+    "size": 23253,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/07_TREND_ANALYSIS__REPEATED_QUESTIONS_CONCEPTUAL.pdf",
+    "name": "07_TREND_ANALYSIS__REPEATED_QUESTIONS_CONCEPTUAL.pdf",
+    "ext": ".pdf",
+    "size": 23481,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/07_TREND_ANALYSIS__REPEATED_QUESTIONS_EXACT.pdf",
+    "name": "07_TREND_ANALYSIS__REPEATED_QUESTIONS_EXACT.pdf",
+    "ext": ".pdf",
+    "size": 2079,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/07_TREND_ANALYSIS__SUBJECT_FREQUENCY_OCR.pdf",
+    "name": "07_TREND_ANALYSIS__SUBJECT_FREQUENCY_OCR.pdf",
+    "ext": ".pdf",
+    "size": 26856,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/08_PREDICTION_AND_PRACTICE__csv__BIH_Bihar_Special.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__BIH_Bihar_Special.pdf",
+    "ext": ".pdf",
+    "size": 109774,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/08_PREDICTION_AND_PRACTICE__csv__BPSC_2027_ALL_PRACTICE_QUESTIONS.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__BPSC_2027_ALL_PRACTICE_QUESTIONS.pdf",
+    "ext": ".pdf",
+    "size": 586258,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/08_PREDICTION_AND_PRACTICE__csv__ECO_Indian_Economy.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__ECO_Indian_Economy.pdf",
+    "ext": ".pdf",
+    "size": 112945,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/08_PREDICTION_AND_PRACTICE__csv__GEO_Geography_and_Environment.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__GEO_Geography_and_Environment.pdf",
+    "ext": ".pdf",
+    "size": 107585,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/08_PREDICTION_AND_PRACTICE__csv__GMA_General_Mental_Ability.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__GMA_General_Mental_Ability.pdf",
+    "ext": ".pdf",
+    "size": 99875,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/08_PREDICTION_AND_PRACTICE__csv__HIS_Indian_History.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__HIS_Indian_History.pdf",
+    "ext": ".pdf",
+    "size": 110986,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/08_PREDICTION_AND_PRACTICE__csv__POL_Indian_Polity.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__POL_Indian_Polity.pdf",
+    "ext": ".pdf",
+    "size": 110792,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/08_PREDICTION_AND_PRACTICE__csv__SCI_Science_and_Technology.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__SCI_Science_and_Technology.pdf",
+    "ext": ".pdf",
+    "size": 105042,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/08_PREDICTION_AND_PRACTICE__csv__TOP_1000_IMPORTANT_QUESTIONS.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__TOP_1000_IMPORTANT_QUESTIONS.pdf",
+    "ext": ".pdf",
+    "size": 455252,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/08_PREDICTION_AND_PRACTICE__csv__TOP_500_IMPORTANT_QUESTIONS.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__TOP_500_IMPORTANT_QUESTIONS.pdf",
+    "ext": ".pdf",
+    "size": 238070,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/10_MAINS_QUESTION_BANK__MAINS_QUESTION_BANK_OCR.pdf",
+    "name": "10_MAINS_QUESTION_BANK__MAINS_QUESTION_BANK_OCR.pdf",
+    "ext": ".pdf",
+    "size": 103088,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/13_OFFICIAL_SOURCES__MISSING_DOCUMENTS.pdf",
+    "name": "13_OFFICIAL_SOURCES__MISSING_DOCUMENTS.pdf",
+    "ext": ".pdf",
+    "size": 24066,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/13_OFFICIAL_SOURCES__OFFICIAL_SOURCE_REGISTER.pdf",
+    "name": "13_OFFICIAL_SOURCES__OFFICIAL_SOURCE_REGISTER.pdf",
+    "ext": ".pdf",
+    "size": 29199,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__DB_VALIDATION_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__DB_VALIDATION_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 24901,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__DISPUTED_QUESTIONS_EVIDENCE.pdf",
+    "name": "14_QUALITY_REPORTS__DISPUTED_QUESTIONS_EVIDENCE.pdf",
+    "ext": ".pdf",
+    "size": 24152,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__EXCEL_TESTING_CHECKLIST.pdf",
+    "name": "14_QUALITY_REPORTS__EXCEL_TESTING_CHECKLIST.pdf",
+    "ext": ".pdf",
+    "size": 24057,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__FINAL_ACCURACY_AUDIT.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_ACCURACY_AUDIT.pdf",
+    "ext": ".pdf",
+    "size": 40592,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__FINAL_ALL_PENDING_TASKS.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_ALL_PENDING_TASKS.pdf",
+    "ext": ".pdf",
+    "size": 24388,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__FINAL_CORRECTION_LOG.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_CORRECTION_LOG.pdf",
+    "ext": ".pdf",
+    "size": 564215,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__FINAL_CORRECTION_LOG_V2.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_CORRECTION_LOG_V2.pdf",
+    "ext": ".pdf",
+    "size": 564222,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__FINAL_DATABASE_RECONCILIATION.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_DATABASE_RECONCILIATION.pdf",
+    "ext": ".pdf",
+    "size": 23381,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__FINAL_EXCEL_AUDIT_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_EXCEL_AUDIT_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 23298,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__FINAL_FILE_INVENTORY.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_FILE_INVENTORY.pdf",
+    "ext": ".pdf",
+    "size": 100370,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__FINAL_HUMAN_ATTENTION_RESOLUTION_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_HUMAN_ATTENTION_RESOLUTION_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 204965,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__FINAL_PDF_PAGE_AUDIT.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_PDF_PAGE_AUDIT.pdf",
+    "ext": ".pdf",
+    "size": 36000,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__FINAL_PHASE_2_BASELINE_AUDIT.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_PHASE_2_BASELINE_AUDIT.pdf",
+    "ext": ".pdf",
+    "size": 23397,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__FINAL_QA_AUDIT.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_QA_AUDIT.pdf",
+    "ext": ".pdf",
+    "size": 25756,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__FINAL_REVIEW_AUDIT.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_REVIEW_AUDIT.pdf",
+    "ext": ".pdf",
+    "size": 45383,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__FINAL_SOURCE_VERIFICATION_PHASE_3.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_SOURCE_VERIFICATION_PHASE_3.pdf",
+    "ext": ".pdf",
+    "size": 228162,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__FINAL_UNRESOLVED_RECORDS.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_UNRESOLVED_RECORDS.pdf",
+    "ext": ".pdf",
+    "size": 171429,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__FINAL_UNRESOLVED_RECORDS_V2.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_UNRESOLVED_RECORDS_V2.pdf",
+    "ext": ".pdf",
+    "size": 171435,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__HUMAN_ATTENTION_RESOLUTION_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__HUMAN_ATTENTION_RESOLUTION_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 200800,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__MAINS_ANSWER_QUALITY_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__MAINS_ANSWER_QUALITY_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 40914,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__MOCK_SECTIONAL_REVIEW.pdf",
+    "name": "14_QUALITY_REPORTS__MOCK_SECTIONAL_REVIEW.pdf",
+    "ext": ".pdf",
+    "size": 30764,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__MOCK_VALIDATION_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__MOCK_VALIDATION_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 25490,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__OCR_REVIEW_BATCH_1_RESULTS.pdf",
+    "name": "14_QUALITY_REPORTS__OCR_REVIEW_BATCH_1_RESULTS.pdf",
+    "ext": ".pdf",
+    "size": 29316,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__OCR_REVIEW_CORRECTED_RECORDS.pdf",
+    "name": "14_QUALITY_REPORTS__OCR_REVIEW_CORRECTED_RECORDS.pdf",
+    "ext": ".pdf",
+    "size": 25634,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__OCR_REVIEW_HUMAN_ATTENTION.pdf",
+    "name": "14_QUALITY_REPORTS__OCR_REVIEW_HUMAN_ATTENTION.pdf",
+    "ext": ".pdf",
+    "size": 159578,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__OCR_REVIEW_QUEUE.pdf",
+    "name": "14_QUALITY_REPORTS__OCR_REVIEW_QUEUE.pdf",
+    "ext": ".pdf",
+    "size": 394222,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__OCR_REVIEW_RECONCILIATION_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__OCR_REVIEW_RECONCILIATION_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 188456,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__OCR_VERIFICATION_BATCH_1.pdf",
+    "name": "14_QUALITY_REPORTS__OCR_VERIFICATION_BATCH_1.pdf",
+    "ext": ".pdf",
+    "size": 32293,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__OFFICIAL_ANSWER_KEY_AUDIT.pdf",
+    "name": "14_QUALITY_REPORTS__OFFICIAL_ANSWER_KEY_AUDIT.pdf",
+    "ext": ".pdf",
+    "size": 64439,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__PDF_PAGE_AUDIT.pdf",
+    "name": "14_QUALITY_REPORTS__PDF_PAGE_AUDIT.pdf",
+    "ext": ".pdf",
+    "size": 35981,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__PHASE3_BASELINE_AUDIT.pdf",
+    "name": "14_QUALITY_REPORTS__PHASE3_BASELINE_AUDIT.pdf",
+    "ext": ".pdf",
+    "size": 23280,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__PHASE3_FINAL_DATABASE_RECONCILIATION.pdf",
+    "name": "14_QUALITY_REPORTS__PHASE3_FINAL_DATABASE_RECONCILIATION.pdf",
+    "ext": ".pdf",
+    "size": 23069,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__PHASE3_PAGE_MAPPING_RESOLUTION.pdf",
+    "name": "14_QUALITY_REPORTS__PHASE3_PAGE_MAPPING_RESOLUTION.pdf",
+    "ext": ".pdf",
+    "size": 199997,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__PHASE4_DATABASE_RECONCILIATION.pdf",
+    "name": "14_QUALITY_REPORTS__PHASE4_DATABASE_RECONCILIATION.pdf",
+    "ext": ".pdf",
+    "size": 23527,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__PHASE4_FRAGMENT_RESOLUTION.pdf",
+    "name": "14_QUALITY_REPORTS__PHASE4_FRAGMENT_RESOLUTION.pdf",
+    "ext": ".pdf",
+    "size": 45429,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__PHASE4_PAGE_IMAGE_INDEX.pdf",
+    "name": "14_QUALITY_REPORTS__PHASE4_PAGE_IMAGE_INDEX.pdf",
+    "ext": ".pdf",
+    "size": 75144,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__PHASE4_PAGE_MAPPING_AUDIT.pdf",
+    "name": "14_QUALITY_REPORTS__PHASE4_PAGE_MAPPING_AUDIT.pdf",
+    "ext": ".pdf",
+    "size": 147290,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__PHASE4_UNRESOLVED_RECORDS.pdf",
+    "name": "14_QUALITY_REPORTS__PHASE4_UNRESOLVED_RECORDS.pdf",
+    "ext": ".pdf",
+    "size": 171431,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__PHASE4_VISUAL_VERIFICATION.pdf",
+    "name": "14_QUALITY_REPORTS__PHASE4_VISUAL_VERIFICATION.pdf",
+    "ext": ".pdf",
+    "size": 198706,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__PREDICTION_PRACTICE_AUDIT.pdf",
+    "name": "14_QUALITY_REPORTS__PREDICTION_PRACTICE_AUDIT.pdf",
+    "ext": ".pdf",
+    "size": 23710,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__SOURCE_VERIFICATION_SUMMARY.pdf",
+    "name": "14_QUALITY_REPORTS__SOURCE_VERIFICATION_SUMMARY.pdf",
+    "ext": ".pdf",
+    "size": 23314,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__SYLLABUS_COVERAGE_MATRIX.pdf",
+    "name": "14_QUALITY_REPORTS__SYLLABUS_COVERAGE_MATRIX.pdf",
+    "ext": ".pdf",
+    "size": 29063,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__VERIFIED_STATUS_REGRESSION_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__VERIFIED_STATUS_REGRESSION_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 140570,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__VISUAL_PDF_REVIEW_CHECKLIST.pdf",
+    "name": "14_QUALITY_REPORTS__VISUAL_PDF_REVIEW_CHECKLIST.pdf",
+    "ext": ".pdf",
+    "size": 30335,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/14_QUALITY_REPORTS__WEEKLY_MOCK_ANALYSIS_TEMPLATE.pdf",
+    "name": "14_QUALITY_REPORTS__WEEKLY_MOCK_ANALYSIS_TEMPLATE.pdf",
+    "ext": ".pdf",
+    "size": 2292,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/BPSC_MOCK_PERFORMANCE_ANALYSIS.pdf",
+    "name": "BPSC_MOCK_PERFORMANCE_ANALYSIS.pdf",
+    "ext": ".pdf",
+    "size": 26367,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/BPSC_PRELIMS_STUDY_TRACKER.pdf",
+    "name": "BPSC_PRELIMS_STUDY_TRACKER.pdf",
+    "ext": ".pdf",
+    "size": 28441,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/CURRENT_PROJECT_AUDIT.pdf",
+    "name": "CURRENT_PROJECT_AUDIT.pdf",
+    "ext": ".pdf",
+    "size": 24080,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/DAILY_STUDY_TRACKER.pdf",
+    "name": "DAILY_STUDY_TRACKER.pdf",
+    "ext": ".pdf",
+    "size": 2075,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/FINAL_PDF_BOOKS__PDF_INVENTORY.pdf",
+    "name": "FINAL_PDF_BOOKS__PDF_INVENTORY.pdf",
+    "ext": ".pdf",
+    "size": 51998,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/MAINS_ANSWER_WRITING_TRACKER.pdf",
+    "name": "MAINS_ANSWER_WRITING_TRACKER.pdf",
+    "ext": ".pdf",
+    "size": 2151,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/MCQ_PERFORMANCE_TRACKER.pdf",
+    "name": "MCQ_PERFORMANCE_TRACKER.pdf",
+    "ext": ".pdf",
+    "size": 2088,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/MOCK_PERFORMANCE_TRACKER.pdf",
+    "name": "MOCK_PERFORMANCE_TRACKER.pdf",
+    "ext": ".pdf",
+    "size": 2254,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/MONTHLY_TARGET_TRACKER.pdf",
+    "name": "MONTHLY_TARGET_TRACKER.pdf",
+    "ext": ".pdf",
+    "size": 1971,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/PRELIMS_MAINS_INTEGRATION_MATRIX.pdf",
+    "name": "PRELIMS_MAINS_INTEGRATION_MATRIX.pdf",
+    "ext": ".pdf",
+    "size": 23391,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/SUBJECT_WISE_PROGRESS.pdf",
+    "name": "SUBJECT_WISE_PROGRESS.pdf",
+    "ext": ".pdf",
+    "size": 2029,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/WEAK_TOPIC_TRACKER.pdf",
+    "name": "WEAK_TOPIC_TRACKER.pdf",
+    "ext": ".pdf",
+    "size": 1993,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/WEEKLY_REVISION_TRACKER.pdf",
+    "name": "WEEKLY_REVISION_TRACKER.pdf",
+    "ext": ".pdf",
+    "size": 2021,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/16_EXCEL_DASHBOARD__BPSC_2027_MASTER_TRACKER.pdf",
+    "name": "16_EXCEL_DASHBOARD__BPSC_2027_MASTER_TRACKER.pdf",
+    "ext": ".pdf",
+    "size": 1809329,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/90_DAY_PROGRESS_DASHBOARD.pdf",
+    "name": "90_DAY_PROGRESS_DASHBOARD.pdf",
+    "ext": ".pdf",
+    "size": 27621,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_SPREADSHEETS_PDF/BPSC_2027_PROJECT_PROGRESS.pdf",
+    "name": "BPSC_2027_PROJECT_PROGRESS.pdf",
+    "ext": ".pdf",
+    "size": 25991,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__69th_CCE_Prelims_GS_raw_text_layer.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__69th_CCE_Prelims_GS_raw_text_layer.pdf",
+    "ext": ".pdf",
+    "size": 108459,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__66th_CCE_Prelims_GS_OCR.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__66th_CCE_Prelims_GS_OCR.pdf",
+    "ext": ".pdf",
+    "size": 96028,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__67th_CCE_Prelims_GS_OCR.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__67th_CCE_Prelims_GS_OCR.pdf",
+    "ext": ".pdf",
+    "size": 96734,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__67th_CCE_Prelims_RE_EXAM_GS_OCR.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__67th_CCE_Prelims_RE_EXAM_GS_OCR.pdf",
+    "ext": ".pdf",
+    "size": 104408,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__68th_CCE_Prelims_GS_OCR.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__68th_CCE_Prelims_GS_OCR.pdf",
+    "ext": ".pdf",
+    "size": 106266,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__69th_CCE_Prelims_GS_OCR.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__69th_CCE_Prelims_GS_OCR.pdf",
+    "ext": ".pdf",
+    "size": 114083,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__70th_CCE_Prelims_04_01_2025_GS_OCR.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__70th_CCE_Prelims_04_01_2025_GS_OCR.pdf",
+    "ext": ".pdf",
+    "size": 93345,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__70th_CCE_Prelims_13_12_2024_GS_OCR.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__70th_CCE_Prelims_13_12_2024_GS_OCR.pdf",
+    "ext": ".pdf",
+    "size": 100247,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__71st_CCE_Prelims_GS_OCR.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__71st_CCE_Prelims_GS_OCR.pdf",
+    "ext": ".pdf",
+    "size": 104946,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/10_MAINS_QUESTION_BANK__ocr_text__70th_Mains_Essay_OCR.pdf",
+    "name": "10_MAINS_QUESTION_BANK__ocr_text__70th_Mains_Essay_OCR.pdf",
+    "ext": ".pdf",
+    "size": 33725,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/10_MAINS_QUESTION_BANK__ocr_text__70th_Mains_General_Hindi_OCR.pdf",
+    "name": "10_MAINS_QUESTION_BANK__ocr_text__70th_Mains_General_Hindi_OCR.pdf",
+    "ext": ".pdf",
+    "size": 35156,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/10_MAINS_QUESTION_BANK__ocr_text__70th_Mains_GS1_OCR.pdf",
+    "name": "10_MAINS_QUESTION_BANK__ocr_text__70th_Mains_GS1_OCR.pdf",
+    "ext": ".pdf",
+    "size": 47747,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/10_MAINS_QUESTION_BANK__ocr_text__70th_Mains_GS2_OCR.pdf",
+    "name": "10_MAINS_QUESTION_BANK__ocr_text__70th_Mains_GS2_OCR.pdf",
+    "ext": ".pdf",
+    "size": 41566,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/10_MAINS_QUESTION_BANK__ocr_text__71st_Mains_Essay_OCR.pdf",
+    "name": "10_MAINS_QUESTION_BANK__ocr_text__71st_Mains_Essay_OCR.pdf",
+    "ext": ".pdf",
+    "size": 33917,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/10_MAINS_QUESTION_BANK__ocr_text__71st_Mains_General_Hindi_OCR.pdf",
+    "name": "10_MAINS_QUESTION_BANK__ocr_text__71st_Mains_General_Hindi_OCR.pdf",
+    "ext": ".pdf",
+    "size": 34485,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/10_MAINS_QUESTION_BANK__ocr_text__71st_Mains_GS1_OCR.pdf",
+    "name": "10_MAINS_QUESTION_BANK__ocr_text__71st_Mains_GS1_OCR.pdf",
+    "ext": ".pdf",
+    "size": 46859,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/10_MAINS_QUESTION_BANK__ocr_text__71st_Mains_GS2_OCR.pdf",
+    "name": "10_MAINS_QUESTION_BANK__ocr_text__71st_Mains_GS2_OCR.pdf",
+    "ext": ".pdf",
+    "size": 42659,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__EXCEL_TEST_STATUS.pdf",
+    "name": "14_QUALITY_REPORTS__EXCEL_TEST_STATUS.pdf",
+    "ext": ".pdf",
+    "size": 22825,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__ZIP_INTEGRITY_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__ZIP_INTEGRITY_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 22765,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__bihar_special.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__bihar_special.pdf",
+    "ext": ".pdf",
+    "size": 43313,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__bihar_special_2.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__bihar_special_2.pdf",
+    "ext": ".pdf",
+    "size": 23233,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__economy.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__economy.pdf",
+    "ext": ".pdf",
+    "size": 43323,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__economy_2.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__economy_2.pdf",
+    "ext": ".pdf",
+    "size": 25251,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__geography_env.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__geography_env.pdf",
+    "ext": ".pdf",
+    "size": 40677,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__geography_env_2.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__geography_env_2.pdf",
+    "ext": ".pdf",
+    "size": 24609,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__history.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__history.pdf",
+    "ext": ".pdf",
+    "size": 48019,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__mental_ability.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__mental_ability.pdf",
+    "ext": ".pdf",
+    "size": 40938,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__polity.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__polity.pdf",
+    "ext": ".pdf",
+    "size": 46307,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__science_tech.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__science_tech.pdf",
+    "ext": ".pdf",
+    "size": 40590,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__science_tech_2.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__science_tech_2.pdf",
+    "ext": ".pdf",
+    "size": 22853,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/17_FINAL_REPORTS__FINAL_QA_AUDIT.pdf",
+    "name": "17_FINAL_REPORTS__FINAL_QA_AUDIT.pdf",
+    "ext": ".pdf",
+    "size": 23681,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/FINAL_PDF_BOOKS__PRODUCTION_LOG.pdf",
+    "name": "FINAL_PDF_BOOKS__PRODUCTION_LOG.pdf",
+    "ext": ".pdf",
+    "size": 24393,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/PRE_EXECUTION_BACKUP_REPORT.pdf",
+    "name": "PRE_EXECUTION_BACKUP_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 23197,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/05_TOPIC_WISE_BOOKS__STATUS.pdf",
+    "name": "05_TOPIC_WISE_BOOKS__STATUS.pdf",
+    "ext": ".pdf",
+    "size": 23772,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/07_TREND_ANALYSIS__STATUS.pdf",
+    "name": "07_TREND_ANALYSIS__STATUS.pdf",
+    "ext": ".pdf",
+    "size": 23831,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/11_MAINS_MODEL_ANSWERS__STATUS.pdf",
+    "name": "11_MAINS_MODEL_ANSWERS__STATUS.pdf",
+    "ext": ".pdf",
+    "size": 23743,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__ANSWER_KEY_AVAILABILITY_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__ANSWER_KEY_AVAILABILITY_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 23008,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__CSV_EXCEL_PDF_CONVERSION_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__CSV_EXCEL_PDF_CONVERSION_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 55156,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__EXCEL_VALIDATION_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__EXCEL_VALIDATION_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 23287,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__FINAL_90_DAY_SYSTEM_AUDIT.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_90_DAY_SYSTEM_AUDIT.pdf",
+    "ext": ".pdf",
+    "size": 23031,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__FINAL_90_DAY_SYSTEM_VALIDATION.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_90_DAY_SYSTEM_VALIDATION.pdf",
+    "ext": ".pdf",
+    "size": 23046,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__FINAL_CONSOLIDATED_AUDIT_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_CONSOLIDATED_AUDIT_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 23253,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__FINAL_EXCEL_AUDIT_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_EXCEL_AUDIT_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 23337,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__FINAL_EXCEL_VALIDATION_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_EXCEL_VALIDATION_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 23353,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__FINAL_MASTER_COMPLETION_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_MASTER_COMPLETION_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 23124,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__FINAL_PDF_AUDIT_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_PDF_AUDIT_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 22926,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__FINAL_PDF_VISUAL_AUDIT_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_PDF_VISUAL_AUDIT_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 22927,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__FINAL_PROJECT_READINESS_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_PROJECT_READINESS_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 23094,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__FINAL_PROJECT_STATUS.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_PROJECT_STATUS.pdf",
+    "ext": ".pdf",
+    "size": 23472,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__FINAL_PROJECT_STATUS_V2.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_PROJECT_STATUS_V2.pdf",
+    "ext": ".pdf",
+    "size": 23347,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__FINAL_SOURCE_AUDIT_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_SOURCE_AUDIT_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 23494,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__FINAL_SOURCE_AUDIT_REPORT_V2.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_SOURCE_AUDIT_REPORT_V2.pdf",
+    "ext": ".pdf",
+    "size": 23401,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__FINAL_SYLLABUS_COVERAGE_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__FINAL_SYLLABUS_COVERAGE_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 22889,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__MOCK_TEST_FINAL_VALIDATION.pdf",
+    "name": "14_QUALITY_REPORTS__MOCK_TEST_FINAL_VALIDATION.pdf",
+    "ext": ".pdf",
+    "size": 22962,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__PDF_VISUAL_AUDIT_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__PDF_VISUAL_AUDIT_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 22911,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/14_QUALITY_REPORTS__PHASE4_FINAL_AUDIT_REPORT.pdf",
+    "name": "14_QUALITY_REPORTS__PHASE4_FINAL_AUDIT_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 26244,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__README.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__README.pdf",
+    "ext": ".pdf",
+    "size": 23588,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/BPSC_90_DAY_MASTER_ROADMAP.pdf",
+    "name": "BPSC_90_DAY_MASTER_ROADMAP.pdf",
+    "ext": ".pdf",
+    "size": 23474,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/BPSC_90_DAY_STUDY_PLAN.pdf",
+    "name": "BPSC_90_DAY_STUDY_PLAN.pdf",
+    "ext": ".pdf",
+    "size": 23309,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/DAILY_STUDY_TIMETABLE.pdf",
+    "name": "DAILY_STUDY_TIMETABLE.pdf",
+    "ext": ".pdf",
+    "size": 23083,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/MAINS_ANSWER_WRITING_PRACTICE__ANSWER_FRAMEWORKS.pdf",
+    "name": "MAINS_ANSWER_WRITING_PRACTICE__ANSWER_FRAMEWORKS.pdf",
+    "ext": ".pdf",
+    "size": 23165,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/MAINS_MISSING_AREAS_NOTES__BIHAR_SPECIAL_MODULE.pdf",
+    "name": "MAINS_MISSING_AREAS_NOTES__BIHAR_SPECIAL_MODULE.pdf",
+    "ext": ".pdf",
+    "size": 23553,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/MAINS_MISSING_AREAS_NOTES__CURRENT_AFFAIRS.pdf",
+    "name": "MAINS_MISSING_AREAS_NOTES__CURRENT_AFFAIRS.pdf",
+    "ext": ".pdf",
+    "size": 23648,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/MAINS_MISSING_AREAS_NOTES__CURRENT_AFFAIRS_MODULE.pdf",
+    "name": "MAINS_MISSING_AREAS_NOTES__CURRENT_AFFAIRS_MODULE.pdf",
+    "ext": ".pdf",
+    "size": 23283,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/MAINS_MISSING_AREAS_NOTES__ESSAY.pdf",
+    "name": "MAINS_MISSING_AREAS_NOTES__ESSAY.pdf",
+    "ext": ".pdf",
+    "size": 23409,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/MAINS_MISSING_AREAS_NOTES__GENERAL_HINDI.pdf",
+    "name": "MAINS_MISSING_AREAS_NOTES__GENERAL_HINDI.pdf",
+    "ext": ".pdf",
+    "size": 23541,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/MAINS_MISSING_AREAS_NOTES__GS_PAPER_I.pdf",
+    "name": "MAINS_MISSING_AREAS_NOTES__GS_PAPER_I.pdf",
+    "ext": ".pdf",
+    "size": 23475,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/MAINS_MISSING_AREAS_NOTES__GS_PAPER_II.pdf",
+    "name": "MAINS_MISSING_AREAS_NOTES__GS_PAPER_II.pdf",
+    "ext": ".pdf",
+    "size": 23606,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/MAINS_MISSING_AREAS_NOTES__OPTIONAL_SUBJECT.pdf",
+    "name": "MAINS_MISSING_AREAS_NOTES__OPTIONAL_SUBJECT.pdf",
+    "ext": ".pdf",
+    "size": 23350,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/PORTAL_FINAL_BROWSER_TEST_REPORT.pdf",
+    "name": "PORTAL_FINAL_BROWSER_TEST_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 26005,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/PORTAL_VALIDATION_REPORT.pdf",
+    "name": "PORTAL_VALIDATION_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 26106,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/PROJECT_PROGRESS_REPORT.pdf",
+    "name": "PROJECT_PROGRESS_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 26019,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/README.pdf",
+    "name": "README.pdf",
+    "ext": ".pdf",
+    "size": 26309,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/README_PORTAL.pdf",
+    "name": "README_PORTAL.pdf",
+    "ext": ".pdf",
+    "size": 23976,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/SUBJECT_WISE_STUDY_PLAN.pdf",
+    "name": "SUBJECT_WISE_STUDY_PLAN.pdf",
+    "ext": ".pdf",
+    "size": 26892,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/WEEKLY_PERFORMANCE_REPORT_TEMPLATE.pdf",
+    "name": "WEEKLY_PERFORMANCE_REPORT_TEMPLATE.pdf",
+    "ext": ".pdf",
+    "size": 22859,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
   }
 ]

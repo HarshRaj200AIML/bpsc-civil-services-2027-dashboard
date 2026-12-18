@@ -39,3 +39,4 @@ Thumbs.db
 # Dependency directories (not used by this static project)
 node_modules/
 
+.vercel

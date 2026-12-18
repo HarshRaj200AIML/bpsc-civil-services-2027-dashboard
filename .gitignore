@@ -1,0 +1,41 @@
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# Logs, caches, and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+**/__pycache__/
+*.pyc
+
+# Local backups
+18_BACKUPS/
+**/BACKUPS/
+**/backups/
+BPSC_CIVIL_SERVICES_2027_COMPLETE_FINAL.zip
+
+# Private backups and internal audit records
+14_QUALITY_REPORTS/
+17_FINAL_REPORTS/
+CURRENT_PROJECT_AUDIT.csv
+CURRENT_PROJECT_STATUS.json
+PRE_EXECUTION_BACKUP_REPORT.txt
+PROJECT_PROGRESS_REPORT.md
+PORTAL_FINAL_BROWSER_TEST_REPORT.md
+PORTAL_VALIDATION_REPORT.md
+
+# Local absolute paths and generated production logs
+FINAL_PDF_BOOKS/PRODUCTION_LOG.txt
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dependency directories (not used by this static project)
+node_modules/
+

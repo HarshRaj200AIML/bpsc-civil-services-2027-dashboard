@@ -1,0 +1,3821 @@
+OCR transcript of the official BPSC paper 69th_CCE_Prelims_GS
+Engine: Tesseract (hin+eng) via tesseract.js, 300 dpi page images.
+This text is machine output. It is not corrected and not proofread.
+
+
+===== PDF page 1 =====
+9—-C/FI/CC/PT-2023
+Candidate’s Roll
+Question Bo
+GENERAL S]7
+| Time Allowed : 2 Hours |
+Read the following instructions carefully befor
+IMPORTANT INST
+l. This Question Booklet contains 50 questions in a
+2. All questions carry equal marks.
+3. Immediately after commencement of the examin
+Booklet and ensure that the Question Booklet Se
+of the Booklet. Please check that the Booklet con
+(Page Nos. 62 and 63) for Rough Work and no [
+torn or repeated. If you find any defect in this
+complete Booklet of the same series.
+4. If there is any sort of mistake either of printing or o:
+versions of the questions, the English version will
+5. You must write your Roll Number in the space pr
+anything else on the Question Booklet.
+6. An Answer Sheet will be supplied to you separatel
+must write your Name, Roll Number, Question |
+space provided on Page—2 of the Answer Sheet |
+will not be evaluated.
+7. You should encode your Roll Number and the Qu
+printed on the top right-hand corner of the Question
+the space provided on Page—2 of your Answer Shee
+correct series of your Question Booklet, your Ans
+8. Questions and their responses are printed in Engli
+question comprises of four responses—(A), (B), (C)
+response and mark it in your Answer Sheet. Your tot
+responses marked by you in the Answer Sheet.
+9. In the Answer Sheet, there are four circles—@), (8
+the questions you are to mark with Black/Blue in
+choice for each question. Select only one response |
+Sheet. If you mark more than one circle for one ques
+Black/Blue ink ballpoint pen only to mark the a
+change is not allowed.
+0. For each question for which a wrong answer/mo
+candidates, one-third of the marks assigned to tha
+Il. You should not remove or tear off any sheet from |
+take this Question Booklet and the Answer She
+examination. After the examination has concluded
+the Invigilator. Thereafter, you are permitted to tz
+2. Failure to comply with any of the above instructi
+penalty as the Commission may decide at their dis
+3. Candidates must assure before leaving the Examit
+kept in Self Adhesive LDPE Bag and completely |
+ध्यान दें : अनुदेशों का हिन्दी रूपान्तर इस पुस्तिका के अन्तिम पृ
+Booklet Series
+te’s Roll Number
+S
+TTT) [Al
+tion Booklet 5
+T al Nn
+AL STUDIES
+| Maximum Marks : 50 |
+‘ully before you begin to answer the questions.
+NT INSTRUCTIONS
+stions in all.
+he examination, you should check up your Question
+300klet Series is printed on the top right-hand corner
+ooklet contains 64 printed pages including two pages
+x and no page or question is missing or unprinted or
+ct in this Booklet, get it replaced immediately by a
+inting or of factual nature, then out of English and Hindi
+srsion will be treated as standard.
+e space provided on the top of this page. Do not write
+l separately by the Invigilator to mark the answers. You
+Question Booklet Series and other particulars in the
+yer Sheet provided, failing which your Answer Sheet
+und the Question Booklet Series A, B, C or D as it is
+e Question Booklet with Black/Blue ink ballpoint pen in
+iswer Sheet. If you do not encode or fail to encode the
+your Answer Sheet will not be evaluated correctly.
+d in English and Hindi versions in this Booklet. Each
+४), (B), (C) and (D). You are to select ONLY ONE correct
+st. Your total marks will depend on the number of correct
+- Sheet.
+es—), ®), © and © against each question. To answer
+-k/Blue ink ballpoint pen ONLY ONE circle of your
+response for each question and mark it in your Answer
+or one question, the answer will be treated as wrong. Use
+ark the answer in the Answer Sheet. Any erasure or
+answer/more than one answer has been given by the
+med to that question will be deducted as penalty.
+heet from the Question Booklet. You are not allowed to
+nswer Sheet out of the Examination Hall during the
+concluded, you must hand over your Answer Sheet to
+nitted to take away the Question Booklet with you.
+e Instructions will render you liable to such action or
+at their discretion.
+he Examination Hall that their Answer Sheets will be
+ompletely packed/sealed in their presence.
+के अन्तिम पृष्ठ पर छपा है। ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 2 =====
+l. Which of the following
+technologies will be enabled by
+the 5G mobile communication
+networks?
+l. Internet of Things
+2. Edge Computing
+3. Network Slicing
+Select the correct answer using
+the codes given below.
+(A) Only l and 2
+(B) Only 2 and 3
+(C) Only l and 3
+(D) 4, 2 and 3
+2. Match List-I with List-II :
+List—I List—II
+(Space Mission) (Exploration)
+a. Cassini- l. Jupiter
+Huygens
+b. Juno 2. Saturn and its
+rings
+c. Artemis 3. Venus
+d. VERITAS 4. Human Space-
+flight—Moon
+to Mars
+Select the correct answer using
+the codes given below.
+(A) a b ८ d
+2 ] 4 3
+(B) a b ८ d
+3 ] 4 2
+(C) a b ८ d
+2 3 4 ॥
+(D) a b ८ d
+3 ] 2 4
+9-C/FI/CC/PT-2023/20-A 2 Il
+lg 3. Match List-I with List-II :
+)
+y List—I List—II
+(Cloth) (Origin)
+a. Linen l. Coconut plant
+b. Coir 2. Flax plant
+c. Mohair 3. Feathers of duck
+and geese
+d. Down 4. Angora goat
+8 Select the correct answer using
+the codes given below.
+(A) a b ८ d
+] 3 2 4
+(B) a b ८ d
+4 3 ] 2
+(C) a b ८ d
+2 ] 4 3
+(D) a b ८ d
+4 ] 3 2
+4. Consider the following state-
+ments :
+ts
+l. Taeniasis is an intestinal
+infection caused by three
+०- species of tapeworm—
+Taenia solium, Taenia
+saginata and Taenia
+asiatica
+)8 2. When cysts develop in the
+brain, the condition is
+referred to 88 neuro-
+cysticercosis (NCC).
+Which of the above statements
+is/are correct?
+(A) Only 4
+(B) Only 2
+(C) Both l and 2
+(D) None of the above
+2 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 3 =====
+l. निम्नलिखित में से कौन-सी तकनीकें
+5G मोबाइल संचार नेटवर्क द्वारा सक्षम की
+जाएँगी?
+l. इंटरनेट ऑफ थिग्स
+2. एज कम्प्यूटिंग
+3. नेटवर्क स्‍लाइसिंग
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+चुनिए।
+(A) केवल 3k 2
+(3) केवल 2 और 3
+(2) केवल और 3
+(0) ॥, 2 और 3
+2. सूची- को सूची-ा से सुमेलित कीजिए :
+सूची-ा सूची-ा
+(अंतरिक्ष मिशन) (खोज)
+a. कैसिनी-झ्ूजेंस l. बृहस्पति
+b. Sat 2. शनि और उसके वलय
+०. आर्टेमिस 3. शुक्र
+4. वेरिटास 4. मानव अंतरिक्ष उड़ान--
+चंद्रमा से मंगल ग्रह तक
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+चुनिए।
+(A) a b ८ d
+2 ] 4 3
+(B) a b ८ d
+3 ] 4 2
+(C) a b ८ d
+2 3 4 ]
+(D) a b ८ d
+3 ] 2 4
+9-C/FI/CC/PT-2023/20-A 3 Il
+के 3. qt को gil से सुमेलित कीजिए :
+की सूची-ा सूची-ाा
+(कपड़ा) (उत्पत्ति)
+a. लिनेन L. नारियल का पौधा
+b. जटा (कॉयर) 2. सन का पौधा
+c. मोहायर 3. बत्तख और गीज़ के पंख
+त्तर d. डाउन 4. अंगोरा बकरी
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+चुनिए।
+(A) a b ८ d
+] 3 2 4
+(B) a b ८ d
+4 3 ] 2
+(C) a b ८ d
+2 ] 4 3
+(D) a b ८ d
+4 ] 3 2
+J 4. निम्नलिखित कथनों पर विचार कीजिए :
+l. टेनियासिस एक आँतों का संक्रमण है, जो
+_ टेपवर्म की तीन प्रजातियों--टेनिया
+ah सोलियम, टेनिया सगीनाटा और टेनिया
+र एशियाटिका के कारण होता है।
+2. जब मस्तिष्क में fae विकसित हो
+जाते हैं, तो इस स्थिति को
+न्यूरोसिस्टिसकॉसिस (एन० सी० सी०)
+कहा जाता है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?
+(A) केवल l
+(B) केवल 2
+(C) 3% 2 दोनों
+(D) उपर्युक्त में से कोई नहीं
+3 ॥॥॥॥0॥॥॥॥॥॥॥॥॥॥७00977॥0े।आ। [?ए..0.
+
+===== PDF page 4 =====
+5. Which of the following are
+computer languages?
+l. Cobra
+2. Python
+3. Squirrel
+4. Java
+Select the correct answer using
+the codes given below.
+(A) Only l and 2
+(B) Only 3 and 4
+(C) Only , 2 and 3
+(D) All of the above
+6. What is the full form of GPT
+in ChatGPT, recently seen in
+the news?
+(A) Glutamic Pyruvic Trans-
+aminase
+(B) GUID Partition Table
+(C) Grooved Pegboard Test
+(D) Generative Pre-Trained
+Transformer
+9-C/FI/CC/PT-2023/20-A 4 ||
+re 7. Which of the following are not
+the tastes of the tongue?
+l. Sweet
+2. Bitter
+3. Salty
+4. Spicy
+5. Umami
+6. Sour
+7. Pungent
+ig .
+Select the correct answer using
+the codes given below.
+(A) 2, 5 and 7
+(B) , 3 and 4
+(C) 4 and 7
+(D) 3 and 6
+8. Which of the following pairs are
+correctly matched?
+l. Anorexia : Sleep disorder
+2. Insomnia: Eating
+oT disorder
+m 3. Dyspnoea: Shortness of
+breath
+5- 4. Anosmia : Partial or full
+loss of smell
+Select the correct answer using
+the codes given below.
+(A) Only l and 2
+(B) Only 2 and 3
+.d (C) Only 3 and 4
+(D) All of the above
+4 ॥॥॥॥॥॥॥॥॥॥॥७४990प0क्‍॥॥॥॥॥॥
+
+===== PDF page 5 =====
+5. निम्नलिखित में से कौन-सी कम्प्यूटर भाषाएँ हैं?
+l. कोबरा
+2. पाइथन
+3. स्किरल
+4. जावा
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+चुनिए।
+(A) केवल 3k 2
+(B) केवल 3 और 4
+(C) केवल , 2 और 3
+(0) उपर्युक्त सभी
+6. हाल ही में समाचारों में देखी गई
+चैट-जी० पी० टी० में, जी० पी० टी० का पूर्ण
+रूप क्या है?
+(A) ग्लूटामिक पाइरुविक ट्रांसएमिनेज़
+(3) जी० यू० आइ० Sho पार्टिशन टेबल
+(0) Wes पेगबोर्ड टेस्ट
+(20) जेनरेटिव प्री-ट्रेंड ट्रांसफॉर्मर
+9-C/FI/CC/PT-2023/20-A 5 il
+a? 7. निम्नलिखित में से कौन-से जीभ के स्वाद
+नहीं हैं?
+l. मीठा
+2. कड़वा
+3. नमकीन
+4. मसालेदार
+5. उमामी
+6. खट्टा
+त्तर 7. तीखा
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+चुनिए।
+(A) 2, 5 और 7
+(B) ,3 और 4
+(20) 4 और 7
+(0) 3 और 6
+8. निम्नलिखित में से कौन-से जोड़े सही
+सुमेलित हैं?
+l. एनोरेक्सिया : नींद सम्बन्धी विकार
+।ई 2. इनसोम्निया : खाने का विकार
+र्ण 3. डिस्पनिया : साँस की तकलीफ
+4. एनोस्मिया : गंध की आंशिक या
+पूर्ण हानि
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+चुनिए।
+(A) केवल 3k 2
+(3) केवल 2 और 3
+(0) केवल 3 और 4
+(0) उपर्युक्त सभी
+5 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥ [ ए..0.
+
+===== PDF page 6 =====
+9. In the universe, what are
+pulsars?
+(A) A group of stars
+(B) Rotating neutron stars
+(C) Explosion of a star
+(D) Radio waves emitted by
+a star
+0. In the context of lab-grown
+diamonds (LGDs), what is used
+as a diamond seed?
+(A) White sapphire
+(B) Moissanite
+(C) Graphite
+(D) Cubic zirconia (CZ)
+ll. What is the ‘fibre’ used to make
+bulletproof jackets?
+(A) Nylon
+(B) Terylene
+(C) Tweed
+(D) Kevlar
+9-C/FI/CC/PT-2023/20-A 6 ||
+re 2. What is/are the full form(s)
+of HMX?
+l. High Melting Explosive
+2. High-Density Monoatomic
+Xenon
+3. Hedge Monetizing Xeno-
+Ny currency
+4. Her Majesty’s Explosive
+Select the correct answer using
+4 the codes given below.
+(A) 4 and 2
+(B) 2 and 3
+(C) Only 4
+(D) l and 4
+3. What is the name of Tesla’s
+ce humanoid robot launched in
+October 2022?
+(A) Sophia
+(B) Atlas
+(C) Pepper
+(D) Optimus
+6 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥0
+
+===== PDF page 7 =====
+9. ब्रह्मांड में, WARN क्‍या हैं?
+(A) तारों का एक समूह
+(3) घूमते न्यूट्रॉन तारे
+(0) किसी तारे का विस्फोट
+(2) किसी तरे द्वारा उत्सर्जित रेडियो तरंगें
+0. प्रयोगशाला में विकसित हीरे (एल० जी० डी०)
+के संदर्भ में, हीरे के बीज के रूप में किसका
+उपयोग किया जाता है?
+(A) सफेद नीलम
+(3) मोइसानाइट
+(0) ग्रेफ़ाइट
+(D) क्‍्यूबिक ज़िरकोनिया (सी० जेड०)
+ll. बुलेट-प्रूफ जैकेट बनाने के लिए उपयोग किया
+जाने वाला फाइबर' क्‍या है?
+(A) नायलॉन
+(3) टेरिलीन
+(C) gs
+(D) केवलर
+9-C/FI/CC/PT-2023/20-A 7 I
+2. Udo Wo Uo का/के पूर्ण रूप क्‍या है/हैं?
+l. हाई मेल्टिंग एक्सप्लोसिव
+2. हाई-डेंसिटी मोनोएटॉमिक ज़ेनॉन
+3. हेज मोनेटाइजिग ज़ेनोकरेंसी
+4. हर मैजस्टीस एक्सप्लोसिव
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+०) चुनिए।
+का
+(A) ॥ और 2
+(3) 2 और 3
+(0) केवल
+(0) । और 4
+3. अक्टूबर 2022 में लॉन्च किए गए te के
+a झह्यूमनॉइड रोबोट का नाम क्‍या है?
+(A) सोफिया
+(B) एटलस
+(C) पेपर
+(0) ऑप्टिमस
+7 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥ sa OO
+
+===== PDF page 8 =====
+4. What is the ‘Manhattan Project’?
+(A) A research and development
+undertaking that produced
+the first nuclear weapons
+(B) One of the largest art
+auctions of the world
+(C) A real estate project in
+New York City
+(D) A famous theme park
+5. The image formed by concave
+mirror is real, inverted and of
+the same size as that of the
+object. The position of the object
+should be
+(A) at the focus
+(B) at the centre of curvature
+(C) between the focus and
+centre of curvature
+(D) beyond the centre of
+curvature
+6. A photoelectric cell is a device
+which
+(A) converts light energy into
+electric energy
+(B) converts electric energy into
+light energy
+(C) stores light energy
+(D) None of the above
+9-C/FI/CC/PT-2023/20-A 8 ll
+72 7. The amount of solute present
+per unit volume or per unit
+nt mass of the solution/solvent is
+sd known as in Chemistry.
+rt wy:
+(A) composition of solute
+in
+(B) concentration of solvent
+(C) concentration of solute
+ve
+of
+36 (D) concentration of solution
+ct
+हे 8. How do COVID vaccines
+stimulate an immune response?
+व
+(A) By introducing live
+of attenuated SARS-CoV-2
+virus
+ce
+(B) By introducing a_ real
+SARS-CoV-2 virus
+to
+(C) By introducing a harmless
+to piece of SARS-CoV-2 virus
+(D) By introducing antibodies
+against SARS-CoV-2 virus
+8 ॥॥॥॥॥॥॥॥॥॥॥॥॥0॥॥0॥॥
+
+===== PDF page 9 =====
+4. मैनहट्टन परियोजना क्‍या है?
+(A) एक अनुसंधान और विकास उपक्रम,
+जिसने पहले परमाणु हथियार का उत्पादन
+किया
+(3) दुनिया की सबसे बड़ी कला-नीलामी में
+से एक
+(0) न्यूयॉर्क सिटी में एक रियल एस्टेट
+परियोजना
+(2) एक प्रसिद्ध थीम पार्क
+5. अवतल दर्पण द्वारा बनाया गया प्रतिबिम्ब
+वास्तविक, उल्टा और वस्तु के आकार के
+बराबर होता है। वस्तु की स्थिति कैसी होनी
+चाहिए?
+(A) फोकस पर
+(3) वक्रता के केन्द्र पर
+(2) फोकस और वक्रता केन्द्र के बीच
+(2) aera केन्द्र से परे
+6. फोटोइलेक्ट्रिक सेल एक ऐसा उपकरण है,
+जोकि
+(A) प्रकाश ऊर्जा को विद्युत्‌ ऊर्जा में
+बदलता है
+(3) विद्युत्‌ ऊर्जा को प्रकाश ऊर्जा में
+बदलता है
+(0) प्रकाश ऊर्जा का भंडारण करता है
+(0) उपर्युक्त में से कोई नहीं
+9-C/FI/CC/PT-2023/20-A 9 ॥
+7. विलयन/विलायक के प्रति इकाई आयतन या
+प्रति इकाई द्रव्यमान में उपस्थित विलेय की
+म, मात्रा को रसायन में किस रूप में जाना
+रन जाता है?
+में ,
+(8) विलेय का संघटन
+टेट े
+(3) विलायक की सांद्रता
+(0) विलेय की सांद्रता
+म्ब
+के (D) विलयन की सांद्रता
+नी
+8. कोविड टीकाएँ, प्रतिरक्षी प्रतिक्रिया को कैसे
+उत्तेजित करते हैं?
+(A) जीवित क्षीण SARS-CoV-2 वायरस
+प्रवेश कराके
+है,
+(3) एक वास्तविक SARS-CoV-2
+5 वायरस प्रवेश कराके
+में
+गे (0) SARS-CoV-2 वायरस का एक
+हानिरहित टुकड़ा प्रवेश कराके
+(0) SARS-CoV-2 वायरस के खिलाफ
+एंटीबॉडी प्रवेश कराके
+9 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥ [ 7ए..0.
+
+===== PDF page 10 =====
+9. Which of the following liquids is '
+a bad conductor of electricity?
+(A) Salted water
+(B) Orange juice
+(C) Lemon juice
+(D) None of the above
+20. The DNA double helix structure
+was discovered by
+(A) James Watson and Francis
+Crick
+(B) Rosalind Franklin and |
+Maurice Wilkins
+(C) Linus Pauling
+(D) Gregor Mendel
+2. Two objects of different masses
+falling freely near the surface of 3
+the Moon would
+(A) have different accelerations
+(B) undergo a change in their
+inertia
+(C) have same velocity at any
+instant
+(D) experience forces of same
+magnitude
+9-C/FI/CC/PT-2023/20-A 0 ॥
+is 22. How do vector vaccines work to
+4 provide immunity?
+(A) By introducing a weakened
+or inactivated virus into
+the body
+(B) By directly attacking and
+destroying pathogens in
+the body
+(C) By placing the virus in a
+modified version of a
+different virus
+re
+(D) By entering directly into the
+cells and enabling them to
+is create spike proteins
+23. The process that continually
+.d adds new crust is
+(A) subduction
+(B) earthquake
+(C) seafloor spreading
+(D) convection
+2S
+of 24. The theory that states “pieces of
+the Earth’s crust are in
+constant, slow motion driven by
+is movement in the mantle” is
+called
+‘ir (A) the theory of continental
+drift
+Ly (B) the theory of Pangaea
+(C) the theory of plate tectonics
+e (D) the theory of plate
+boundaries
+2. ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 11 =====
+9. निम्नलिखित में से कौन-सा तरल बिजली का क्‍
+कुचालक है?
+(8) नमकीन पानी
+(3) संतरे का रस
+(2) नींबू का रस
+(0) उपर्युक्त में से कोई नहीं
+20. Slo Wo Uo डबल हेलिक्स संरचना की खोज
+किसके द्वारा की गई थी?
+(A) जेम्स वॉट्सन और फ्रांसिस क्रिक 6
+(3) रोज़लिड फ्रैंकलिन और मौरिस विल्किंस
+(C) लिनस पॉलिंग
+(0) ग्रेगर मेंडल
+2i. अलग-अलग FAM की दो वस्तुएँ चंद्रमा
+की सतह के पास स्वतंत्र रूप से गिरने से क्‍
+क्या होगा?
+(8) अलग-अलग त्वरण होगा
+(3) उनके seca में परिवर्तन होगा
+(2) किसी भी क्षण एक ही वेग होगा
+(2) समान परिमाण के बल का अनुभव होगा
+9-C/FI/CC/PT-2023/20-A l ॥
+का 22. वेक्टर टीके प्रतिरोधक शक्ति प्रदान करने के लिए
+कैसे काम करते हैं?
+(8) किसी कमजोर या निष्क्रिय वायरस को
+शरीर में प्रवेश कराकर
+(3) शरीर में रोगजनकों पर सीधे हमला कर
+और उन्हें नष्ट कर
+(2) वायरस को किसी भिन्न वायरस के
+संशोधित संस्करण में रखकर
+(D) सीधे कोशिकाओं में प्रवेश कराकर और
+= उन्हें स्पाइक प्रोटीन बनाने में सक्षम
+बनाकर
+23. लगातार नई परत जोड़ने वाली प्रक्रिया
+निम्नलिखित में से कौन-सी है?
+|
+(A) निम्नस्खलन (सबडक्शन)
+(8) भूकंप
+(0) समुद्रतल का फैलाव
+(D) संवहन
+मा
+से 24. “sea के टुकड़े मेंटल में गति द्वारा निरंतर,
+धीमी गति से प्रवाहित होते हैं। इस सिद्धांत
+को क्या कहा जाता है?
+(A) महाद्वीपीय बहाव सिद्धांत
+(3) पैंजिया सिद्धांत
+(0) प्लेट टेक्टॉनिक्स सिद्धांत
+T (D) प्लेट सीमा सिद्धांत
+20 ॥॥॥॥॥॥॥॥॥॥॥॥॥#॥॥॥॥॥॥॥॥॥॥॥॥ | P.T.O.
+
+===== PDF page 12 =====
+25. What is the expanded form of ै
+the term ‘mRNA’ that has been
+widely discussed since the
+beginning of the pandemic?
+(A) Messenger Ribonucleic Acid
+(B) Mutant Ribonucleic Acid
+(C) Modified Ribonucleic Acid
+(D) Mnemonic Ribonucleic Acid
+26. An AC current can be produced |
+by
+(A) choke coil
+(B) dynamo
+(C) transformer
+(D) None of the above
+27. Current density is |
+(A) a scalar quantity
+(B) a vector quantity
+(C) dimensionless
+(D) None of the above
+9-C/FI/CC/PT-2023/20-A 2 ll
+of 28. What is the basis of most
+on useful classification of medica-
+e tions in medical chemistry?
+(A) Pharmacological effect
+d
+(B) Molecular targets
+(C) Chemical structure
+(D) None of the above
+d
+29. Which of the following slows
+-d down the reaction rate?
+(A) Catalytic promoter
+(B) Homogeneous catalyst
+(C) Heterogeneous catalyst
+(D) None of the above
+30. Input and output nerves meet at
+(A) liver
+(B) central nervous system
+(C) heart
+(D) None of the above
+22 ॥॥॥॥॥॥|॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 13 =====
+25. ‘Wo आर० Wo ए० (mRNA)’ पद का ।
+विस्तारित रूप क्‍या है, जो महामारी की
+शुरुआत से ही व्यापक रूप से चर्चा में रहा है?
+(A) मैसेंजर राइबोन्यूक्लिक ऐसिड
+(8) म्यूटेंट राइबोन्यूक्लिक ऐसिड
+(2) मॉडिफाइड राइबोन्यूक्लिक ऐसिड
+(D) नेमोनिक राइबोन्यूक्लिक ऐसिड
+26. AC करेन्ट को कैसे उत्पन्न करते हैं? क्‍
+(A) चोक कुंडली द्वारा
+(3) डायमनामो द्वारा
+(0) ट्रांसफॉर्मर द्वारा
+(0) उपर्युक्त में से कोई नहीं
+27. धारा घनत्व होता है द
+(A) एक अदिश राशि
+(3) एक सदिश राशि
+(0) विमाविहीन
+(0) उपर्युक्त में से कोई नहीं
+9-C/FI/CC/PT-2023/20-A 3 ||
+का 28. मेडिकल केमिस्ट्री में दवाओं का वर्गीकरण किस
+क्री आधार पर सबसे अधिक उपयोगी है?
+?
+| (A) औषधीय प्रभाव
+(8) आखण्विक लक्ष्य
+(2) रासायनिक संरचना
+(0) उपर्युक्त में से कोई नहीं
+29. निम्नलिखित में से कौन-सा प्रतिक्रिया की दर
+को धीमा करता है?
+(A) उत्प्रेरक ade
+(B) समांगी उत्प्रेरक
+(2) विषमांगी उत्प्रेरक
+(0) उपर्युक्त में से कोई नहीं
+30. आगत तथा निर्गत तंत्रिकाएँ मिलती हैं
+(A) यकृत में
+(3) केन्द्रीय तंत्रिका तंत्र में
+(0) हृदय में
+(0) उपर्युक्त में से कोई नहीं
+LS ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥ [ ए..0.
+
+===== PDF page 14 =====
+3l. In the context of ‘Shipwreck ।
+Tourism’, shipwrecks in Indian
+waters have been explored at
+Sunchi Reef, Amee Shoals and
+Grande Island. Where are these
+locations?
+(A) Off the coast of Goa
+(B) Off the coast of
+Lakshadweep
+(C) Off the coast of Tamil Nadu |
+(D) Off the coast of Odisha
+32. The G20 members represent
+l. around 85% of the global
+GDP
+2. about 50% of the global
+trade
+3. about two-thirds of the
+world population
+Which of the above statistics
+is/are correct?
+(A) Only 4
+(B) Only l and 3
+(C) 4, 2 and 3
+(D) Only l and 2 |
+33. Who is the Head of Russia’s
+Wagner Mercenary Group?
+(A) Sergei Shoigu
+(B) Yevgeny Prigozhin
+(C) Aleksandr Lukashenko
+(D) Volodymyr Zelenskyy
+9-C/FI/CC/PT-2023/20-A 4 ||
+2 34. The Global Gender Gap Report
+in is released by
+at
+id (A) the World Bank
+$e
+हु (3) the UN Women
+(C) the World Economic Forum
+(D) the UNDP
+Pp
+35. Which one of the following
+statements regarding Queen
+Elizabeth II of the United
+Kingdom is correct?
+al (A) She reigned for 70 years
+and died at the age of
+96 years.
+al
+(B) She reigned for 68 years
+and died at the age of
+l€ 94 years.
+हि (C) She reigned for 72 years
+“S and died at the age of
+92 years.
+(D) She reigned for 66 years
+and died at the age of
+90 years.
+36. What was the theme of DefExpo-
+2022, held in Gujarat?
+US
+(A) India : The Emerging
+Defence Manufacturing Hub
+(B) Path to Pride
+(C) Synergy for Defence
+(D) Aatmanirbharta
+04 ॥॥॥॥॥|॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 15 =====
+3. ‘rae टूरिज्म' के संदर्भ में, gat रीफ, एमी द
+शॉल तथा ग्रांडे द्वीप पर भारतीय जल में जहाजों
+के मलबे का पता लगाया गया है। ये स्थान
+कहाँ हैं?
+(A) गोवा तट के बाहर
+(3) लक्षद्वीप तट के बाहर
+(2) तमिलनाडु तट के बाहर
+(20) ओडिशा तट के बाहर
+32. G20 सदस्य प्रतिनिधित्व करते हैं
+l. वैश्विक जी० glo पी० का लगभग
+85%
+2. वैश्विक व्यापार का लगभग 50%
+3. विश्व की लगभग दो-तिहाई जनसंख्या
+उपर्युक्त में से कौन-सा/से आँकड़ा/आँकड़े सही
+है/हैं?
+(A) केवल l
+(3) केवल 3K 3
+(0) , 2 और 3
+(0) केवल और 2
+33. रूस के वैगनर भाड़े के सैनिक समूह का मुखिया क्‍
+कौन है?
+(A) ig शोइगु
+(8) येवगेनी प्रिगोझिन
+(0) अलेक्सांद्र लुकाशेंको
+(20) वलोडिमिर ज़ेलेंस्की
+9-C/FI/CC/PT-2023/20-A 5 ||
+मी 34. ग्लोबल जेंडर गैप रिपोर्ट किसके द्वारा जारी की
+जों जाती है?
+गन
+(A) विश्व बैंक
+(8) संयुक्त राष्ट्र महिला
+(0) विश्व आर्थिक मंच
+(D) Yo Wo dio पी०
+35. यूनाइटेड किंगडम की महारानी एलिजाबेथ
+द्वितीय के संबंध में, निम्मलिखित में से कौन-सा
+77 कथन सही है?
+(A) उन्होंने 70 वर्षों तक शासन किया और
+96 वर्ष की आयु में उनकी मृत्यु हो गई।
+(3) उन्होंने 68 वर्षों तक शासन किया और
+ही 94 वर्ष की आयु में उनकी मृत्यु हो गई।
+(0) उन्होंने 72 वर्षों तक शासन किया और
+92 वर्ष की आयु में उनकी मृत्यु हो गई।
+(0) उन्होंने 66 वर्षों तक शासन किया और
+90 वर्ष की आयु में उनकी मृत्यु हो गई।
+36. गुजरात में आयोजित DefExpo-2022 का
+या विषय क्‍या था?
+(A) भारत : उभरता हुआ रक्षा विनिर्माण केन्द्र
+(3) गौरव का मार्ग
+(0) रक्षा के लिए तालमेल
+(20) आत्मनिर्भरता
+25 UMNO SADIE INUIT UME ATMA] | PTO.
+
+===== PDF page 16 =====
+37. The three-day celebration }
+of Thadingyut’ Festival is
+celebrated in which country?
+(A) Chile
+(B) Nepal
+(C) Germany
+(D) Myanmar
+38. Consider the following
+statements regarding the
+‘White House’ :
+l. The address of the White
+House is 800 Pennsylvania |
+Avenue.
+2. It is the official residence
+and workplace of the ;
+President of USA. I
+3. On November l, 800, ‘
+John Adams became the
+first President to take हि
+residence in the building.
+4. It is a symbol of American
+Democracy.
+Which of the above statements
+are correct?
+(A) l, 3 and 4
+(B) Only 2 and 3
+(C) Only 3 and 4
+(D) 2, 3 and 4
+9-C/FI/CC/PT-2023/20-A 6 ||
+yn 39. ‘Net Metering’ is sometimes seen
+is in the news in the context of
+promoting
+(A) the installation of CNG kits
+in motorcars
+(B) the installation of water
+meters in urban households
+(C) 8 billing mechanism for
+solar energy by consumers
+for the electricity they add
+to the grid
+38
+€ (D) the use of piped natural
+gas in the kitchens of
+households
+te
+a 40. Match List-I with List-II :
+List—I List—II
+ce (Colour) (Combination)
+l€ a. Magenta . Green and blue
+b. Teal 2. Red and blue
+0 c. Mauve 3. Blue, green and
+ie white
+ce d. Cyan 4. Blue, red and
+white
+n Select the correct answer using
+the codes given below.
+ts (A) a b ८ d
+2 3 4 ॥
+(B) a b ८ d
+2 4 3 ॥
+(C) a b ८ d
+4 2 ] 3
+(D) a b ८ d
+3 4 2 ॥
+26 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 17 =====
+37. थाडिग्युट महोत्सव का तीन-दिवसीय उत्सव द
+किस देश में मनाया जाता है?
+(A) चिली
+(3) नेपाल
+(C) जर्मनी
+(0) म्यांमार
+38. ‘ase हाउस के सम्बन्ध में, निम्नलिखित
+कथनों पर विचार कीजिए :
+l. हाइट हाउस का पता, 800
+पेंसिल्वेनिया ऐविन्यू है।
+2. यह संयुक्त राज्य अमेरिका के राष्ट्रपति का
+आधिकारिक निवास और कार्यस्थल है।
+3. | नवम्बर, 800 को जॉन एडम्स इस
+इमारत में निवास करने वाले पहले
+राष्ट्रपति बने।
+4. यह अमेरिकी लोकततन्त्र का प्रतीक है।
+उपर्युक्त में से कौन-से कथन सही हैं?
+(A) ,3 और 4
+(3) केवल 2 और 3
+(0) केवल 3 और 4
+(0) 2, 3 और 4
+9-C/FI/CC/PT-2023/20-A 7 ||
+TA 39. नेट die’ को कभी-कभी समाचारों में
+किसके प्रचार के संदर्भ में देखा जाता है?
+(A) मोटरकारों में सी० एन० जी० किट
+लगाना
+(3) शहरी घरों में पानी के मीटर की स्थापना
+(0) एक बिलिग तंत्र, जो सौर ऊर्जा प्रणाली
+मालिकों को ग्रिड में जोड़ी गई बिजली
+का श्रेय देता है
+(0) घरों की रसोई में पाइप द्वारा प्राकृतिक
+गैस का उपयोग
+Td
+40. सूची- को सूची- से सुमेलित कीजिए :
+)0 सूची-ा सूची-ा
+(रंग) (संयोजन)
+8. मैजेंटा l. हरा और नीला
+b. टील 2. लाल और नीला
+०. मोत्र 3. नीला, हरा और सफेद
+इस 6. सियान 4. नीला, लाल और
+a सफेद
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+चुनिए।
+(A) a b ८ d
+2 3 4 ]
+(B) a b ८ d
+2 4 3 हि
+(C) a b ८ d
+4 2 ] 3
+(D) a b ८ d
+3 4 2 हि
+277 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥ | P.T.O.
+
+===== PDF page 18 =====
+4. What is the name of the deep- '
+sea submersible that imploded
+during an underwater voyage to
+the Titanic wreckage?
+(A) Alvin
+(B) Falcon
+(C) Trident
+(D) Titan
+42. Match List-I with List-II :
+List—I List—II
+(Footwear/ Fashion (Description)
+Accessory)
+a. Beret l. A type of men’s
+footwear
+b. Stilettos 2. A type of sun-
+glasses
+c. Aviators 3. A type of hat
+d. Chignon 4. A type of
+women’s
+footwear
+e. Brogue 5. A type of
+hairstyle
+Select the correct answer using
+the codes given below.
+(A) a b ८ d e
+3 2 ॥ 4 5
+(B) a b ८ d e
+3 4 2 5 ॥
+(C) a b ८ d e
+5 3 2 4 ॥
+(D) a b ८ d e
+] 2 3 4 5
+9-C/FI/CC/PT-2023/20-A 8 ||
+[2- 43. Where did the former President
+>d of the USA give his interview
+to recently?
+(A) Rome
+(B) Sarajevo
+(C) Athens
+(D) Amsterdam
+44. In the context of sports, which
+of the following pairs are
+correctly matched?
+’S
+l. Flushing Meadows : French
+- Open
+2. Venus Rosewater Dish :
+Wimbledon Trophy (Women)
+3. Roland Garros : US Open
+4. Australian Open (Women) :
+Daphne Akhurst Memorial
+38 ८
+up
+Select the correct answer using
+the codes given below.
+(A) 4 and 2
+(B) 2 and 3
+(C) 3 and 4
+(D) 2 and 4
+28 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 19 =====
+4l. गहरे समुद्र में डूबने वाली उस पनडुब्बी का नाम ।
+क्या है, जो टाइटैनिक जहाज के पोतावशेष की
+यात्रा के दौरान फट गई थी?
+(A) एल्विन
+(3) फाल्कन
+(0) ट्राइडेंट
+(0) टाइटन
+42. सूची- को geil से सुमेलित कीजिए :
+सूची-ा सूची-ा
+(जूते /फैशन-सहायक (विवरण)
+सामग्री)
+a. बेरेट L. पुरुषों के जूते का एक
+प्रकार
+9. स्टिलेटोज़ 2. एक प्रकार का धूप
+का चश्मा
+८. एविएटर्स 3. एक प्रकार की टोपी
+6. faa 4. महिलाओं के जूते का
+एक प्रकार
+८. ब्रॉग 5. एक प्रकार का केश-
+विन्यास
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+चुनिए।
+(A) a b ८ d e
+3 2 हि 4 5
+(B) a b ८ d e
+3 4 2 5 हि
+(C) a b ८ d e
+5 3 2 4 ]
+(D) a b ८ d e
+] 2 3 4 5
+9-C/FI/CC/PT-2023/20-A 9 ||
+TA 43. संयुक्त राज्य अमेरिका के पूर्व राष्ट्रपति ने हाल ही
+की में अपना साक्षात्कार कहाँ दिया?
+(A) रोम
+(3) साराजेवो
+(2) we
+(0) weedy
+44. खेल के सन्दर्भ में, निम्नलिखित में से कौन-से
+] जोड़े सही सुमेलित हैं?
+l. var मीडोज : फ्रेंच ओपन
+2. वीनस रोज़वॉटर डिश : विबलडन ट्रॉफी
+। (महिला)
+3. रोलैंड गैरोस : यू० Wo ओपन
+4. ऑस्ट्रेलियन ओपन (महिला) : डापने
+त्तर अखुर्स्ट मेमोरियल कप
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+चुनिए।
+(A) ॥ और 2
+(B) 2 और 3
+(0) 3 और 4
+(0) 2 और 4
+2 ॥॥॥॥॥॥॥॥॥॥॥॥॥#॥॥॥॥॥॥॥॥॥॥॥ | P.T.O.
+
+===== PDF page 20 =====
+45. The Ministry of Home Affairs has '
+completed the Mother Tongue
+Survey of India (MTSI) in
+November 2022 with field
+videography of the country’s
+how many languages?
+(A) 40
+(B) 233
+(C) 576
+(D) 984
+46. Which State Government |
+launched the State-Level
+Committee for Vulture
+Conservation (SLCVC), proposed
+by the national action for the
+protection of vultures in India?
+(A) Tamil Nadu
+(B) Sikkim
+(C) Assam
+(D) Meghalaya
+47. Ten captive-bred Asian Giant |
+Tortoises (Manouria emys), one
+of the largest tortoise species
+in mainland Asia, were recently
+released into which National
+Park of India?
+(A) Ntangki National Park
+(B) Periyar National Park
+(C) Pench National Park
+(D) Khangchendzonga National
+Park
+9-C/FI/CC/PT-2023/20-A 20 ||
+LS 48. Which country has_ recently
+e reaffirmed Arunachal Pradesh
+in as an integral part of India?
+Id
+’S (A) USA
+(B) Australia
+(C) Germany
+(D) Russia
+nt 49. India’s Rudrankksh Balasaheb
+el Patil won which medal in Men’s
+re 0 m Air Rifle at the ISSF World
+d Championship in Cairo?
+e
+> (A) Gold
+(B) Silver
+(C) Bronze
+(D) None of the above
+at 50. The National Education Policy,
+3९ 2020 emphasizes the integration
+“S of vocational education into
+ly mainstream education from
+al which grade onwards?
+(A) Grade 6
+(B) Grade 8
+(C) Grade 0
+al
+(D) Grade 2
+20 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥0॥॥ TU
+
+===== PDF page 21 =====
+45. गृह मंत्रालय ने नवंबर 2022 को देश की
+कितनी भाषाओं की फील्ड वीडियोग्राफी के
+साथ भारतीय मातृभाषा सर्वेक्षण (एम० टी०
+Wo आइ०) कार्य को पूरा किया है?
+(0) 40
+(8) 233
+(0) 576
+(0) 984
+46. किस राज्य सरकार ने भारत में गिद्धों के
+संरक्षण के लिए राष्ट्रीय कार्रवाई द्वारा प्रस्तावित
+fre संरक्षण के लिए राज्य-स्तरीय समिति
+(एस० एल० सी० वी० सी०) का शुभारंभ
+किया?
+(A) तमिलनाडु
+(3) सिक्किम
+(0) असम
+(2) मेघालय
+47. दस कैप्टिव-नस्ल एशियाई विशालकाय कछुए |
+(मनौरिया एमिस), मुख्य भूमि एशिया में सबसे
+बड़ी कछुआ प्रजातियों में से एक, हाल ही में
+भारत के किस राष्ट्रीय उद्यान में छोड़े गए थे?
+(5) नतांगकी राष्ट्रीय उद्यान
+(3) पेरियार राष्ट्रीय उद्यान
+(0) पेंच राष्ट्रीय उद्यान
+(2) कंचनजंगा राष्ट्रीय उद्यान
+9-C/FI/CC/PT-2023/20-A 2! ॥
+क्री 48. हाल ही में किस देश ने फिर से अरुणाचल
+के प्रदेश को भारत का एक अभिन्न अंग घोषित
+To किया है?
+(0) यू० Wo Uo
+(3) ऑस्ट्रेलिया
+(0) जर्मनी
+(0) रूस
+के 49. भारत के रुद्राक्ष बालासाहेब पाटिल ने काहिरा में
+Td आइ० Wo Wo एफ० वर्ल्ड चैम्पियनशिप में
+ति पुरुषों की 0 मीटर एयर राइफल में कौन-सा
+प्भ पदक जीता?
+(A) स्वर्ण
+(3) चाँदी
+(0) कांस्य
+(0) उपर्युक्त में से कोई नहीं
+ae 50. राष्ट्रीय शिक्षा नीति, 2020 किस ग्रेड a
+ma व्यावसायिक शिक्षा को मुख्यधारा की शिक्षा में
+में एकीकृत करने पर जोर देती है?
+(8) ग्रेड 6
+(8) ग्रेड 8
+(0) ग्रेड 0
+(0) ग्रेड 2
+QL ॥॥॥॥॥॥॥॥॥॥॥॥॥70॥07॥॥॥॥॥ P.TLO.
+
+===== PDF page 22 =====
+54. India signed the Economic
+Cooperation and Trade Agree-
+ment (ECTA) with which
+country?
+(A) UAE
+(B) Australia
+(C) USA
+(D) UK
+52. The Plain Language Act was
+passed by which of _ the
+following countries recently
+which requires Government
+officials to use simple and
+easily understandable English
+language in official documents
+and websites?
+(A) Australia
+(B) Ireland
+(C) New Zealand
+(D) Germany
+9-C/FI/CC/PT-2023/20-A 22 ॥
+ic 53. Tillyardembi Fossils of the
+e- world’s first plant pollinators,
+sh called Tillyardembiids, were
+discovered recently in which
+country?
+(A) Greece
+(B) India
+(C) Russia
+(D) China
+As 54. The ‘Lisbon Declaration’, which
+e made headlines, is associated
+ly with the conservation of which
+at entity?
+व
+sh
+ts (A) Air
+(B) Mountains
+(C) Oceans
+(D) Freshwater glaciers
+22 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 23 =====
+5l. भारत ने किस देश के साथ आर्थिक सहयोग द
+और व्यापार समझौते (ई० सी० टी० Wo) पर
+हस्ताक्षर किए?
+(8) यू० ए० ई०
+(3) ऑस्ट्रेलिया
+(C) yo Wo Uo
+(D) यू० के०
+52. सहज भाषा अधिनियम निम्नलिखित में से किस
+देश द्वारा हाल ही में पारित किया गया था,
+जिसमें सरकारी अधिकारियों को आधिकारिक |
+दस्तावेजों और वेबसाइटों FH art और आसानी
+से समझ में आने वाली अंग्रेजी भाषा का
+उपयोग करने की आवश्यकता होती है?
+(A) ऑस्ट्रेलिया
+(3) आयरलैंड
+(0) न्यूजीलैंड
+(2) जर्मनी
+9-C/FI/CC/PT-2023/20-A 23 ॥
+TT 53. दुनिया के पहले पादप परागणकों, fire
+पर टिलयार्डेम्बिड्स कहा जाता है, के टिलयार्डेम्बी
+जीवाश्म हाल ही में किस देश में पाए गए थे?
+(A) ग्रीस
+(B) भारत
+(Cc) रूस
+(D) चीन
+a
+पा,
+aa 54. सुर्खियाँ बटोरने वाली लिस्बन घोषणा किस
+नी इकाई के संरक्षण से सम्बन्धित है?
+का
+(0) वायु
+(3) पर्वत
+(2) महासागर
+(2) मीठे पानी के ग्लेशियर
+23 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥/॥00॥000॥॥ | PTO.
+
+===== PDF page 24 =====
+55. Which of the following animals 6
+was not known to the people of
+the Indus Valley Civilization?
+(A) Bull
+(B) Horse
+(C) Elephant
+(D) None of the above
+56. Which of the following is not
+a UNESCO World Heritage Site?
+(A) Qutb Minar
+(B) Red Fort
+(C) India Gate
+(D) None of the above
+57. The concept of the Directive ।
+Principles of State Policy in
+the Indian Constitution was
+borrowed from the Constitution
+of
+(A) England
+(B) Switzerland
+(C) Ireland
+(D) None of the above
+9-C/FI/CC/PT-2023/20-A 24 ॥|
+Is 58. Sikkim became 8 full-fledged
+of State of the Union of India in
+(A) 974
+(B) 975
+(C) 976
+(D) None of the above
+ot 59. Which among the following
+5 currencies is the costliest?
+(A) Euro
+(B) Pound Sterling
+(C) US Dollar
+(D) None of the above
+ve 60. Bihar Government has planned
+in to make Bihar State ‘pollution-
+AS free’ by reducing carbon
+nd emissions by which year?
+(A) 2022
+(B) 2024
+(C) 2030
+(D) 2047
+24 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥७॥॥॥
+
+===== PDF page 25 =====
+55. निम्नलिखित में से कौन-सा जानवर सिधु घाटी |
+सभ्यता के लोगों को नहीं पता था?
+(5) बैल
+(3) घोड़ा
+(C) हाथी
+(0) उपर्युक्त में से कोई नहीं
+56. निम्नलिखित में से कौन-सा wert विश्व |
+धरोहर स्थल नहीं है?
+(A) कुतुब मीनार
+(3) लाल किला
+(C) इंडिया गेट
+(0) उपर्युक्त में से कोई नहीं
+57. भारतीय संविधान में राज्य के नीति-निदेशक |
+सिद्धांत की अवधारणा किस देश के संविधान से
+ली गई थी?
+(A) इंग्लैंड
+(3) स्विट्जरलैंड
+(C) आयरलैंड
+(0) उपर्युक्त में से कोई नहीं
+9-C/FI/CC/PT-2023/20-A 25 ॥
+टी 58. सिक्किम भारतीय संघ का पूर्ण राज्य बन गया
+(A) 9744
+(B) 9754
+(C) 9764
+(D) उपर्युक्त में से कोई नहीं
+59. निम्नलिखित में से कौन-सी मुद्रा सबसे
+‘a महँगी है?
+(A) यूरो
+(3) पाउंड स्टर्लिंग
+(2) यू० Wo डॉलर
+(0) उपर्युक्त में से कोई नहीं
+oF 60. बिहार सरकार ने किस वर्ष तक कार्बन उत्सर्जन
+से कम कर बिहार राज्य को ्रदूषण-मुक्त' बनाने
+की योजना बनाई है?
+(A) 2022
+(8) 2024
+(0) 2030
+(0) 2047
+25 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥ | ए..0.
+
+===== PDF page 26 =====
+6l. In Indian art, the construction ,
+of ‘SStupa’, ‘Chaitya’ and ‘Vihara’
+is related to which of the
+following?
+(A) Ajivika sect
+(B) Vaishnava sect
+(C) Buddhism
+(D) Shaiva sect
+62. In the context of Indian
+handicrafts, what is ‘Sujini’
+in Bihar?
+(A) A type of glassware
+(B) A metal craft
+(C) A type of embroidery
+(D) A type of clay pottery
+63. Consider the following
+statements regarding the
+Vikramshila University in
+Bihar :
+l. It was located | the
+present-day Banka district ,
+of Bihar.
+2. It was established by King
+GopalaI of the Pala
+dynasty.
+3. The ‘Vajrayana’ sect of
+Buddhism flourished here.
+4. Other subjects like
+Astronomy, Logic, Law,
+Grammar and Philosophy
+were also taught here. द
+Which of the above statements
+are incorrect?
+(A) 2 and 3
+(B) 4 and 4
+(C) 4 and 2
+(D) None of the above
+9-C/FI/CC/PT-2023/20-A 26 ||
+yn 64. Consider the following
+a’ statements :
+© The arrival of Babur into India
+led to the
+l. introduction of gunpowder
+in the subcontinent
+2. introduction of arch and
+dome in कीट region’s
+nD architecture
+Ww 3. establishment of Timurid
+dynasty in the region
+4. introduction of cannons in
+warfare
+Which of the above statements
+are correct?
+(A) Only l and 2
+कै (8) , 2 and 3
+a (C) 3 and 4
+(D) None of the above
+e
+ct 65. Which among the following
+ports was called Babul Makka
+g (Gate of Makka) during the
+la Mughal period?
+(A) Calicut
+of (B) Surat
+‘ (C) Cambay
+“e (D) Broach
+NV,
+Ly .
+66. ‘Ashta Pradhan’ was a Council
+of Ministers
+ts (A) in the Gupta administration
+(B) in the Chola administration
+(C) in the Maratha adminis-
+tration
+(D) in the Vijayanagara admin-
+istration
+26 ॥॥॥॥॥॥॥॥॥॥॥॥॥0॥॥ TU
+
+===== PDF page 27 =====
+6l. भारतीय कला में eq’, ‘ae’ और विहार' 0
+का निर्माण निम्नलिखित में से किससे सम्बन्धित
+है?
+(A) आजीविक सम्प्रदाय
+(3) वैष्णव सम्प्रदाय
+(0) बौद्ध धर्म
+(2) शैव सम्प्रदाय
+62. भारतीय हस्तशिल्प के सन्दर्भ में, बिहार में
+‘GRAY क्‍या है?
+(A) एक प्रकार का काँच का बर्तन
+(3) एक धातु शिल्प
+(C) एक प्रकार की कढ़ाई
+(2) एक प्रकार का मिट्टी का बर्तन
+63. बिहार में विक्रमशिला विश्वविद्यालय के सम्बन्ध
+में, निम्नलिखित कथनों पर विचार कीजिए : |
+l. यह बिहार के वर्तमान बांका जिले में
+स्थित था।
+2. इसकी स्थापना पाल वंश के राजा गोपाल
+प्रथम ने की थी।
+3. बौद्ध धर्म का aH सम्प्रदाय यहाँ
+फला-फूला।
+4. यहाँ खगोल-विज्ञान, ches, कानून,
+व्याकरण और दर्शन जैसे अन्य विषय भी
+पढ़ाए जाते थे। |
+उपर्युक्त में से कौन-से कथन गलत हैं?
+(A) 2 और 3
+(B) । और 4
+(20) ॥ और 2
+(0) उपर्युक्त में से कोई नहीं
+9-C/FI/CC/PT-2023/20-A 27 ॥
+ie 64. निम्नलिखित कथनों पर विचार कीजिए :
+गत भारत में बाबर के आगमन के कारण
+l. उपमहाद्वीप में बारूद का आगमन हुआ
+2. क्षेत्र की वास्तुकला में मेहराब और गुंबद
+का परिचय हुआ
+3. प्रदेश में तैमुरिड राजवंश की स्थापना हुई
+लि 4. युद्ध में तोपों की शुरुआत हुई
+4 उपर्युक्त में से कौन-से कथन सही हैं?
+(A) केवल 3k 2
+(B) ,23R3
+(20) 3 और 4
+(0) उपर्युक्त में से कोई नहीं
+न्ध
+65. निम्नलिखित में से किस बंदरगाह को मुगल-
+में काल के दौरान बाबुल मक्का (मक्का का द्वार)
+कहा जाता था?
+aA (A) कालीकट
+(B) सूरत
+हां (Cc) कैम्बे
+न, (0) ब्रोच
+भी
+66. “अपष्टप्रधान' मन्त्रिपरिषद्‌ थी
+(A) गुप्त प्रशासन में
+(3) चोल प्रशासन में
+(0) मराठा प्रशासन में
+(2) विजयनगर प्रशासन में
+27 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥ | PTO.
+
+===== PDF page 28 =====
+67. The painting of ‘Bodhisattva ह
+Padmapani’ is located at
+(A) Bagh
+(B) Ellora
+(C) Ajanta
+(D) Badami
+68. Consider the following
+statements :
+l. Fa-Hien was a _ Chinese
+pilgrim who visited India
+during the reign of Harsha.
+2. Hiuen Tsang was a Chinese
+Buddhist monk who visited
+India during the reign of
+Chandragupta II.
+Which of the above statements
+is/are correct?
+(A) Only 4
+(B) Only 2
+(C) Both l and 2
+(D) None of the above
+69. Match List-I with List-II :
+List—I List—II
+a. Charaka l. Mathematics
+b. Brahmagupta 2. Medicine
+c. Varahamihira 3. Playwright
+d. Vishakhadatta 4. Astrology
+Select the correct answer using
+the codes given below.
+(A) a b ८ d
+2 l 4 3
+(B) a b ८ d
+l 2 3 4
+(C) a b ८ d
+3 2 4 ॥
+(D) a b ८ d
+] 4 3 2
+9-C/FI/CC/PT-2023/20-A 28 ||
+7a 70. Who among the following
+introduced the Persian festival
+Nowruz in India?
+(A) Firuz Shah Tughlaq
+(B) Alauddin Khilji
+(C) Balban
+ig (D) Ututmish
+se 7l. Nathpanthis, Siddhas and Yogis
+ia made devotional religion popular
+. in
+se (A) Northern India
+od (B) Southern India
+of (C) Eastern India
+(D) Western India
+ts
+72. Consider the following
+statements regarding Wood’s
+Dispatch of 854 :
+l. It recommended English as
+the medium of instruction
+for higher studies.
+2. It laid stress on female
+education and _ vocational
+training.
+Which of the above statements
+is/are correct?
+(A) Only 4
+(B) Only 2
+g (C) Both l and 2
+(D) Neither l nor 2
+73. The Maithili language was
+started to develop during the
+reign of which of the following?
+(A) Chero dynasty
+(B) Oiniwar dynasty
+(C) Karnat dynasty
+(D) Pithipatis
+28 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥0॥॥॥
+
+===== PDF page 29 =====
+67. बोधिसत्त्व पद्मपाणि' की पेंटिंग स्थित है
+(A) बाग में
+(3) wary
+(0) अजंता में
+(2) बादामी में
+68. निम्नलिखित कथनों पर विचार कीजिए :
+l. फ़ाहियान एक चीनी तीर्थयात्री था, जो
+हर्ष के शासनकाल के दौरान भारत आया क्‍
+था।
+2. हेनत्सांग एक चीनी बौद्ध भिक्षु थे,
+जिन्होंने चंद्रगुप्त द्वितीय के शासनकाल के
+दौरान भारत का दौरा किया था।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?
+(A) केवल l
+(B) केवल 2
+(C) 3% 2 दोनों ,
+(D) उपर्युक्त में से कोई नहीं
+69. gt को सूची- से सुमेलित कीजिए :
+सूची-ा सूची-ा।
+8. चरक L. गणित
+9. ब्रह्मगुप्त 2. चिकित्सा
+०. वराहमिहिर 3. नाटककार
+d. विशाखदत्त 4. ज्योतिष
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+चुनिए।
+(A) a b ८ d
+2 4 4 3 |
+(B) a b ८ d
+] 2 3 4
+(C) a b ८ d
+3 2 4 ]
+(D) a b ८ d
+] 4 3 2
+9-C/FI/CC/PT-2023/20-A 29 ॥
+70. इनमें से किसने भारत में फ़ारसी त्योहार नौरोज़
+की शुरुआत की?
+(A) फ़िरोज शाह तुगलक
+(3) अलाउद्दीन खिलजी
+(C) बलबन
+= (0) इल्तुतमिश
+"7a, नाथपंथियों, सिद्धों और योगियों ने भक्ति धर्म
+थे, को किस क्षेत्र में लोकप्रिय बनाया?
+के (A) उत्तर भारत
+(B) दक्षिण भारत
+(0) पूर्व भारत
+(D) पश्चिम भारत
+72. वुड के 854 % प्रेषण के संबंध में,
+निम्नलिखित कथनों पर विचार कीजिए :
+l. इसने उच्च अध्ययन के लिए शिक्षा के
+माध्यम के रूप में अंग्रेजी की सिफारिश
+की।
+2. इसने महिला शिक्षा और व्यावसायिक
+प्रशिक्षण पर जोर दिया।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?
+(A) केवल l
+(B) केवल 2
+वर (20) ॥ और 2 दोनों
+(0) नतो । और न ही 2
+73. मैथिली भाषा का विकास निम्नलिखित में से
+किसके शासनकाल के दौरान शुरू हुआ?
+(A) चेरो राजवंश
+(3) ओइनिवार राजवंश
+(0) कर्नाट राजवंश
+(2) पिथिपति
+29 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥70॥87॥#ढ#॥क्‍क्‍ो [ ए...0.
+
+===== PDF page 30 =====
+74. Which city served as the capital
+of the ancient kingdom of
+Magadha during the early Vedic
+period?
+(A) Rajagriha
+(B) Campa
+(C) Vaishali
+(D) Pataliputra |
+75. Which of the following
+statements about the
+Vernacular Press Act is/are
+correct?
+l. It was enacted by Lord
+Lytton.
+2. It came to be known as a
+‘Gagging Act’.
+3. The Act was repealed by
+Lord Ripon.
+Select the correct answer using
+the codes given below. क्‍
+(A) Only l and 2
+(B) Only 2 and 3
+(C) Only 4
+(D) 4, 2 and 3
+76. Which of the following state-
+ments about Lord Mayo’s
+Resolution of 870 are correct?
+l. It was the first step that
+bifurcated Central and
+Provincial finances. |
+2. Provincial Governments द
+were empowered to admin-
+ister certain services.
+3. It attempted to _ rectify
+existing imparity.
+4. It focussed on the actual
+needs of the Provinces.
+9-C/FI/CC/PT-2023/20-A 30 ||
+al Select the correct answer using
+of the codes given below.
+ic (A) Only l and 2
+(B) Only I, 3 and 4
+(C) Only 2, 3 and 4
+(D) १4, 2, 3 and 4
+77. WNitisara an early book of
+politics, was written by
+8 (A) Kautilya
+‘ (B) Kamandaka
+(C) Charaka
+-d (D) None of them
+a 78. Futuhat-i-Alamgiriwas written by
+(A) Ishwardas Nagar
+)ए (3) Bhimsen
+(C) Haridas
+g (D) None of them
+79. According to Chinese source,
+Meghavarman, the ruler of
+Sri Lanka, sent a missionary to
+which of the following Gupta
+Kings for permission to build a
+Buddhist temple at Gaya?
+e- (A) Chandragupta I
+'S (B) Samudragupta
+te (C) Chandragupta II
+at (D) None of them
+व
+80. When was Bihar first separated
+ts from the Bengal Presidency
+~ under the British-ruled India?
+(A) 92
+fy
+(B) 936
+al (C) 947
+(D) None of the above
+30 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 31 =====
+74. प्रारंभिक वैदिक काल के दौरान कौन-सा शहर
+प्राचीन मगध साम्राज्य की राजधानी के रूप में
+कार्य करता था?
+(A) राजगृह
+(B) चम्पा
+(C) वैशाली
+(2) पाटलिपुत्र /
+75. वर्नाक्युलर प्रेस Uae के बारे में, निम्नलिखित में
+से कौन-सा/से कथन सही है/हैं?
+l. इसे लॉर्ड लिटन द्वारा अधिनियमित किया
+गया था।
+2. इसे ‘Atm अधिनियम के रूप में जाना |
+जाने लगा।
+3. इस अधिनियम को até रिपन ने निरस्त
+कर दिया था।
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+चुनिए।
+(A) केवल 3k 2
+(3) केवल 2 और 3 |
+(2) केवल l
+(0) ॥, 2 और 3
+76. लॉर्ड मेयो के 870 के संकल्प के बरे में,
+निम्नलिखित में से कौन-से कथन सही हैं?
+l. केंद्रीय और प्रांतीय वित्त को विभाजित
+करने वाला यह पहला कदम था।
+2. प्रांतीय सरकारों को कुछ सेवाएँ प्रशासित क्‍
+करने का अधिकार दिया गया।
+3. इसने मौजूदा असमानता को सुधारने का
+प्रयास किया।
+4. इसने प्रांतों की वास्तविक आवश्यकताओं
+पर ध्यान केंद्रित किया।
+9-C/FI/CC/PT-2023/20-A 3 ||
+हर नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+में चुनिए।
+(A) केवल 3k 2
+(B) केवल l, 3 और 4
+(C) केवल 2, 3 और 4
+(0) , 2, 3 और 4
+77. राजनीति की प्रारंभिक पुस्तक, नीतिसार, किसके
+द्वारा लिखी गई थी?
+में (A) कौटिल्य
+(B) कामन्दक
+या (C) चरक
+(0) इनमें से कोई नहीं
+" 78. फुदुह्वात-ए-आलमगीरी किसके द्वारा लिखी
+a गई थी?
+(A) ईश्वरदास नागर
+(3) भीमसेन
+तर (C) हरिदास
+(0) इनमें से कोई नहीं
+79. चीनी स्रोत के अनुसार, श्रीलंका के शासक
+मेघवर्मन ने गया में बौद्ध मंदिर बनाने की
+अनुमति के लिए निम्नलिखित में से किस गुप्त
+राजा के पास एक मिशनरी भेजा था?
+x (A) चंद्रगुप्त प्रथम
+ह (8) समुद्रगुप्त
+| (C) चंद्रगुप्त द्वितीय
+(0) इनमें से कोई नहीं
+Ta 80. कब बिहार पहली बार ब्रिटिश-शासित भारत के
+तहत बंगाल प्रेसीडेंसी से अलग हुआ था?
+करा (A) 92
+(B) 936
+aT} (C) 947
+(D) उपर्युक्त में से कोई नहीं
+SLU MMNIIIU UNTO OTM AAMT | P.TLO.
+
+===== PDF page 32 =====
+8l. Consider the following ु
+statements :
+l. Lake Victoria is the third
+largest freshwater lake in a
+the world by surface area.
+2. It is one of the great lakes b
+of Africa.
+3. It is bordered by ८
+four countries—Tanzania, d
+Uganda, Rwanda and
+Kenya.
+4. The only outflow from Lake
+Victoria is the Nile River,
+which exits the lake near
+Jinja, Uganda.
+Which of the above statements
+are incorrect?
+(A) 4 and 2
+(B) 2 and 4
+(C) 3 and 4 |
+(2) 4 and 3
+82. Consider the following state-
+ments regarding ‘heat wave’ :
+l. Heat wave is considered if
+the maximum temperature
+of a station reaches at least
+30 °C or more for plains.
+2. Heat wave is considered if
+the maximum temperature
+of a station reaches at least
+40°C or more for hilly
+regions.
+Which of the above statements द
+is/are correct?
+(A) Both l and 2
+(B) Only l
+(C) Only 2
+(D) Neither l nor 2
+9-C/FI/CC/PT-2023/20-A 32 ॥
+g 83. Match List-I with List-II :
+List—I List—II
+rd (Explorer) (Birthplace)
+in a. Christopher l. Portugal
+. Columbus
+oS b. Jacques Cartier 2. United
+Kingdom
+dV c. Sir Francis Drake 3. Italy
+a, d. Ferdinand Magellan 4. France
+id Select the correct answer using
+ce the codes given below.
+वि (A) a b ८ d
+भा. 3 4 2 ]
+(B) a b ८ d
+॥॥ 2 4 3
+ts (0098 b c d
+3 4 ॥॥ 2
+(D) a b ८ d
+] 4 2 3
+84. The emirates of UAE are
+(A) Abu Dhabi, Dubai, Sharjah,
+e- Ajman, Umm Al-Quwain,
+Fujairah, Ras Al-Khaimah
+if (B) Dubai, Sharjah, Ajman,
+re Jeddah, Kuwait, Bahrain,
+st Umm Al-Quwain
+(C) Umm Al-Quwain, Fujairah,
+if Ras Al-Khaimah, Riyadh,
+re Dammam, Taif, Dubai
+st (D) Sharjah, Abu Dhabi,
+ly Ajman, Fujairah, Dubai,
+Bahrain, Kuwait
+85. The river Subarnarekha
+ts originates near which of the
+following villages?
+(A) Ormanjhi
+(B) Mandar
+(C) Hehal
+(D) Nagri
+32 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 33 =====
+8. निम्नलिखित कथनों पर विचार कीजिए :
+l. सतह क्षेत्रफल के हिसाब से विक्टोरिया
+झील दुनिया की तीसरी सबसे बड़ी मीठे
+पानी की झील है।
+2. यह अफ्रीका की महान झीलों में से
+एक है।
+3. इसकी सीमा चार देशों--तंजानिया,
+युगांडा, रवांडा और Har से लगती है।
+4. विक्टोरिया झील से निकलने वाली
+एकमात्र धारा नील नदी है, जो युगांडा के
+जिजा के पास झील से बाहर निकलती
+है।
+उपर्युक्त में से कौन-से कथन गलत हैं?
+(A) ॥ और 2
+(3) 2 और 4
+(20) 3 और 4
+(0) ॥ और 3
+82. ‘de da’ के सम्बन्ध में, निम्नलिखित कथनों |
+पर विचार कीजिए :
+l. यदि किसी मैदानी इलाके का अधिकतम
+तापमान कम-से-कम 30 °C या इससे
+अधिक तक पहुँच जाता है, तो उसे हीट
+वेव माना जाता है।
+2. यदि किसी पहाड़ी इलाके का अधिकतम
+तापमान कम-से-कम 40 °C या इससे
+अधिक तक पहुँच जाता है, तो उसे हीट
+वेव माना जाता है। |
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं? द
+(A) ॥ और 2 दोनों
+(3) केवल
+(0) केवल 2
+(0) नतो ] और न ही 2
+9-C/FI/CC/PT-2023/20-A 33 ॥
+83. gt को सूची- से सुमेलित कीजिए :
+या सूची-ा सूची-ाा
+ic} (खोजकर्ता) (जन्मस्थान)
+a. ferent कोलंबस Ode
+a b. जैक्स कार्टियर 2. यूनाइटेड किंगडम
+०. सर फ्रांसिस ड्रेक 3. इटली
+TI, 4. wists treat 4. फ्रांस
+का नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+के रा ५ b ८ d
+ती 3 4 2 हि
+(B) a b ८ d
+] 2 4 3
+(C) a b ८ d
+3 4 ] 2
+(D) a b ८ d
+] 4 2 3
+न 84. यू० ए० ई० के रियासती राज्य हैं
+ri (A) अबू धाबी, दुबई, शारजाह, अजमान,
+उम्म अल-क्ैन, Boe, रास अल-
+TH खैमाह
+से (3) दुबई, शारजाह, अजमान, TEI, कुवैत,
+Te बहरीन, उम्म अल-कैन
+(2) SH अल-क्ैन, Hote, रास अल-
+गम खैमाह, रियाद, दम्मम, ताइफ़, दुबई
+से (20) शारजाह, अबू धाबी, अजमान, फ़ुजैराह,
+गीट दुबई, बहरीन, कुवैत
+85. सुवर्णरेखा नदी निम्नलिखित में से किस गाँव के
+पास से निकलती है?
+(A) ओगसमांझी
+(3) मंदार
+(0) हेहल
+(D) नगरी
+33 ॥॥॥॥॥॥॥॥॥॥॥॥॥#॥॥॥॥॥॥॥॥॥॥ | P.TLO.
+
+===== PDF page 34 =====
+86. Which of the following National ै
+Parks/Wildlife Sanctuaries are
+in Bihar?
+l. Valmiki National Park
+2. Dudhwa National Park
+3. Gajner Wildlife Sanctuary
+4. Bhimbandh Wildlife ु
+Sanctuary
+Select the correct answer using
+the codes given below.
+(A) l and 4
+(B) 2 and 3
+(0) l and 3
+(D) 2 and 4
+87. Consider the following
+statements regarding the
+‘Gangetic Dolphin’ :
+l. The Gangetic River Dolphin
+has been categorized as (
+‘endangered’ under the
+IUCN’s Red List.
+2. It does not have
+a crystalline eye lens
+rendering it effectively
+blind.
+3. Navigation and _ hunting
+are carried out using
+echolocation.
+4. It has been’ recognized
+as India’s National Aquatic
+Animal.
+Which of the above statements
+are correct?
+(A) Only , 2 and 4
+(B) Only 2, 3 and 4
+(C) Only , 3 and 4
+(D) All of the above
+9-C/FI/CC/PT-2023/20-A 34 |
+al 88. The other name of river Gandak
+re is
+(A) Burhi Gandak
+(B) Mahananda
+(C) Narayani
+। (D) Punpun
+89. Gold is found in which of the
+ry following districts of Bihar?
+ig (A) Munger
+(B) Saran
+(C) Siwan
+(D) Jamui
+90. The Triveni Canal has been
+constructed on which of the
+following rivers?
+g (A) Kosi
+e (B) Sone
+(C) Gandak
+in (D) Mayurakshi
+AS 9l. Assertion (A) :
+we Rich placer deposits of gold
+are found on the Ghana coast
+ve and gold-bearing veins are
+i, found in Brazil.
+y Reason (R) :
+ig At some points of time, these
+g continents were joined
+together along the Atlantic
+d coast.
+ic Select the correct answer.
+(A) Both A and R are true and
+ts R is the correct explanation
+of A
+(B) Both A and R are true
+but R is not the correct
+explanation of A
+(C) A is false but R is true
+(D) A is true but R is false
+34 ॥॥॥॥॥॥॥॥॥|॥॥॥॥॥॥॥॥॥
+
+===== PDF page 35 =====
+86. निम्नलिखित में से कौन-से राष्ट्रीय उद्यान/
+वन्यजीव अभयारण्य बिहार में हैं?
+l. वाल्मीकि राष्ट्रीय उद्यान
+2. दुधवा राष्ट्रीय उद्यान
+3. TR वन्यजीव अभयारण्य
+4. भीम बांध वन्यजीव अभयारण्य |
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+चुनिए।
+(A) | और 4
+(3) 2 और 3
+(0) ॥ और 3 क्‍
+(0) 2 और 4
+87. गैंगेटिक डॉल्फिन' के सम्बन्ध में, निम्नलिखित
+कथनों पर विचार कीजिए :
+l. गंगा नदी की डॉल्फिन को आइ० Fo
+सी० एन० की रेड लिस्ट के तहत
+‘gaara’ जीव के रूप में वर्गीकृत किया 6
+गया है।
+2. इसमें कोई क्रिस्टलीय नेत्र लेंस नहीं है,
+जो इसे प्रभावी रूप से अंधा बना देती है।
+3. यह इकोलोकेशन का उपयोग कर आगे
+बढ़ती है और शिकार करती है।
+4. इसे भारत के राष्ट्रीय जलीय जीव के रूप
+में मान्यता दी गई है।
+उपर्युक्त में से कौन-से कथन सही हैं?
+(A) केवल l, 2 और 4
+(3) केवल 2, 3 और 4
+(2) केवल l, 3 और 4
+(0) उपर्युक्त सभी
+9-C/FI/CC/PT-2023/20-A 35 |
+i/ 88. गंडक नदी का दूसरा नाम है
+(A) बूढ़ी गंडक
+(3) Herat
+(C) नारायणी
+(2) 3a
+89. बिहार के निम्नलिखित में से किस जिले में सोना
+पाया जाता है?
+त्तर मुंगेर
+(A) मुंगेर
+(3) सारण
+(C) सिवान
+(0) जमुई
+90. fact नहर का निर्माण निम्नलिखित में से किस
+नदी पर किया गया है?
+a (A) कोसी
+(B) सोन
+, (C) गंडक
+- (D) मयूराक्षी
+या QOl. अभिकथन (A) :
+घाना तट पर सोने के समृद्ध प्लेसर जमाव
+है, पाए जाते हैं और ब्राजील में सोने की शिराएँ
+है। पाई जाती हैं।
+गे कारण (२) :
+किसी समय ये महाद्वीप अटलांटिक तट के
+sq साथ एकसाथ संयुक्त थे।
+सही उत्तर चुनिए।
+(A) AMR सही हैं और R, AA
+सही व्याख्या है
+(3) A और R दोनों सही हैं RR, A की
+सही व्याख्या नहीं है
+(C) & गलत है पर [२ सही है
+(20) & सही है पर [२ गलत है
+35 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥ [7?..0.
+
+===== PDF page 36 =====
+92. Bihar’s geographical structure '
+consists of rock systems. Match
+the rock systems with their
+descriptions :
+a. Dharwar rock l. Created by the
+system rapid deposi-
+tion of alluvium
+by Himalayan
+and Peninsular
+rivers
+b. Vindhyan rock 2. Can be found
+system in the West
+Champaran
+district
+c. Quaternary 3. Part of the
+rock system oldest Archaean
+rock system
+d. Tertiary rock 4. Sandstone,
+system limestone, |
+dolomite,
+quartzite and
+shale are the
+main constitu-
+ents of this rock
+system
+Select the correct answer using
+the codes given below.
+(A) a b ८ d
+3 4 l 2 ।
+(B) a b ८ d
+] 3 2 4
+(C) a b ८ d
+2 3 4 ॥
+(D) a b ८ d
+4 2 3 ॥
+9-C/FI/CC/PT-2023/20-A 36 ||
+re 93. Which one of the following is the
+sh world’s richest region from a
+‘ir marine biodiversity perspective,
+comprising twenty-one islands
+with estuaries, beaches, forests
+€ .
+है of the nearshore environment,
+‘ sea grasses, coral reefs, salt
+m.
+no marshes and mangroves?
+ar (A) Gulf of Mannar Biosphere
+Reserve
+id ; ;
+st (B) Nanda Devi Biosphere
+Reserve
+(C) Sunderbans Biosphere
+€ Reserve
+in
+(D) Nilgiri Biosphere Reserve
+94. What is the local time of
+Thimphu (Bhutan) located at
+व 90° East longitude when the
+€ time at Greenwich (0°) is 2:00
+I- noon?
+>k
+(A) 6:00 p.m.
+(B) 4:00 p.m.
+38
+(C) 7:00 p.m.
+(D) 6:00 a.m.
+95. Which of the following state-
+ments is correct?
+(A) Natural gas is found in
+Dharwar rock formation.
+(B) Mica is found in Kodarma.
+(C) Cuddapah series is famous
+for diamonds.
+(D) Petroleum reserves’ are
+found in Aravalli hills.
+36 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 37 =====
+92. बिहार की भौगोलिक संरचना चट्टानी प्रणालियों
+से बनी है। चट्टानी प्रणालियों का उनके विवरण
+से मिलान कीजिए :
+a. धारवाड़ चट्टान प्रणली =. हिमालयी और
+प्रायद्वीपीय नदियों द्वारा
+मिट्टी आदि के dia
+जमाव से निर्मित
+9. विध्यन चट्टान प्रणली 2. पश्चिमी चंपारण जिले
+में पाई जा सकती है
+८. काटरनरी चट्टान प्रणाली 3. सबसे पुराने आर्कियन
+रॉक सिस्टम का हिस्सा
+है
+d. तृतीयक चट्टान प्रणाली 4. बलुआ पत्थर, चूना
+पत्थर, डोलोमाइट,
+क्वार्टनाइट और शेल
+इस चट्टान प्रणाली के
+मुख्य घटक हैं
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+चुनिए।
+(A) a b ८ d
+3 4 है। 2 ।
+(B) a b ८ d
+] 3 2 4
+(C) a b ८ d
+2 3 4 ]
+(D) a b ८ d
+4 2 3 है।
+9-C/FI/CC/PT-2023/20-A 37 ॥
+at 93. निम्नलिखित में से कौन-सा समुद्री जैव
+UT विविधता के दृष्टिकोण से दुनिया का सबसे
+समृद्ध क्षेत्र है, जिसमें ज्वारनदमुख, समुद्र तट,
+निकट-तटीय पर्यावरण के जंगल, समुद्री घास,
+प्रवाल भित्तियाँ, नमक दलदल और मैंग्रोव के
+ग साथ इक्कीस द्वीप शामिल हैं?
+(A) Far की खाड़ी बायोस्फीयर रिजर्व
+। (3) नंदा देवी बायोस्फीयर रिजर्व
+(0) सुंदरबन बायोस्फीयर रिजर्व
+| (D) नीलगिरी बायोस्फीयर रिजर्व
+TT
+94. 90° पूर्वी देशांतर पर स्थित थिम्पू (भूटान) का
+स्थानीय समय निर्धारित कीजिए, जब ग्रीनविच
+(0°) में दोपहर 2:00 बजे का समय है।
+(0) 6:00 9.77.
+(B) 4:00 p.m.
+त्तर (C) 7:00 p.m.
+(D) 6:00 a.m.
+95. निम्नलिखित में से कौन-सा कथन सही है?
+(A) धारवाड़ चट्टान संरचना में प्राकृतिक गैस
+पाई जाती है।
+(8) aye कोडरमा में पाया जाता है।
+(C) कडप्पा श्रृंखला हीरों के लिए प्रसिद्ध है।
+(0) पेट्रोलियम भंडार अरावली पहाड़ियों में
+पाए जाते हैं।
+37 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥ | P.TLO.
+
+===== PDF page 38 =====
+96. How many latitudes are there '
+on the globe drawn at | degree
+interval?
+(A) 80
+(B) 78
+(C) 79
+(D) None of the above
+97. The average height of the Kosi
+plain from mean sea level is
+(A) 300 m l
+(B) 50 m
+(C) 30 m
+(D) None of the above
+9-C/FI/CC/PT-2023/20-A 38 ॥
+re 98. On which plateau, the Tropic of
+36 Cancer and the Indian Standard
+Time Line intersect each other?
+(A) Bundelkhand
+(B) Baghelkhand
+(C) Malwa
+(D) None of the above
+99. Which district of Uttarakhand
+is not situated along the Tibbet
+boundary?
+(A) Uttarkashi
+(B) Chamoli
+(C) Almora
+Si
+(D) None of the above
+00. Where does the El Nino current
+flow?
+(A) The Pacific Ocean
+(B) The Indian Ocean
+(C) The Bay of Bengal
+(D) More than one of the above
+38 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 39 =====
+96. ग्लोब पर | डिग्री के अन्तराल पर खींची गई |
+अक्षांश रेखाएँ कितनी हैं?
+(A) 80
+(B) 78
+(0) 79
+(0) उपर्युक्त में से कोई नहीं |
+97. कोसी मैदान की माध्य समुद्र तल से औसत
+ऊँचाई है
+(A) 300 मीटर
+]
+(8) 50 मीटर
+(0) 30 मीटर
+(0) उपर्युक्त में से कोई नहीं
+9-C/FI/CC/PT-2023/20-A 39 ||
+गई 98. किस पठार पर कर्क-रेखा तथा भारतीय मानक
+समय रेखा एक-दूसरे को काटती हैं?
+(A) बुन्देलखण्ड
+(3) बघेलखण्ड
+(C) मालवा
+(0) उपर्युक्त में से कोई नहीं
+99. उत्तराखण्ड का कौन-सा जिला तिब्बत सीमा से
+नहीं लगा है?
+(5) उत्तरकाशी
+(3) चमोली
+(0) अलमोड़ा
+व्रत
+(0) उपर्युक्त में से कोई नहीं
+00. एल नीनो धारा कहाँ प्रवाहित होती है?
+(8) प्रशान्त महासागर
+(8) हिन्द महासागर
+(2) बंगाल की खाड़ी
+(0) उपर्युक्त में से एक से अधिक
+39 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥ [ ए..0.
+
+===== PDF page 40 =====
+0l. Consider the following
+statements about the collegium
+system :
+l. The Supreme Court
+collegium is a five-member
+body, which is headed by
+the incumbent Chief Justice
+of India (CJI) and comprises
+four other seniormost
+Judges of the Court at that
+time.
+2. The Parliament by law
+has evolved the collegium
+system.
+3. The Judges of the Supreme l
+Court and High Courts are
+appointed only through the
+collegium system.
+4. The collegium system was
+introduced in the year 993
+by Justice P. N. Bhagwati
+in the landmark First
+Judges Case.
+Which of the above statements
+is/are correct?
+(A) Only 4
+(B) l and 2
+(C) 3 and 4
+(2) 4 and 3
+02. Consider the following
+statements regarding the 42nd
+Amendment to the Constitution
+of India : 7
+l. It added three words
+to the Preamble—‘Socialist’,
+‘Secular’ and ‘Integrity’.
+2. It added eight Fundamental
+Duties to the Constitution.
+3. It added new Directive
+Principles, i.e., Article 39A,
+Article 43A and Article 47.
+9-C/FI/CC/PT-2023/20-A 40 |
+ig 4. It granted power to the
+m President, in consultation
+with the Election Commis-
+rt sion, to disqualify members
+er of the State Legislatures.
+oY Which of the above statements
+ve are incorrect ?
+38
+st (A) l and 2
+at (B) 3 and 4
+w (C) 2 and 3
+m (D) l and 4
+e 03. The specifications required for
+re a community to be declared as
+€ a Scheduled Tribe are
+l. indications of primitive traits
+३5
+)3 2. distinctive culture
+iti 3. shyness of contact with the
+st community at large
+4. backwardness and geogra-
+ts phical isolation
+Which of the above are correct?
+(A) Only l and 2
+(B) Only 2, 3 and 4
+(C) Only , 3 and 4
+हे (D) All of the above
+mn
+04. From which country, the Indian
+is Constitution has taken reference
+: for the idea of the Fundamental
+ह Rights?
+al (A) Ireland
+lL. (B) United States of America
+. (C) United Kingdom
+7 (D) Canada
+40 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 41 =====
+0i. कॉलेजियम प्रणाली के बारे में, निम्नलिखित
+कथनों पर विचार कीजिए :
+l. सुप्रीम कोर्ट कॉलेजियम एक पाँच-
+सदस्यीय निकाय है, जिसकी अध्यक्षता
+भारत के मौजूदा मुख्य न्यायाधीश
+(सी० जे० आइ०) करते हैं और उस
+समय इसमें न्यायालय में कार्यरत चार
+अन्य ate न्यायाधीश शामिल
+होते हैं।
+2. संसद ने विधि द्वारा कॉलेजियम प्रणाली
+का आरम्भ किया है।
+3. उच्चतम न्यायालय और उच्च न्यायालयों ।
+के न्यायाधीशों की नियुक्ति कॉलेजियम
+प्रणाली के माध्यम से ही की जाती है।
+4. कॉलेजियम प्रणाली की शुरुआत वर्ष
+993 में न्यायाधीश tho Wo भगवती
+के ऐतिहासिक फर्स्ट जज मामले के
+उपलक्ष्य में की गई थी।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?
+(A) केवल l
+(3) ॥ और 2
+(20) 3 और 4
+(0) ॥ और 3
+02. भारतीय संविधान के 42वें संशोधन के सम्बन्ध
+में, निम्नलिखित कथनों पर विचार कीजिए :
+l. इसने vera में तीन शब्द जोड़े
+--समाजवाद',  धर्मनिरपेक्ष और l
+“अखंडता |
+2. इसने संविधान में आठ मौलिक कर्तव्य
+जोड़े।
+3. इसने नए निदेशक-सिद्धान्त जोड़े, यानी,
+अनुच्छेद 390, अनुच्छेद 43A और
+अनुच्छेद 47.
+9-C/FI/CC/PT-2023/20-A 4 |l
+Td 4. इसके द्वारा राष्ट्रपति को चुनाव आयोग के
+परामर्श से राज्य विधान-सभाओं/
+I मण्डलों के सदस्यों को अयोग्य घोषित
+ता करने का अधिकार प्रदान किया गया।
+ra उपर्युक्त में से कौन-से कथन गलत हैं?
+उस और
+पर (A) 4 और 2
+Ta (B) 3 और 4
+(0) 2 और 3
+ली (0) । और 4
+यों 03. किसी समुदाय को अनुसूचित जनजाति के रूप
+गम में घोषित करने के लिए आवश्यक विशिष्टताएँ हैं
+र्ष l. आदिम लक्षणों के संकेत
+ती 2. विशिष्ट संस्कृति
+के 3. बड़े पैमाने पर समुदाय के साथ सम्पर्क
+में शर्म
+4. पिछड़ापन एवं भौगोलिक अलगाव
+उपर्युक्त में से कौन-से सही हैं?
+(A) केवल 3k 2
+(B) केवल 2, 3 और 4
+न्ध (2) केवल l, 3 और 4
+(0) उपर्युक्त सभी
+ड़े
+और 04. भारतीय संविधान में मौलिक अधिकारों के
+विचार का सन्दर्भ किस देश से लिया गया है?
+व्य (A) आयरलैंड
+(8) संयुक्त राज्य अमेरिका
+गैर (0) यूनाइटेड किंगडम
+(20) कनाडा
+40 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥0॥॥॥॥॥॥ [ ए..0.
+
+===== PDF page 42 =====
+05. Untouchability is abolished l
+by which Article of the Indian
+Constitution?
+(A) Article 4
+(B) Article 5
+(C) Article 7
+(D) Article 22
+06. The authority to determine the a
+number of Judges in a High
+Court rests with which of the b
+following entities?
+(A) The President c
+(B) The Chief Minister of the
+State 4
+(C) The Prime Minister
+(D) The Parliament
+07. The Fifth Schedule deals with
+the governance and protection of
+the interests of which specific
+group of people?
+(A) Scheduled Castes
+(B) Religious Minorities
+(C) Scheduled Tribes
+(D) Linguistic Minorities
+08. In which case(s) did _ the
+Supreme Court of India give
+for the first time the doctrine
+of ‘basic structure’ of the
+Constitution?
+(A) Golaknath vs. State of
+Punjab
+(B) Kesavananda Bharati vs.
+State of Kerala
+(C) Minerva Mills vs. Union of
+India
+(D) Both (A) and (8)
+9-C/FI/CC/PT-2023/20-A 42 ||
+>d 09. Match the following political
+in parties listed in List-I with their
+years of establishment in
+List-II :
+List—I List—II
+(Political Parties) (Years of
+Establishment)
+xe a. Communist Party l. 964
+h of India (Marxist)
+३6 9. Communist Party 2. 4998
+of India
+c. Bahujan Samaj 3. 925
+36 Party
+व. All India Trinamool 4. 984
+Congress (AITC)
+Select the correct answer using
+हि the codes given below.
+O
+ic (A) a b Cc d
+] 3 4 2
+(B) a b ८ d
+2 l 4 3
+(C) a b ८ d
+2 l 3 4
+e (D) a b Cc d
+ve 3 4 ॥॥ 2
+e
+३€ 0. Under which Article(s), the
+Speaker can allow any member
+of of the House to speak in his/her
+mother tongue?
+Ss. (A) Article 0 (])
+(B) Article 22 (2)
+of (0) Article 20 (॥)
+(D) Both (A) and (B)
+42 ॥॥॥॥॥॥॥॥॥॥॥॥॥0
+
+===== PDF page 43 =====
+05. भारतीय संविधान के किस अनुच्छेद द्वारा ]
+अस्पृश्यता को समाप्त किया गया है?
+(A) अनुच्छेद 4
+(B) अनुच्छेद 5
+(C) अनुच्छेद 7
+(D) अनुच्छेद 22
+06. उच्च न्यायालय में न्यायाधीशों की संख्या I
+निर्धारित करने का अधिकार निम्नलिखित में से |
+किसके पास है?
+(A) राष्ट्रपति ‘
+(B) राज्य के मुख्यमंत्री
+(0) प्रधानमंत्री
+(2) संसद
+07. पाँचवीं अनुसूची किस विशिष्ट समूह के लोगों के
+शासन और हितों की सुरक्षा से सम्बन्धित है?
+(A) अनुसूचित जाति
+(3) धार्मिक अल्पसंख्यक
+(0) अनुसूचित जनजाति
+(2) भाषाई अल्पसंख्यक
+08. भारतीय सर्वोच्च न्यायालय ने किस/किन ]
+मुकदमे /मुकदमों में सर्वप्रथम संविधान के
+‘Wet ढाँचे' का सिद्धांत दिया?
+(8) गोलकनाथ बनाम पंजाब राज्य
+(3) केशवानन्द भारती बनाम केरल राज्य
+(0) मिनर्वा fea बनाम भारतीय संघ
+(2) (A) और (3) दोनों
+9-C/FI/CC/PT-2023/20-A 43 ||
+रा 09. सूची- में सूचीबद्ध राजनीतिक दलों को
+सूची-ा में उनकी स्थापना के वर्ष के साथ
+सुमेलित कीजिए :
+सूची-ा सूची-ाा
+(राजनीतिक दल) (स्थापना के वर्ष)
+a. भारतीय कम्युनिस्ट पार्टी l. 964
+(मार्क्सवादी)
+या b. भारतीय कम्युनिस्ट पार्टी 2. 998
+a c. बहुजन समाज पार्टी 3. 925
+6. ऑल इन्डिया तृणमूल काँग्रेस. 4. 984
+(To आइ० टी० सी०)
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+चुनिए।
+(A) a b ८ d
+के ] 3 4 2
+(B) a b ८ d
+2 ] 4 3
+(C) a b ८ d
+2 ] 3 4
+(D) a b ८ d
+3 4 ] 2
+Pal 0. किस/किन अनुच्छेद/अनुच्छेदों के अन्तर्गत
+के अध्यक्ष सदन के किसी सदस्य को उसकी
+मातृभाषा में बोलने की इजाजत दे सकता है?
+(A) अनुच्छेद 0 (l)
+(B) अनुच्छेद 22 (2)
+(C) अनुच्छेद 20 (I)
+(D) (A) और (B) दोनों
+43 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥0॥ P.T.O.
+
+===== PDF page 44 =====
+lll. The Foreign Exchange Reserves 4
+(FER) of RBI include which of
+the following?
+l. Foreign Currency Assets
+(FCA)
+2. Gold
+3. Special Drawing Rights
+(SDR)
+4. Reserve Tranche Position
+Select the correct answer using
+the codes given below.
+(A) Only l and 2
+(B) Only 2, 3 and 4
+(C) Only , 2 and 3
+(D) All of the above
+2. Consider the following
+statements about ‘Rules. of
+Origin’ :
+l. Rules of Origin are the
+criteria needed to determine
+the national source of a
+product.
+2. Rules of Origin help the
+custom agencies to know
+what regulations and fees
+apply to a given product.
+3. These are used for the
+purpose of trade statistics.
+4. Their importance is derived
+from the fact that duties
+and restrictions in several
+cases depend upon the
+sources of imports.
+Which of the above statements
+are correct?
+(A) Only l and 2
+(B) Only 3 and 4
+(C) Only , 3 and 4
+(D) All of the above
+9-C/FI/CC/PT-2023/20-A 44 ॥|
+38 3. Consider the following
+of statements about infant
+mortality rate :
+ts l. It is the probability of dying
+between birth and exactly
+l year of age, expressed per
+ts 0000 live births.
+2. The infant mortality rate in
+the year 950 was 89-6.
+3. In the year 209, the infant
+38 mortality rate was 30.
+4. As per the Sample
+Registration System (SRS)
+Bulletin of Registrar
+General of India (RGI), the
+State with the highest
+infant mortality rate in the
+ig year 20l9 was Uttar
+of Pradesh.
+Which of the above statements
+ie are correct?
+ie (A) 4, 2 and 3
+a (B) 2, 3 and 4
+(C) Only 2 and 3
+ie (D) l and 4
+Ww 4. Human capital formation as
+25 a concept is better explained
+in terms of a process, which
+ie enables
+5. l. individuals of a country to
+d accumulate more capital
+2g 2. increasing the knowledge
+al 3. increasing the skill levels
+ie 4. increasing the knowledge,
+skill levels and capacities of
+ts the people of the country
+Select the correct answer using
+the codes given below.
+(A) Only 4
+(B) l and 2
+(C) 3 and 4
+(D) Only 4
+44 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥00।॥
+
+===== PDF page 45 =====
+lll. आर० बी० आइ० के विदेशी मुद्रा भंडार ]
+(एफ० ई० आर०) में, निम्नलिखित में से
+कौन-से शामिल हैं?
+l. विदेशी मुद्रा परिसम्पत्तियाँ (एफ० सी० ए०)
+2. सोना
+3. विशेष आहरण अधिकार (एस० डी० आर०)
+4. आरक्षित किश्त स्थिति
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+चुनिए।
+(A) केवल और 2
+(3) केवल 2, 3 और 4
+(C) केवल , 2 और 3
+(0) उपर्युक्त सभी
+2. उत्पत्ति के नियम के बारे में, निम्नलिखित
+कथनों पर विचार कीजिए :
+l. उत्पत्ति के नियम किसी उत्पाद के राष्ट्रीय
+स्रोत को निर्धारित करने के लिए
+आवश्यक मानदण्ड हैं।
+2. उत्पत्ति के नियम कस्टम एजेंसियों को यह ]
+जानने में मदद करते हैं कि किसी दिए गए
+उत्पाद पर कौन-से नियम और कौन-से
+शुल्क लागू होते हैं।
+3. इनका उपयोग व्यापार सांख्यिकी के
+प्रयोजन के लिए किया जाता है।
+4. उनका महत्त्व इस तथ्य से प्रमाणित होता
+है कि कई मामलों में कर और प्रतिबन्ध
+आयातों के स्रोतों पर निर्भर करते हैं।
+उपर्युक्त में से कौन-से कथन सही हैं?
+(A) केवल 3k 2
+(B) केवल 3 और 4
+(C) केवल l, 3 और 4
+(D) उपर्युक्त सभी
+9-C/FI/CC/PT-2023/20-A 45 |
+rT 3. Roya दर के बारे में, निम्नलिखित Hei
+से पर विचार कीजिए :
+l. यह शिशु के जन्म से लेकर ठीक | वर्ष
+)) की आयु के बीच मृत्यु की सम्भावना है,
+जो प्रति 0000 जीवित जन्मों पर
+व्यक्त की जाती है।
+>) 2. वर्ष 950 4 शिशु मृत्यु दर 89-6
+थी।
+त्तर 3. वर्ष 209 8 शिशु मृत्यु दर 30 थी।
+4. (er wea ऑफ sem
+(आर० जी० आइ०) के सैंपल रजिस्ट्रेशन
+सिस्टम (एस० आर० एस०) के बुलेटिन
+के अनुसार उत्तर प्रदेश, वर्ष 209 4
+सबसे अधिक शिशु मृत्यु दर वाला
+राज्य था।
+Td उपर्युक्त में से कौन-से कथन सही हैं?
+(A) , 2 और 3
+ich (B) 2,3 और 4
+नए (C) केवल 2 और 3
+(0) । और 4
+TE 4. एक अवधारणा के रूप में मानव पूँजी निर्माण
+गए की बेहतर व्याख्या एक प्रक्रिया के सन्दर्भ में की
+a जाती है, जो सक्षम बनाती है
+l. किसी देश के व्यक्तियों द्वारा अधिक पूँजी
+के संचय करने को
+2. ज्ञान में वृद्धि करने को
+ता 3. कौशल स्तरों में वृद्धि करने को
+“2 4. देश के लोगों के ज्ञान, कौशल स्तरों और
+क्षमताओं में वृद्धि करने को
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+चुनिए।
+(A) केवल l
+(3) ॥ और 2
+(20) 3 और 4
+(D) केवल 4
+45 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥ | PTO.
+
+===== PDF page 46 =====
+5. Consider the following state-
+ments regarding insolvency and
+bankruptcy :
+l. Bankruptcy refers to a
+financial state in which
+an individual or entity is
+unable to pay off their debts
+as they become due.
+2. Insolvency refers to a legal
+process, where the assets of
+the debtor are liquidated or
+reorganized for the benefit
+of creditors.
+3. Bankruptcy is a_ state
+whereas insolvency is the
+conclusion.
+4. The Insolvency and
+Bankruptcy Board of India
+(IBBI) is the regulatory body
+responsible for overseeing
+insolvency and bankruptcy
+proceedings.
+Which of the above statements
+is/are correct?
+(A) l, 2 and 3
+(B) 2, 3 and 4
+(C) Only 4
+(D) Only l and 2
+6. In which year was the Industrial
+Policy Resolution adopted?
+(A) 956
+(B) 954
+(C) 952
+(2) 950
+9-C/FI/CC/PT-2023/20-A 46 |
+e- 7. Consider the following state-
+id ments about the Production-
+Linked Incentive (PLI) scheme :
+a l. The scheme offers a
+h production-linked incentive
+is to boost domestic manufac-
+ts turing and attract large
+investments in mobile
+al phone manufacturing and
+of specified electronic
+components.
+or
+‘it 2. The scheme has_ two
+categories of applicants,
+te namely, global companies
+१6 and domestic companies.
+3. The scheme shall extend an
+id average incentive of around
+ia 8% on net incremental sales
+ly (over base year) of goods
+ig manufactured in India and
+Cy covered under the target
+segment, to eligible
+companies, for a period of
+ts six years.
+4. The target segment under
+PLI shall include (i) laptops,
+(ii) tablets, (iii)  all-in-
+one PCs, (iv) servers and
+(v) Ultra-Small Form Factor
+(USFF).
+Which of the above statements
+al are incorrect?
+(A) l and 4
+(B) 2 and 4
+(C) l and 3
+(D) 2 and ३
+46 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 47 =====
+5. दिवाला और शोधन अक्षमता के सम्बन्ध में, ]
+निम्नलिखित कथनों पर विचार कीजिए :
+l. शोधन अक्षमता से तात्पर्य उस वित्तीय
+स्थिति से है, जिसमें कोई व्यक्ति या
+संस्था बकाया होने पर अपने ऋणों का
+भुगतान करने में असमर्थ होता है।
+2. दिवाला एक कानूनी प्रक्रिया को सन्दर्भित
+करता है, जहाँ देनदार की सम्पत्ति
+लेनदारों के लाभ के लिए समाप्त या
+पुनर्गठित की जाती है।
+3. शोधन अक्षमता एक अवस्था है, जबकि
+दिवाला निष्कर्ष है।
+4. भारतीय दिवाला और शोधन अक्षमता
+बोर्ड (आइ० बी० बी० आइ०) दिवाला
+और शोधन अक्षमता कार्यवाही की
+देखरेख के लिए जिम्मेदार नियामक
+निकाय है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?
+(A) ,23R3
+(B) 2, 3 और 4
+(0) केवल 4
+(0) केवल और 2
+6. औद्योगिक नीति संकल्प किस वर्ष अपनाया
+गया?
+(A) 956
+(B) 954
+(0) 952
+(0) 950
+9-C/FI/CC/PT-2023/20-A 47 ||
+में, l7. उत्पादन-सम्बद्ध प्रोत्साहन (पी० एल० आइ०)
+योजना के बारे में, निम्नलिखित कथनों पर
+विचार कीजिए :
+iP |
+का l. यह योजना घरेलू विनिर्माण को बढ़ावा
+देने और मोबाइल फोन विनिर्माण तथा
+निर्दिष्ट इलेक्ट्रॉनिक घटकों में बड़े निवेश
+fa को आकर्षित करने के लिए उत्पादन a
+त्ति जुड़े प्रोत्साहन की पेशकश करती है।
+या
+2. इस योजना में आवेदकों की दो श्रेणियाँ
+हैं, वैश्विक कम्पनियाँ और घरेलू
+कि कम्पनियाँ
+कम्पनियाँ।
+ता 3. यह योजना पात्र कम्पनियों को छः वर्षों
+ला की अवधि के लिए भारत में निर्मित और
+की लक्ष्य श्रेणी में शामिल वस्तुओं की शुद्ध
+Ed वृद्धिशील बिक्री (आधार वर्ष पर) पर
+लगभग 8% का औसत प्रोत्साहन प्रदान
+करती है।
+4, lo एल० आइ० के तहत लक्ष्य श्रेणी में
+(i) लैपटॉप, (ii) टैबलेट, (iii) ऑल-
+इन-वन पी० alo (iv) सर्वर और
+(५) अल्ट्रा-स्मॉल फॉर्म फैक्टर (Yo एस०
+एफ० एफ०) शामिल होंगे।
+उपर्युक्त में से कौन-से कथन गलत हैं?
+या
+(A) | और 4
+(3) 2 और 4
+(20) ॥ और 3
+(0) 2 और 3
+47 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥४ए७७७७॥ [| ए...0.
+
+===== PDF page 48 =====
+8. Consider the following statements
+regarding the SVAMITVA scheme :
+l. It is a Central Sector
+Scheme under the Ministry
+of Mines.
+2. This scheme seeks _ to
+create geopositioning infra-
+structure like CORS
+network to benchmark the
+location and provides five
+centimetre level accuracy.
+3. CORS means Cross-Origin
+Resource Sharing.
+4. The scheme is a reformative
+step towards establishment
+of clear ownership’ of
+property in rural inhabited
+(Abadi) areas, by mapping
+of land parcels using drone
+technology.
+Which of the above statements ॥
+are incorrect?
+(A) 2 and 4
+(B) 4 and 3
+(C) 2 and 3
+(D) l and 4
+9. Which of the following is/are
+the consequence(s) of invoking
+Article 360, declaration of a
+financial emergency?
+l. The President may order the
+States to reduce the salaries
+and allowances of all or any
+class of employees serving
+in connection with the State
+affairs.
+2. Money Bills or other financial
+bills passed by the State
+Legislature are not required
+to be reserved for the
+consideration of the
+President.
+9-C/FI/CC/PT-2023/20-A 48 ||
+ts 3. The President can issue
+7 directions for the reduction
+or of salaries and allowances of
+ry all or any class of employees
+serving in connection with
+to the affairs of the Union,
++ including the Judges of the
+S Supreme Court and the High
+; Courts.
+ve 4. Money Bills or other financial
+ve bills are to be reserved for
+the consideration of the
+in President after they are
+passed by the Legislature of
+7e the State.
+not Select the correct answer using
+of the codes given below.
+~d (A) Only , 3 and 4
+g (B) Only 2
+e (C) Only l and 2
+(D) All of the above
+ts 20. Which of the following factors
+could potentially contribute to
+stagflation in the Indian
+economy?
+l. High inflationary pressures
+due to increased Govern-
+re ment spending
+2. Decline in industrial
+‘8 production and _ sluggish
+a economic growth
+3. Decrease in aggregate
+l€ demand and _ consumer
+38 spending
+y 4. Appreciation of the
+g domestic currency leading
+te to reduction of export
+competitiveness
+al Select the correct answer using
+te the codes given below.
+ad (A) Only l and 2
+e (B) Only 2 and 3
+e (C) Only , 3 and 4
+(D) १4, 2, 3 and 4
+48 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥0॥0॥0॥
+
+===== PDF page 49 =====
+8. स्वामित्व” योजना के सम्बन्ध में, निम्नलिखित
+कथनों पर विचार कीजिए :
+l. यह खान Fae के दायरे में कार्यरत
+एक केन्द्रीय क्षेत्रक योजना है।
+2. यह योजना सी० ओ० आर० एस०
+नेटवर्क की तरह जियोपोजिशनिंग
+इंफ्रास्ट्रक्चर को पाँच सेन्टीमीटर तक की
+सटीकता प्रदान करने योग्य मानक बनाने
+का प्रयास कर रही है।
+3. सी० ओ० आर० एस० का मतलब
+क्रॉस-ओरिजिन रिसोर्स शेयरिंग है।
+4. यह योजना ड्रोन तकनीक का उपयोग कर
+भूमि के छोटे-छोटे Wel का नक्शा
+तैयार करके ग्रामीण बस्तियों (आबादी)
+के क्षेत्रों में संपत्ति का स्पष्ट स्वामित्व
+स्थापित करने के लिए एक सुधारात्मक
+पहल प्रदान करती है।
+उपर्युक्त में से कौन-से कथन गलत हैं? |
+(A) 2 और 4
+(B) ॥ और 3
+(0) 2 और 3
+(0) । और 4
+9. किसी वित्तीय आपातकाल की स्थिति में
+अनुच्छेद 360 को लागू करने का/के परिणाम
+निम्नलिखित में से कौन-सा/से है/हैं?
+l. राष्ट्रपति राज्यों को राज्य मामलों के
+सम्बन्ध में सेवारत सभी या किसी वर्ग के
+कर्मचारियों के वेतन और भत्ते कम करने
+का आदेश दे सकते हैं।
+2. राज्य विधानमंडल द्वारा पारित धन
+विधेयक या अन्य वित्तीय विधेयक को
+राष्ट्रपति के विचारार्थ आरक्षित रखने की
+आवश्यकता नहीं है।
+9-C/FI/CC/PT-2023/20-A 49 ||
+tal 3. राष्ट्रपति उच्चतम =e और उच्च
+न्यायालयों के जजों के साथ संघ मामलों
+रत के सम्बन्ध में सेवारत सभी या किसी वर्ग
+के कर्मचारियों के वेतन और भत्ते कम
+(० करने का आदेश दे सकते हैं।
+7 4. राज्य विधानमंडल द्वारा पारित होने के
+की बाद धन विधेयक या अन्य वित्तीय
+ने विधेयक राष्ट्रपति के विचारार्थ आरक्षित
+रखी जाएगी।
+TAL नीचे दिए गए He का प्रयोग कर सही उत्तर
+चुनिए।
+क्र (A) केवल , 3 और 4
+i (B) केवल 2
+» (C) केवल l और 2
+cA (D) उपर्युक्त सभी
+20. निम्नलिखित में से कौन-से कारक संभावित रूप
+से भारतीय अर्थव्यवस्था में मुद्रास्फीतिजनित
+मंदी में योगदान कर सकते हैं?
+l. सरकारी खर्च में वृद्धि के कारण उच्च
+मुद्रास्फीति दबाव
+2. ओऔद्योगिक उत्पादन में गिरावट और
+x आर्थिक विकास में सुस्ती
+गम 3. कुल माँग और उपभोक्ता खर्च में कमी
+4. mea मुद्रा की वृद्धि के कारण निर्यात
+के प्रतिस्पर्धात्मकता में कमी
+के नीचे दिए गए कूट का प्रयोग कर सही उत्तर
+a चुनिए।
+(A) केवल 3k 2
+i. (3) केवल 2 और 3
+की (C) केवल l, 3 और 4
+(0) 4, 2, 3 और 4
+49 ॥॥॥॥॥॥॥॥॥॥॥॥॥/॥॥0॥॥॥॥॥॥ | PTO.
+
+===== PDF page 50 =====
+2l. As per the Economic Survey, l
+2023, which of the following
+statements describe(s) the trend
+of Foreign Direct Investment
+in India?
+l. It has decreased due to the
+less participation of the
+private sector.
+2. It has increased compared
+to the prepandemic levels.
+3. It has increased rapidly
+without decreasing in any
+Financial Year after the
+telecom sector was entirely
+reformed.
+4. It has decreased due to
+a weak global economic L.
+situation.
+Select the correct answer using
+the codes given below.
+(A) Only l and 3
+(B) 2 and 4
+(C) 4, 2 and 3
+(D) Only 4
+22. What is the current population
+of Gaya district of Bihar?
+(A) 598000
+(B) 320000
+(C) 780000
+(D) 234000
+23. Which of the following
+statements about  non-plan
+expenditures of the Central
+Government is correct?
+(A) The expenditure is on
+interest payments.
+(B) The expenditure is on
+science and technology.
+(C) The expenditure is on
+agriculture.
+(D) None of the above
+9-C/FI/CC/PT-2023/20-A 50 |
+y> 24. Which of the following is not
+g true about globalization and its
+d impact on India?
+at
+(A) It has expanded trade in
+१८ goods and services.
+le
+(B) It has led to greater flow of
+.d Foreign Direct Investment.
+. (C) Increase in exports is
+ly greater than increase in
+9 imports.
+le
+ly (D) None of the above
+to
+ic 25. Consider the following
+statements about the latest
+ig developments in the Union
+Government finances :
+l. The fiscal deficit of the
+Union Government had
+reached 9-2 percent of GDP
+during the pandemic 7४०१.
+on
+2. The fiscal deficit has
+moderated to 7-7 percent of
+GDP in FY22.
+3. The revenue collection over
+the last two years has gone
+g down.
+nt Which of the above statements
+al |
+is/are correct?
+- (A) Only l
+on (B) l and 2
+mn. (C) 2 and 3
+(D) None of the above
+50 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 51 =====
+2l. आर्थिक सर्वेक्ष, 2023 के अनुसार, l
+निम्नलिखित में से कौन-सा/से कथन भारत में
+प्रत्यक्ष विदेशी निवेश की प्रवृत्ति का वर्णन
+करता/करते है/हैं?
+l. निजी क्षेत्र की कम भागीदारी के कारण
+इसमें कमी आई है।
+2. महामारी से पहले के स्तर की तुलना में
+इसमें वृद्धि हुई।
+3. टेलीकॉम सेक्टर में पूरी तरह से सुधार
+होने के बाद किसी भी वित्तीय वर्ष में
+बिना घटे इसमें तेजी से बढ़ोतरी हुई।
+4. कमजोर वैश्विक आर्थिक स्थिति के
+कारण इसमें कमी आई है।
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर ]
+चुनिए।
+(8) केवल और 3
+(3) 2 और 4
+(0) 4, 2 और 3
+(D) केवल 4
+22. बिहार के गया जिला की वर्तमान जनसंख्या
+कितनी है?
+(A) 598000
+(B) 320000
+(0) 780000
+(D) 234000
+23. os सरकार के गैर-योजना व्यय के an में,
+निम्नलिखित में से कौन-सा कथन सही है?
+(A) व्यय, ब्याज भुगतान पर होता है।
+(3) व्यय, विज्ञान और प्रौद्योगिकी पर होता
+है।
+(0) व्यय, कृषि पर होता है।
+(0) उपर्युक्त में से कोई नहीं
+9-C/FI/CC/PT-2023/20-A 5 |l
+7, 24. वैश्वीकरण और भारत पर इसके प्रभाव के बारे
+में में, निम्नलिखित में से कौन-सा सत्य नहीं है?
+नि
+(A) इसने वस्तुओं और सेवाओं में व्यापार का
+रण विस्तार किया है।
+हि (3) इससे प्रत्यक्ष विदेशी निवेश का प्रवाह
+में बढ़ा है।
+TT (C) निर्यात 4 वृद्धि, आयात में वृद्धि से
+में अधिक है।
+के (0) उपर्युक्त में से कोई नहीं
+त्तर 25. संघ सरकार के वित्त में नवीनतम विकास के बारे
+में, निम्नलिखित कथनों पर विचार कीजिए :
+l. महामारी वित्तीय वर्ष 2] के दौरान संघ
+सरकार का राजकोषीय घाटा सकल घरेलू
+उत्पाद के 9-2 प्रतिशत तक पहुँच गया
+था।
+al 2. वित्तीय वर्ष 22 में राजकोषीय घाटा कम
+होकर सकल घरेलू उत्पाद का 7-7
+प्रतिशत हो गया है।
+3. पिछले दो वर्षों में राजस्व संग्रह कम हो
+गया है।
+5 उपर्युक्त में से कौन-सा /से कथन सही है/हैं?
+(A) केवल l
+ता (8) और 2
+(0) 2 और 3
+(0) उपर्युक्त में से कोई नहीं
+PS MT TULARE USEC LUURIUILU UML 0 so WX
+
+===== PDF page 52 =====
+26. Which of the following were the l
+reasons for the failure of the
+Revolt of 857?
+l. The military superiority of
+the British
+2. The rebels did not have
+a unified programme and
+ideology
+3. There was a lack of support L
+from all the sections of
+society
+Select the correct answer using
+the codes given below.
+(A) Only l and 2
+(B) Only 2 and 3
+(C) All of the above
+(D) None of the above
+27. The cook from Bihar who
+saved Mahatma Gandhi’s life
+from a murder attempt by food
+poisoning in 9l7 was
+4
+(A) Muzaffar Ahmad
+(B) Batak Mian
+(C) Mir Bakawal
+(D) None of them
+9-C/FI/CC/PT-2023/20-A 52 ॥
+e 28. The Bakasht Movement in
+e Bihar during 937-938 was
+organized by whom?
+of (A) Swami Dayanand Saraswati
+(B) Jayaprakash Narayan
+(C) Swami Sahajanand
+ve .
+Saraswati
+व
+(D) Peer Ali Khan
+rt . .
+of 29. Consider the following events
+during India’s Freedom
+Struggle :
+38 l. Home Rule Movement
+2. Surat Split
+3. Kheda Satyagraha
+4. Minto-Morley Reforms
+Which of the following is the
+correct chronological order of
+the events given above?
+(A) l-3-2-4
+(B) 2-4--3
+L0 (C) l-4-2-3
+fe (0) 2-3--4
+yd,
+30. Lord Lytton is not associated
+with which of the following?
+(A) The Strachey Commission
+(B) The Arms Act
+(C) The Vernacular Press Act
+(D) The Ibert Bill
+52 ॥॥॥॥॥॥॥|॥॥॥॥॥॥|॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 53 =====
+26. 857 के विद्रोह की विफलता के निम्नलिखित ]'
+में से कौन-से कारण थे?
+l. अंग्रेजों की सैन्य श्रेष्ठता
+2. विद्रोहियों के पास कोई एकीकृत कार्यक्रम
+एवं विचारधारा नहीं थी
+3. समाज के सभी वर्गों से समर्थन का
+अभाव था
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर 7
+चुनिए।
+(A) केवल 3k 2
+(3) केवल 2 और 3
+(0) उपर्युक्त सभी
+(0) उपर्युक्त में से कोई नहीं
+27. बिहार का वह रसोइया, जिसने 97 F
+महात्मा गाँधी की हत्या के प्रयास को विफल
+कर उनके भोजन में मिले जहर से उनकी जान
+बचाई थी, था
+(A) मुजफ्फर अहमद
+(3) बटक मियाँ
+(C) मीर बकवाल
+(0) a4 से कोई नहीं
+9-C/FI/CC/PT-2023/20-A 53 ॥
+Ta 28. 937-938 के दौरान, बिहार में बकाश्त
+आन्दोलन किसके द्वारा आयोजित किया
+गया था?
+(A) स्वामी card सरस्वती
+oA (B) जय प्रकाश नारायण
+(C) स्वामी सहजानन्द सरस्वती
+करा (2) पीर अली खान
+तर 29. भारत के स्वतन्त्रता संग्राम के दौरान,
+निम्नलिखित घटनाओं पर विचार कीजिए :
+l. होम रूल आन्दोलन
+2. सूरत विभाजन
+3. खेड़ा सत्याग्रह
+4. मिन्टो-मॉर्ले सुधार
+ऊपर दी गई घटनाओं का निम्नलिखित में से
+कौन-सा सही कालानुक्रमिक क्रम है?
+(A) -3-2-4
+(8) 2-4--3
+में (0) -4-2-3
+ra
+a (0) 2-3--4
+30. ade लिटन निम्नलिखित में से किससे
+सम्बन्धित नहीं हैं?
+(A) स्ट्रैची कमीशन
+(3) शस्त्र अधिनियम
+(0) वर्नाक्युलर प्रेस ऐक्ट
+(2) इल्बर्ट बिल
+53 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥७/॥0॥ा। [?ए..0.
+
+===== PDF page 54 =====
+3l. Which treaty was signed after ].
+the Battle of Buxar?
+(A) The Treaty of Allahabad
+(B) The Treaty of Sugauli
+(C) The Treaty of Bassein
+(D) The Treaty of Salbai
+32. The Dutch East India Company
+established its factory at Patna
+in which year?
+(A) l635
+(B) 632
+4
+(C) 4643
+(2) 648
+33. In which of the following
+movements did Mahatma
+Gandhi make the first use of the
+hunger strike as a weapon?
+(A) Non-Cooperation Movement
+(B) Bardoli Satyagraha
+(C) Ahmedabad Strike
+(D) Rowlatt Satyagraha
+9-C/FI/CC/PT-2023/20-A 54 |
+er 34. The Quit India Movement in
+942 witnessed significant
+contributions from leaders of
+Bihar. Which prominent Bihar
+leader was known as the Bihar
+Kesari’ and actively participated
+in the Quit India Movement?
+(A) Dr. Rajendra Prasad
+(B) Shri Krishna Singh
+Ly .
+a (C) Anugrah Narayan Sinha
+(D) Ram Manohar Lohia
+35. In response to the mass
+agitation of the Champaran
+Movement, the British
+Government took which step to
+address the issue?
+(A) Appointed Mahatma Gandhi
+8 as the Governor of
+'a Champaran
+le
+(B) Enforced strict curfew and
+imposed Martial Law in the
+at region
+(C) Instituted the Champaran
+Agrarian Committee
+(D) Declared Champaran as an
+independent State
+54 ॥॥॥॥॥॥॥॥॥॥॥|॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 55 =====
+3l. बक्सर की लड़ाई के बाद किस संधि पर l.
+हस्ताक्षर किए गए?
+(A) इलाहाबाद संधि
+(3) सुगौली संधि
+(2) बेसिन संधि
+(2) सालबाई संधि
+32. डच ईस्ट इन्डिया कम्पनी ने किस वर्ष पटना में
+अपना कारखाना स्थापित किया?
+(A) 635
+(8) 632
+]
+(0) 643
+(0) 648
+33. निम्नलिखित में से किस आन्दोलन में महात्मा
+गाँधी ने भूख हड़ताल को हथियार के रूप में
+सर्वप्रथम प्रयोग किया था?
+(A) असहयोग आन्दोलन
+(3) बरदोली सत्याग्रह
+(0) अहमदाबाद हड़ताल
+(2) tee Fame
+9-C/FI/CC/PT-2023/20-A 55 |
+पर 34. सन्‌ 942 में भारत छोड़ो आन्दोलन में बिहार
+के नेताओं का महत्त्वपूर्ण योगदान रहा था।
+बिहार के कौन-से प्रमुख नेता बिहार केसरी के
+नाम से जाने जाते थे और उन्होंने भारत छोड़ो
+आन्दोलन में सक्रिय रूप से भाग लिया था?
+(A) Sto राजेन्द्र प्रसाद
+(8) श्रीकृष्ण सिंह
+में (2) अनुग्रह नारायण सिन्हा
+(0) राम मनोहर लोहिया
+35. चम्पारण आन्दोलन के जन आन्दोलन की
+प्रतिक्रिया में ब्रिटिश सरकार ने इस मुद्दे के
+समाधान के लिए कौन-सा कदम उठाया?
+(5) महात्मा गाँधी को चम्पारण का राज्यपाल
+नियुक्त किया
+मा
+में
+(8) क्षेत्र में सख्त कर्फ्यू लागू किया और
+मार्शल लॉ लगाया
+(2) चम्पारण कृषि समिति की स्थापना की
+(20) चम्पारण को एक स्वतंत्र राज्य घोषित
+किया
+55 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥ | P.TLO.
+
+===== PDF page 56 =====
+36. Match List-I with List-II : 4
+List—I List—II
+a. Servants of l. Debendranath
+India Society Tagore
+b. Tattwabodhini 2. Gopal Krishna
+Sabha Gokhale
+2. Atmiya Sabha 3.Ram Mohan
+Roy
+4. Keshab
+Chandra Sen l
+Select the correct answer using
+the codes given below.
+(A) a b ८
+2 ] 3
+(B) a b ८
+2 4 3
+(C) a b ८
+] 2 3
+(D) a b ८
+] 4 3
+l:
+37. Ambabai, a woman freedom
+fighter, belonged to which of the
+following States of India?
+(A) Kerala
+(B) Andhra Pradesh
+(C) Karnataka
+(D) Madhya Pradesh
+9-C/FI/CC/PT-2023/20-A 56 ||
+38. Who among the following was
+not the member of the Cabinet
+Mission?
+(A) P. Lawrence
+re
+(B) A. V. Alexander
+le
+(C) J. Andrew
+rv (D) None of them
+nh 39. “The Indian National Congress
+was founded on the basis of
+8 safety valve theory, to protect
+the British Government from
+threats.” Which leader _ said
+that?
+(A) C. Rajagopalachari
+(B) Lala Lajpat Rai
+(C) Bipin Chandra Pal
+(D) None of them
+40. In which of the following Indian
+m National Congress _ Sessions,
+te the resolutions related to the
+Fundamental Rights were
+passed for the first time?
+(A) Surat Session—907
+(B) Gaya Session—l922
+(C) Karachi Session—93
+(D) None of the above
+56 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 57 =====
+36. सूची- को सूची-ा से सुमेलित कीजिए : व
+सूची-ा सूची-ा
+a. भारत सेवक समाज L, देबेन्द्रनाथ टैगोर
+9. तत्त्वबोधिनी सभा 2. गोपाल कृष्ण गोखले
+०. आत्मीय सभा 3. राम मोहन रॉय
+4. केशब चन्द्र सेन
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर ]
+चुनिए।
+(0) 8 b ८
+2 ] 3
+(B) a b ८
+2 4 3
+(C) a b ८
+] 2 3
+(D) a b ८
+l 4 3
+]'
+37. अंबाबाई, एक स्वतन्त्रता सेनानी, भारत के किस
+राज्य की थीं?
+(A) केरल
+(3) आंम्र प्रदेश
+(2) कर्नाटक
+(2) मध्य प्रदेश
+9-C/FI/CC/PT-2023/20-A 57 ॥
+38. इनमें से कौन कैबिनेट मिशन के सदस्य नहीं थे?
+(A) पी० cia
+(B) Uo ato अलेक्जेन्डर
+जे (0) Yo UST
+(D) इनमें से कोई नहीं
+त्तर 39. सुरक्षा aed सिद्धान्त के आधार पर भारतीय
+राष्ट्रीय काँग्रेस की स्थापना, ब्रिटिश सरकार को
+खतरों से बचाने के लिए ot)” उपर्युक्त विचार
+किस नेता के थे?
+(A) सी० राजगोपालाचारी
+(3) लाला लाजपत राय
+(0) बिपिन चन्द्र पाल
+(0) इनमें से कोई नहीं
+40. निम्नलिखित में से भारतीय राष्ट्रीय काँग्रेस के
+किस अधिवेशन में पहली बार मौलिक
+a अधिकारों से सम्बन्धित प्रस्ताव पारित किए
+गए थे?
+(A) सूरत अधिवेशन--]907
+(3) गया अधिवेशन---922
+(0) कराची sftaga—i93]
+(0) उपर्युक्त में से कोई नहीं
+57 ॥॥॥॥॥॥॥॥॥॥॥॥॥७9797॥7क्‍7क्‍एक्‍स्‍क्‍स्‍॥॥ [ PLTLO.
+
+===== PDF page 58 =====
+4. In a certain code language, l
+‘GAME’ is written as ‘$+* %’
+and ‘BEAD’ is written as
+#%-+>x’. How will the word
+‘MADE’ be written in that code
+language?
+(A) $+x%
+(B) *+$%
+(C) *+x%
+(2) #+x%
+l:
+42. QO travels towards East. M
+travels towards North. S and T
+travel in opposite directions.
+T travels towards right of Q.
+Which of the following is
+definitely true?
+(A) M and S travel in the l
+opposite directions
+(B) S travels towards West
+(C) T travels towards North
+(D) M and S travel in the same
+direction
+9-C/FI/CC/PT-2023/20-A 58 |
+€, 43. A man ‘Ramesh’, who owns
+Yo” a plot of land of l00 square
+LS yards, increases his plot of
+rd land by acquiring 0% more
+le from his neighbour ‘Suresh’,
+who also owns l00 = square
+yards land. After 2 years, he
+sells back 0% of the _ total
+plot to the neighbour. Which
+of the following is correct?
+(A) Ramesh’s land is more than
+Suresh
+(B) Suresh’s land is more than
+Ramesh
+(C) Both are equal
+(D) None of the above
+44. Find the odd pair among the
+following options.
+M 8 Op
+T (A) Millinery : Hats
+5. (B) Brewery : Alcohol
+is (C) Stationery : Paper
+(D) Snobbery : Shoes
+le
+45. What should come in _ place
+of question mark (?) in the
+following number series?
+32 56 ? 20 240 272
+(A) 96
+(B) 82
+(C) 99
+e
+(D) 204
+58 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 59 =====
+4. एक निश्चित ge भाषा में, GAME’ को 7
+“$+* % लिखा जाता है और ‘BEAD’
+को #% + x’ लिखा जाता है। उसी He भाषा
+में MADE’ शब्द को कैसे लिखा जाएगा?
+(A) $+x%
+(B) *+$%
+(0) *+x%
+(D) #+x%
+है
+42. Ow की ओर यात्रा करता है। Moe की
+ओर यात्रा करता है। S और T विपरीत
+दिशाओं में यात्रा करते हैं। 7, (0 के as ओर
+यात्रा करता है। निम्नलिखित में से कौन-सा
+निश्चित रूप से सत्य है?
+(A) M और s विपरीत दिशाओं में यात्रा
+करते हैं !
+(3) ७ पश्चिम की ओर यात्रा करता है
+(C) THR की ओर यात्रा करता है
+(0) M और S एक ही दिशा में यात्रा
+करते हैं
+9-C/FI/CC/PT-2023/20-A 59 ||
+क्रो 43. एक व्यक्ति रमेश, जिसके पास 00 वर्ग गज
+D’ भूमि का एक प्लॉट है, वह अपने पड़ोसी
+षा ‘ga, जिसके पास भी 00 वर्ग गज
+भूमि है, से 0% अधिक प्राप्त करके अपनी
+भूमि का प्लॉट बढ़ाता है। 2 साल बाद वह
+कुल प्लॉट का 0% पड़ोसी को वापस बेच
+देता है। निम्नलिखित में से कौन-सा सही है?
+(A) रमेश की भूमि, सुरेश से अधिक है
+(8) सुरेश की भूमि, रमेश से अधिक है
+(2) दोनों बराबर हैं
+(0) उपर्युक्त में से कोई नहीं
+44. निम्नलिखित विकल्पों में से बेजोड़ युग्म
+खोजिए।
+क्री (A) मिलिनरी : टोपियाँ
+गत (3) ब्रेवरी : शराब
+पर
+सा (C) स्टेशनरी : कागज
+(20) स्नॉबरि : जूते
+त्रा ख्या site में
+45. निम्नलिखित संख्या श्रृंखला में, प्रश्न-चिह्न (?)
+के स्थान पर क्या आना चाहिए?
+32 56 ? 20 240 272
+(A) 96
+(8) 82
+(0) 99
+त्रा
+(0) 204
+59 ॥॥॥॥॥॥॥॥॥॥॥॥॥७97900॥07079707क्‍70॥॥॥॥ so WX
+
+===== PDF page 60 =====
+46. Select the missing number from l
+the given alternatives :
+44 49 37
+(A) 56
+(B) 77
+(C) 66
+(D) 63
+47. Read the given statement and L
+conclusions carefully. Decide
+which of the given conclusions
+logically follow(s) from the C
+statement.
+Statement :
+In a one-day cricket match,
+the total runs made by a team
+were 200, of which l60 runs
+were made by spinners.
+Conclusions :
+l. 80% of the team consisted ॥॥
+of spinners.
+2. The opening batsmen were
+spinners.
+Select the correct answer.
+(A) Only ॥॥ follows the
+statement
+(B) Only 2 follows the
+statement
+(C) Both l and 2 follow the
+statement
+(D) Neither l nor 2 follows the
+statement
+9-C/FI/CC/PT-2023/20-A 60 ||
+m 48. In a code language, if GREAT
+is written as 7l8222620 and
+MONK is written as 324]],
+then how will VIGOROUS be
+written in the same language?
+(A) 228728269
+(B) 2772869
+(C) 2287383620
+(D) 2877620
+7 49. Find the odd one in the following
+© groups :
+S
+e Q,W,Z,B B,H,K,M W,C,G,J M,S,V,X
+(A) Q,W,Z,B
+h, (B) M,S,V,x
+(0) W,C,G,J
+S
+(D) B,H,K,M
+od 50. Four branches of a company are
+located at M, N, O and P. M is
+re in the North of N at a distance
+of 4 km; P is in the South of O
+at a distance of 2 km; NV is in
+the Southeast of O by ] km.
+३८ What is the distance between M
+and P in km?
+we (A) 5-34
+e (B) 6:74
+(C) 28:5
+e
+(D) None of the above
+60 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥0॥॥0 TU
+
+===== PDF page 61 =====
+46. दिए गए विकल्पों में से लुप्त संख्या को चुनिए : ॥
+44 49 37
+(A) 56
+(B) 77
+(C) 66
+(D) 63
+]'
+47. दिए गए कथन और निष्कर्ष को ध्यानपूर्वक
+पढ़िए। निम्नलिखित में से कौन-सा/से fad
+तार्किक रूप से कथन के अनुसार है/हैं, विचार
+कीजिए
+कथन :
+किसी एकदिवसीय क्रिकेट मैच में टीम ने
+कुल 200 रन बनाए, जिनमें से 60 रन
+स्पिनरों द्वारा बनाए गए।
+निष्कर्ष :
+l. टीम के 80% खिलाड़ी स्पिनर थे। ]
+2. ओपनिंग बल्लेबाज स्पिनर थे।
+सही उत्तर चुनिए।
+(A) केवल | कथन का अनुसरण करता है
+(8) केवल 2 कथन का अनुसरण करता है
+(2) 4 और 2 दोनों कथन का अनुसरण
+करते हैं
+(0) 7 तो और न ही 2 कथन का
+अनुसरण करता है
+9-C/FI/CC/PT-2023/20-A 6 ||
+ः 48. एक ge भाषा में, यदि GREAT को
+78222620 और MONK को
+324 लिखा जाता है, तो उसी भाषा
+H VIGOROUS को कैसे लिखा जाएगा?
+(A) 228728269
+(B) 277i2869
+(C) 2287383620
+(D) 2877620
+के 49. निम्नलिखित समूहों में से बेजोड़ को खोजिए :
+्ष Q,W,Z,B B,H,K,M W,C,G,J M,S,V,X
+qe
+(A) Q,W,Z,B
+(B) M,S,V,X
+ने (0) W,C,G,J
+रन
+(0) B,H,K,M
+50. एक कंपनी की चार शाखाएँ M, N, O और
+Pw स्थित हैं। M, N के उत्तर में
+4 कि० मी० की दूरी पर है; /?, 0 के दक्षिण
+में 2 कि० मी० की दूरी पर है; N, ० से
+] कि० Ho दक्षिण-पूर्व में है। M और 7 के
+बीच की दूरी कि० मी० में क्‍या है?
+(A) 5-34
+mt (B) 6-74
+(0) 28:5
+करा
+(0) उपर्युक्त में से कोई नहीं
+6] ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥ | 7ए..0.
+
+===== PDF page 62 =====
+SPACE FOR ROUGH WORK
+9-C/FI/CC/PT-2023/20-A 62 ||
+I WORK / रफ़ कार्य के लिए स्थान
+62 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+===== PDF page 63 =====
+SPACE FOR ROUGH WORK
+kkk
+9-C/FI/CC/PT-2023/20-A 63 ॥
+I WORK / रफ़ कार्य के लिए स्थान
+kk है
+63 ॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥ | ए..0.
+
+===== PDF page 64 =====
+9-C/FI/CC/PT-2023
+उम्मीदवार का अ
+प्रश्न-पुस्तिव
+सामान्य अध
+| समय : 2 घण्टे |
+प्रश्नों के उत्तर देने से पहले नीचे लिखे <
+महत्त्वपूर्ण अन
+. इस प्रश्न-पुस्तिका में कुल 50 we हैं।
+2. सभी प्रश्नों के अंक समान हैं।
+3. परीक्षा आरम्भ होते ही आप अपनी प्रश्न-पुस्तिका की जाँच क
+श्रृंखला मुद्रित है। कृपया जाँच लें कि पुस्तिका में रफ़ कार्य हेतु दे
+हैं और कोई प्रश्न या पृष्ठ बिना छपा हुआ या फटा हुआ या ate
+त्रुटि पाने पर तत्काल इसके बदले इसी श्रृंखला की दूसरी सही
+4. यदि किसी प्रश्न में किसी प्रकार की कोई मुद्रण या तथ्यात्मक प्रकार की
+रूपान्तर को मानक माना जायेगा।
+5. इस पृष्ठ के ऊपर निर्धारित स्थान में अपना अनुक्रमांक अवश्य लिखें
+6. प्रश्नों के उत्तर देने के लिए आपको वीक्षक द्वारा अलग से उत्तर पत्रक दि
+में अपना नाम, अनुक्रमांक, प्रश्न-पुस्तिका श्रृंखला तथा अन्य fer
+जायेगा।
+7. उत्तर पत्रक के YS-2 पर निर्धारित स्थान में अपने अनुक्रमांक तथा
+प्रश्न-पुस्तिका के आवरण YS के ऊपर दायीं ओर अंकित है, से a
+से अवश्य कूटबद्ध करें। उत्तर WAH पर प्रश्न-पुस्तिका श्रृंखला अंबि
+पत्रक का सही मूल्यांकन नहीं होगा।
+8. इस पुस्तिका में सभी प्रश्न और उनके उत्तर अंग्रेजी एवं हिन्दी में मुद्रित |
+क्रम पर दिये गये हैं। उनमें से आप सबसे सही केवल एक उत्तर को चु
+आपके द्वारा उत्तर पत्रक में अंकित सही उत्तरों पर निर्भर होगा।
+9. उत्तर पत्रक में प्रत्येक प्रश्न संख्या के सामने चार वृत्त इस प्रकार बने
+आपको अपनी पसन्द के केवल एक वृत्त को काली /नीली स्याही =
+केवल एक उत्तर को चुनें और उसे अपने उत्तर पत्रक में चिह्नित करें। अ
+निशान लगाते हैं, तो आपका उत्तर गलत माना जायेगा। उत्तर पत्रक में :
+के बॉल-पॉइन्ट पेन का ही प्रयोग करें। किसी भी प्रकार का <
+0. उम्मीदवार द्वारा प्रत्येक प्रश्न के लिए गलत उत्तर/एक से अधिक उत्तर
+अंक दण्ड के रूप में काटा जायेगा।
+4, प्रश्न-पुस्तिका से कोई पन्ना फाड़ना या अलग करना मना है। प्रश्न-पुस्ि
+बाहर कदापि न ले जायें। परीक्षा के समापन पर उत्तर पत्रक वीक्षक :
+अपने साथ ले जाने की अनुमति है।
+2. ऊपर के अनुदेशों में से किसी एक का भी पालन नहीं करने पर आप
+आपको दण्ड दिया जा सकता है।
+3. अभ्यर्थी उत्तर पत्रक को अपनी उपस्थिति में Self Adhesive LL
+परीक्षाकक्ष को छोड़ें।
+Note : English version of the instructions is prir
+॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥ 64
+पुस्तिका श्रृंखला
+र का अनुक्रमांक A
+vl -Ufetcat
+Yq अध्ययन
+| quits : 50 |
+ret लिखे अनुदेशों को ध्यान से पढ़ लें।
+चपूर्ण अनुदेश
+की जाँच कर देख लें कि इसके ऊपर दायीं ओर प्रश्न-पुस्तिका की
+A कार्य हेतु St UST (YS ATA 62 और 63) सहित पूरे 64 मुद्रित पृष्ठ
+हुआ या दोबारा आया हुआ तो नहीं है। पुस्तिका में किसी प्रकार की
+aT दूसरी सही पुस्तिका ले लें।
+मक प्रकार की त्रुटि हो, तो प्रश्नों के अंग्रेजी तथा हिन्दी रूपान्तरों में से अंग्रेजी
+अवश्य लिखें। प्रश्न-पुस्तिका पर और कुछ न लिखें।
+उत्तर पत्रक दिया जायेगा। अपने उत्तर पत्रक के पृष्ठ-2 पर निर्धारित स्थान
+TAT अन्य विवरण अवश्य लिखें अन्यथा आपका उत्तर पत्रक जाँचा नहीं
+नुक्रमांक तथा प्रश्न-पुस्तिका की श्रृंखला A, 8, C या D जैसा इस
+कित है, से सम्बन्धित कोष्ठक को काली/नीली स्याही के बॉल-पॉइन्ट पेन
+श्रृंखला अंकित नहीं करने अथवा गलत श्रृंखला अंकित करने पर उत्तर
+eal में मुद्रित हैं। प्रत्येक प्रश्न के चार SR—(A), (8), (C) और (D)
+क उत्तर को चुनें और अपने उत्तर पत्रक पर अंकित करें। आपका कुल प्राप्तांक
+x होगा।
+स प्रकार बने हुए e—A), (8), © और Ol vai के उत्तर देने के लिए
+गीली स्याही के बॉल-पॉइन्ट पेन से चिह्नित करना है। प्रत्येक प्रश्न के लिए
+चेह्नित करें। आप उत्तर पत्रक में यदि एक प्रश्न के लिए एक से अधिक वृत्त में
+त्तर पत्रक में उत्तर को चिह्नित करने के लिए केवल काली /नीली स्याही
+: प्रकार का काट-कूट अथवा परिवर्तन मान्य नहीं है।
+| अधिक उत्तर देने के लिए प्रश्न हेतु नियत किए गए अंकों का एक-तिहाई
+Sl प्रश्न-पुस्तिका और उत्तर पत्रक को परीक्षा की अवधि में परीक्षा भवन से
+TAH वीक्षक को अवश्य सौंप दें। उसके बाद आपको अपनी प्रश्न-पुस्तिका
+ऋरने पर आप पर आयोग के विवेकानुसार कार्रवाई की जा सकती है अथवा
+lhesive LDPE Bag में पूरी तरह से पैक/सील करवाने के उपरांत ही
+ions is printed on the First Page of this Booklet.
+64 DK23

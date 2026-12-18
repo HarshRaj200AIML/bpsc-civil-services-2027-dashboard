@@ -1,0 +1,161 @@
+# Science and Technology practice questions - batch 2. Generated practice material, not official BPSC questions.
+# question|A|B|C|D|ans|topic|subtopic|difficulty|priority|explanation|reference|selection reason
+The SI unit of force is the|newton|joule|watt|pascal|A|Physics|Units and measurement|Easy|A|One newton accelerates one kilogram at one metre per second squared.|NCERT Physics|Basic unit question
+The SI unit of pressure is the|pascal|newton|bar|joule|A|Physics|Units and measurement|Easy|A|One pascal is one newton per square metre.|NCERT Physics|Unit question
+The SI unit of power is the|watt|joule|newton|hertz|A|Physics|Units and measurement|Easy|A|One watt is one joule per second.|NCERT Physics|Unit question
+The SI unit of electric current is the|ampere|volt|ohm|coulomb|A|Physics|Units and measurement|Easy|A|The ampere is a base SI unit.|NCERT Physics|Unit question
+One light year is a unit of|distance|time|brightness|energy|A|Physics|Astronomy|Easy|A|It is the distance light travels in one year.|NCERT Physics|Common confusion question
+The speed of light in vacuum is about|3 x 10^8 m/s|3 x 10^6 m/s|3 x 10^5 m/s|3 x 10^10 m/s|A|Physics|Waves|Easy|A|Light travels at about 300,000 km per second in vacuum.|NCERT Physics|Constant question
+Sound cannot travel through|vacuum|steel|water|air|A|Physics|Waves|Easy|A|Sound needs a material medium to carry vibrations.|NCERT Physics|Basic fact
+The audible range of sound for humans is|20 Hz to 20,000 Hz|1 Hz to 100 Hz|20 kHz to 20 MHz|50 Hz to 5 kHz|A|Physics|Waves|Moderate|A|Frequencies above this range are ultrasonic.|NCERT Physics|Range question
+Ultrasound has a frequency above|20,000 Hz|2,000 Hz|200 Hz|1,000 Hz|A|Physics|Waves|Easy|A|Ultrasound is used in medical scanning and sonar.|NCERT Physics|Definition
+Echo is caused by|reflection of sound|refraction of light|absorption of sound|diffraction of light|A|Physics|Waves|Easy|A|Sound reflects from a distant surface and returns.|NCERT Physics|Phenomenon question
+The unit of frequency is the|hertz|second|metre|decibel|A|Physics|Waves|Easy|A|One hertz is one cycle per second.|NCERT Physics|Unit question
+The focal length of a plane mirror is|infinite|zero|equal to its width|negative|A|Physics|Optics|Moderate|B|A plane mirror has an infinite radius of curvature.|NCERT Physics|Optics concept
+A concave mirror can form|real and virtual images|only real images|only virtual images|no image|A|Physics|Optics|Moderate|A|Placement of the object decides the image type.|NCERT Physics|Optics question
+A convex lens is also called a|converging lens|diverging lens|plane lens|cylindrical lens|A|Physics|Optics|Easy|A|A convex lens converges parallel rays to a focus.|NCERT Physics|Basic optics
+Myopia is corrected by a|concave lens|convex lens|cylindrical lens only|prism|A|Physics|Optics|Easy|A|A concave lens moves the image back to the retina.|NCERT Physics|Application question
+Hypermetropia is corrected by a|convex lens|concave lens|plane glass|bifocal only|A|Physics|Optics|Easy|A|A convex lens brings near objects into focus.|NCERT Physics|Application question
+Presbyopia is an age-related defect of|accommodation|colour vision|the retina only|the cornea only|A|Physics|Optics|Moderate|B|The eye loses the ability to focus on near objects with age.|NCERT Physics|Defect question
+Total internal reflection requires light to travel from|a denser to a rarer medium|a rarer to a denser medium|vacuum to glass|air to water|A|Physics|Optics|Moderate|A|The angle must also exceed the critical angle.|NCERT Physics|Concept question
+Optical fibres work on the principle of|total internal reflection|refraction only|diffraction|polarisation|A|Physics|Optics|Moderate|A|Light signals bounce inside the fibre.|NCERT Physics|Application question
+The sky appears blue because of|scattering of light|reflection from the sea|absorption by ozone|refraction in the atmosphere only|A|Physics|Optics|Easy|A|Shorter wavelengths scatter more in the atmosphere.|NCERT Physics|Frequently asked
+A rainbow is formed by|refraction and dispersion of light|reflection only|diffraction|interference|A|Physics|Optics|Easy|A|Water droplets refract, disperse and reflect sunlight.|NCERT Physics|Phenomenon question
+The danger signal red is used because red light|scatters the least and travels farthest|is brightest|has the shortest wavelength|cannot be absorbed|A|Physics|Optics|Moderate|B|Longer wavelengths scatter less in the atmosphere.|NCERT Physics|Application question
+Newton's first law is also called the law of|inertia|gravitation|momentum|action and reaction|A|Physics|Mechanics|Easy|A|A body keeps its state unless a force acts on it.|NCERT Physics|Basic law
+The rate of change of momentum equals|force|work|energy|power|A|Physics|Mechanics|Moderate|A|Newton's second law states force is the rate of change of momentum.|NCERT Physics|Law question
+Action and reaction are equal and opposite according to Newton's|third law|first law|second law|law of gravitation|A|Physics|Mechanics|Easy|A|The third law states that every action has an equal and opposite reaction.|NCERT Physics|Basic law
+The acceleration due to gravity on the Moon compared with Earth is about|one sixth|one half|double|equal|A|Physics|Mechanics|Easy|A|The Moon's weaker gravity gives about 1.6 metres per second squared.|NCERT Physics|Comparison question
+Weight of a body is|the force of gravity on it|its mass|its volume|its density|A|Physics|Mechanics|Easy|A|Weight changes with gravity while mass stays the same.|NCERT Physics|Concept question
+The escape velocity from Earth is about|11.2 km/s|7.9 km/s|3.0 km/s|15 km/s|A|Physics|Mechanics|Moderate|A|A body needs about 11.2 km per second to escape Earth's gravity.|NCERT Physics|Value question
+Momentum is the product of|mass and velocity|force and time|mass and acceleration|work and time|A|Physics|Mechanics|Easy|A|Momentum equals mass times velocity.|NCERT Physics|Definition
+Friction can be reduced by|using a lubricant|increasing weight|rough surfaces|raising temperature only|A|Physics|Mechanics|Easy|A|A lubricant separates the surfaces.|NCERT Physics|Application
+The working of a rocket is based on|Newton's third law|Archimedes principle|Bernoulli theorem|Pascal law|A|Physics|Mechanics|Moderate|A|Exhaust gases push the rocket forward.|NCERT Physics|Application question
+The unit of work is the|joule|watt|newton|pascal|A|Physics|Work and energy|Easy|A|One joule is one newton metre.|NCERT Physics|Unit question
+Power is the rate of doing|work|force|momentum|displacement|A|Physics|Work and energy|Easy|A|Power equals work divided by time.|NCERT Physics|Definition
+A body at rest on a high shelf has|potential energy|kinetic energy only|no energy|heat energy only|A|Physics|Work and energy|Easy|A|Height gives gravitational potential energy.|NCERT Physics|Energy form
+The law of conservation of energy says energy|can change form but cannot be created or destroyed|can be destroyed|is always lost|is only electrical|A|Physics|Work and energy|Easy|A|Total energy in a closed system stays constant.|NCERT Physics|Core principle
+Solar energy is converted to electricity in a solar cell by the|photovoltaic effect|thermoelectric effect|piezoelectric effect|photoelectric emission only|A|Physics|Energy|Moderate|A|Semiconductor junctions convert light into current.|MNRE documents|Technology question
+A generator converts|mechanical energy to electrical energy|electrical to mechanical|heat to light|light to heat|A|Physics|Electricity|Easy|A|Electromagnetic induction produces current.|NCERT Physics|Device question
+An electric motor converts|electrical energy to mechanical energy|mechanical to electrical|heat to sound|light to chemical|A|Physics|Electricity|Easy|A|A current-carrying coil in a magnetic field turns.|NCERT Physics|Device question
+Ohm's law states that current is|directly proportional to voltage at constant temperature|inversely proportional to voltage|independent of resistance|equal to resistance|A|Physics|Electricity|Easy|A|V equals IR at constant temperature.|NCERT Physics|Law question
+The resistance of a wire increases with|length|thickness|cooling|lower resistivity|A|Physics|Electricity|Moderate|A|Resistance is proportional to length and inversely to area.|NCERT Physics|Concept question
+A fuse works on the|heating effect of current|magnetic effect only|chemical effect|photoelectric effect|A|Physics|Electricity|Easy|A|Excess current melts the fuse wire.|NCERT Physics|Safety device
+An electric bulb's filament is made of|tungsten|copper|aluminium|silver|A|Physics|Electricity|Easy|A|Tungsten has a very high melting point.|NCERT Physics|Material question
+A step-up transformer increases|voltage|power|frequency|resistance|A|Physics|Electricity|Moderate|A|It raises voltage and lowers current, with power nearly constant.|NCERT Physics|Device question
+Direct current differs from alternating current because it flows|in one direction only|in both directions|only in liquids|only in gases|A|Physics|Electricity|Easy|A|DC keeps one polarity; AC reverses periodically.|NCERT Physics|Concept question
+The frequency of domestic AC supply in India is|50 Hz|60 Hz|100 Hz|25 Hz|A|Physics|Electricity|Moderate|B|Indian household supply is 220 volts at 50 hertz.|NCERT Physics|Practical fact
+An electric cell converts|chemical energy to electrical energy|electrical to chemical only|heat to light|light to sound|A|Physics|Electricity|Easy|A|Chemical reactions at the electrodes produce a voltage.|NCERT Physics|Device question
+A superconductor has|zero electrical resistance|infinite resistance|zero voltage|no magnetic field|A|Physics|Electricity|Moderate|B|Resistance drops to zero below a critical temperature.|NCERT Physics|Advanced concept
+A semiconductor has conductivity between that of a|conductor and an insulator|metal and a superconductor|gas and a plasma|liquid and a solid|A|Physics|Electronics|Easy|A|Silicon and germanium are common semiconductors.|NCERT Physics|Definition
+Doping a semiconductor with a pentavalent impurity gives|n-type material|p-type material|an insulator|a superconductor|A|Physics|Electronics|Moderate|B|Pentavalent atoms add free electrons.|NCERT Physics|Concept question
+A diode allows current to flow|in one direction|in both directions|only when heated|only in vacuum|A|Physics|Electronics|Easy|A|The p-n junction conducts mainly in forward bias.|NCERT Physics|Device question
+A transistor is used mainly for|amplification and switching|storing data|producing light|changing frequency only|A|Physics|Electronics|Moderate|A|Transistors amplify signals and act as switches.|NCERT Physics|Device use
+A light emitting diode converts|electrical energy into light|light into electricity|heat into light|sound into light|A|Physics|Electronics|Easy|A|Electrons recombine and release photons.|NCERT Physics|Device question
+An integrated circuit contains|many components on a small chip|one transistor only|a coil only|a battery|A|Physics|Electronics|Easy|A|Miniaturisation put many devices on one silicon chip.|NCERT Physics|Technology question
+Moore's law observed that the number of transistors on a chip|doubles about every two years|halves every year|stays constant|grows every decade|A|Physics|Electronics|Moderate|C|The observation held for several decades.|Computer science texts|Technology trend
+Nanotechnology works at a scale of about|1 to 100 nanometres|1 to 100 micrometres|1 to 100 millimetres|1 to 100 picometres|A|Physics|Nanotechnology|Moderate|B|One nanometre is a billionth of a metre.|DST documents|Definition
+Graphene is a single layer of|carbon atoms|silicon atoms|gold atoms|nitrogen atoms|A|Physics|Nanotechnology|Moderate|B|Graphene is a one atom thick sheet of carbon.|DST documents|Material question
+An atom's nucleus contains|protons and neutrons|electrons and protons|electrons only|photons|A|Physics|Atomic structure|Easy|A|Electrons orbit the nucleus.|NCERT Chemistry|Basic structure
+The atomic number of an element equals the number of|protons|neutrons|nucleons|electrons in the outer shell|A|Chemistry|Atomic structure|Easy|A|Atomic number is the proton count.|NCERT Chemistry|Definition
+Isotopes of an element have the same number of protons but different|neutrons|electrons|shells|bonds|A|Chemistry|Atomic structure|Moderate|A|Isotopes differ in mass number.|NCERT Chemistry|Concept question
+The number of electrons in a neutral carbon atom is|6|12|4|8|A|Chemistry|Atomic structure|Easy|A|Carbon has atomic number 6.|NCERT Chemistry|Basic fact
+The pH of a neutral solution at 25 degrees Celsius is|7|0|14|1|A|Chemistry|Acids and bases|Easy|A|Below 7 is acidic and above 7 is basic.|NCERT Chemistry|Basic fact
+Litmus turns red in|an acid|a base|neutral water|salt water|A|Chemistry|Acids and bases|Easy|A|Acids turn blue litmus red.|NCERT Chemistry|Indicator question
+The chemical name of table salt is|sodium chloride|sodium bicarbonate|calcium carbonate|potassium chloride|A|Chemistry|Compounds|Easy|A|Table salt is sodium chloride, NaCl.|NCERT Chemistry|Common compound
+Washing soda is|sodium carbonate|sodium bicarbonate|sodium chloride|sodium nitrate|A|Chemistry|Compounds|Moderate|A|Washing soda is Na2CO3 with ten water molecules.|NCERT Chemistry|Compound identification
+Plaster of Paris is|calcium sulphate hemihydrate|calcium carbonate|calcium oxide|calcium chloride|A|Chemistry|Compounds|Moderate|B|Heating gypsum gives the hemihydrate used in casts.|NCERT Chemistry|Compound question
+Quicklime is|calcium oxide|calcium carbonate|calcium hydroxide|calcium sulphate|A|Chemistry|Compounds|Moderate|A|Calcium oxide is made by heating limestone.|NCERT Chemistry|Compound identification
+Bleaching powder contains|calcium hypochlorite|calcium sulphate|sodium chloride|calcium carbonate|A|Chemistry|Compounds|Moderate|B|It releases chlorine and is used to disinfect water.|NCERT Chemistry|Compound question
+The chemical formula of common salt is|NaCl|KCl|NaHCO3|CaCl2|A|Chemistry|Compounds|Easy|A|Sodium chloride is common salt.|NCERT Chemistry|Basic fact
+The gas used in fire extinguishers is|carbon dioxide|oxygen|hydrogen|nitrogen|A|Chemistry|Compounds|Easy|A|Carbon dioxide smothers fire by cutting oxygen.|NCERT Chemistry|Application
+Laughing gas is|nitrous oxide|nitric oxide|nitrogen dioxide|ammonia|A|Chemistry|Compounds|Moderate|B|Nitrous oxide is used as an anaesthetic.|NCERT Chemistry|Common name
+Dry ice is|solid carbon dioxide|solid ammonia|frozen nitrogen|ice with salt|A|Chemistry|Compounds|Easy|A|Carbon dioxide freezes below minus 78 degrees Celsius.|NCERT Chemistry|Common name
+Gypsum is chemically|calcium sulphate dihydrate|calcium carbonate|calcium oxide|sodium sulphate|A|Chemistry|Compounds|Moderate|B|Gypsum is used in cement and plaster.|NCERT Chemistry|Mineral question
+The main component of natural gas is|methane|propane|butane|hydrogen|A|Chemistry|Fuels|Easy|A|Natural gas is mostly methane.|NCERT Chemistry|Fuel question
+LPG is a mixture mainly of|butane and propane|methane and ethane|hydrogen and oxygen|octane and benzene|A|Chemistry|Fuels|Moderate|A|Liquefied petroleum gas is butane and propane.|Ministry of Petroleum|Fuel question
+CNG is mainly|compressed methane|compressed butane|liquid hydrogen|compressed air|A|Chemistry|Fuels|Easy|A|Compressed natural gas is mostly methane.|Ministry of Petroleum|Fuel question
+The calorific value of a fuel measures|heat released per unit mass|volume of gas|density|ash content only|A|Chemistry|Fuels|Moderate|B|Higher calorific value means more energy per unit.|NCERT Chemistry|Definition
+The octane number measures the|anti-knocking quality of petrol|viscosity of oil|sulphur content|flash point|A|Chemistry|Fuels|Moderate|B|Higher octane numbers resist engine knocking.|NCERT Chemistry|Term question
+Water is a|polar covalent compound|non-polar compound|ionic solid|metallic compound|A|Chemistry|Water|Moderate|A|Unequal sharing of electrons makes water polar.|NCERT Chemistry|Concept question
+Heavy water contains|deuterium instead of hydrogen|tritium only|extra oxygen|dissolved salts|A|Chemistry|Water|Moderate|B|Deuterium oxide is used in nuclear reactors.|NCERT Chemistry|Term question
+Hardness of water is caused by|calcium and magnesium salts|sodium chloride|dissolved oxygen|silica|A|Chemistry|Water|Moderate|A|These salts prevent soap lather.|NCERT Chemistry|Cause question
+Water softening by ion exchange uses|resins that exchange ions|boiling only|filtration through sand|chlorination|A|Chemistry|Water|Moderate|C|Resins replace hardness ions with sodium or hydrogen ions.|NCERT Chemistry|Treatment question
+Chlorination of water is done to|kill disease-causing microbes|remove hardness|add minerals|raise pH|A|Chemistry|Water|Easy|A|Chlorine disinfects drinking water.|NCERT Chemistry|Treatment question
+Reverse osmosis removes|dissolved salts and impurities|only large debris|only bacteria|only colour|A|Chemistry|Water|Moderate|B|Pressure pushes water through a semi-permeable membrane.|NCERT Chemistry|Technology question
+The most abundant gas in the atmosphere is|nitrogen|oxygen|carbon dioxide|argon|A|Chemistry|Atmosphere|Easy|A|Nitrogen is about 78 per cent of air.|NCERT Geography|Basic fact
+Oxygen forms about what share of the atmosphere?|21 per cent|78 per cent|10 per cent|35 per cent|A|Chemistry|Atmosphere|Easy|A|Oxygen is the second most abundant gas.|NCERT Geography|Basic fact
+Ozone is a molecule of|three oxygen atoms|two oxygen atoms|oxygen and nitrogen|hydrogen and oxygen|A|Chemistry|Atmosphere|Easy|A|Ozone is O3.|NCERT Chemistry|Molecule question
+The greenhouse gas released by paddy fields is|methane|oxygen|nitrogen|argon|A|Environment|Climate|Moderate|A|Flooded fields produce methane from anaerobic decay.|IPCC reports|Agriculture link
+Carbon dioxide is fixed into organic matter during|photosynthesis|respiration|combustion|fermentation|A|Biology|Plant physiology|Easy|A|Plants use light to convert carbon dioxide and water into sugar.|NCERT Biology|Basic process
+Chlorophyll is found in|chloroplasts|the nucleus|mitochondria|ribosomes|A|Biology|Plant physiology|Easy|A|Chloroplasts contain chlorophyll for photosynthesis.|NCERT Biology|Organelle question
+Stomata in leaves help in|gas exchange|support|storage|reproduction|A|Biology|Plant physiology|Easy|A|Stomata allow carbon dioxide in and oxygen out.|NCERT Biology|Function question
+Xylem in plants transports|water and minerals|food|oxygen|hormones|A|Biology|Plant physiology|Easy|A|Xylem carries water upward from roots.|NCERT Biology|Tissue question
+Phloem transports|food|water|minerals only|air|A|Biology|Plant physiology|Easy|A|Phloem moves sugars from leaves to other parts.|NCERT Biology|Tissue question
+Transpiration is the loss of water mainly through|leaves|roots|flowers|bark|A|Biology|Plant physiology|Easy|A|Water evaporates through stomata.|NCERT Biology|Process question
+The male reproductive part of a flower is the|stamen|pistil|sepal|petal|A|Biology|Plant reproduction|Easy|A|The stamen has an anther and filament.|NCERT Biology|Structure question
+Pollination is the transfer of pollen from anther to|stigma|ovary wall|petal|sepal|A|Biology|Plant reproduction|Easy|A|Pollen lands on the stigma for fertilisation.|NCERT Biology|Definition
+A seed contains an embryo protected by a|seed coat|flower|fruit only|root hair|A|Biology|Plant reproduction|Easy|A|The seed coat protects the embryo.|NCERT Biology|Structure question
+Vegetative propagation in potato occurs through|tubers|seeds|leaves|flowers|A|Biology|Plant reproduction|Moderate|A|Eyes on the tuber grow new plants.|NCERT Biology|Example question
+The unit of heredity is the|gene|cell|tissue|protein|A|Biology|Genetics|Easy|A|Genes are segments of DNA on chromosomes.|NCERT Biology|Definition
+Human somatic cells have how many chromosomes?|46|23|48|44|A|Biology|Genetics|Easy|A|There are 23 pairs in somatic cells.|NCERT Biology|Basic fact
+DNA stands for|deoxyribonucleic acid|dinitro acid|deoxyribose nucleotide|diamino acid|A|Biology|Genetics|Easy|A|DNA carries genetic information.|NCERT Biology|Full form
+The father of genetics is|Gregor Mendel|Charles Darwin|Louis Pasteur|Robert Hooke|A|Biology|Genetics|Easy|A|Mendel's pea experiments established inheritance laws.|NCERT Biology|Attribution
+Blood group inheritance follows|multiple allele patterns|single gene dominance only|no genetic rule|environmental factors only|A|Biology|Genetics|Moderate|B|The ABO system has three alleles and four phenotypes.|NCERT Biology|Genetics application
+Haemophilia is a disease linked to the|X chromosome|Y chromosome|mitochondria only|autosome 21|A|Biology|Genetics|Moderate|A|It is X-linked recessive, so males are more affected.|NCERT Biology|Disease genetics
+Down syndrome is caused by|an extra copy of chromosome 21|a missing X chromosome|a gene mutation in haemoglobin|iron deficiency|A|Biology|Genetics|Moderate|A|Trisomy 21 produces the condition.|NCERT Biology|Disorder question
+Sickle cell anaemia is a disorder of|haemoglobin|platelets|plasma proteins|white cells only|A|Biology|Genetics|Moderate|A|A mutation changes the shape of red blood cells.|NCERT Biology|Disease question
+Thalassaemia affects the synthesis of|haemoglobin chains|insulin|enzymes in the liver|collagen|A|Biology|Genetics|Moderate|B|Reduced globin chain production causes anaemia.|NCERT Biology|Disorder question
+A vaccine produces immunity by|stimulating antibody formation|killing all bacteria in the body|replacing blood cells|blocking digestion|A|Biology|Immunology|Easy|A|Vaccines train the immune system with a weakened or partial antigen.|NCERT Biology|Mechanism
+Antibodies are produced by|lymphocytes|red blood cells|platelets|neurons|A|Biology|Immunology|Moderate|A|B lymphocytes make antibodies.|NCERT Biology|Cell question
+The largest organ of the human body is the|skin|liver|brain|lung|A|Biology|Human body|Easy|A|The skin covers the whole body.|NCERT Biology|Basic fact
+The smallest bone in the human body is the|stapes|femur|radius|phalange|A|Biology|Human body|Moderate|B|The stapes is in the middle ear.|NCERT Biology|Detail question
+The longest bone is the|femur|tibia|humerus|fibula|A|Biology|Human body|Easy|A|The thigh bone is the longest.|NCERT Biology|Basic fact
+Human ribs number how many pairs?|12|10|14|8|A|Biology|Human body|Easy|A|There are twelve pairs of ribs.|NCERT Biology|Count fact
+The normal human body temperature is about|37 degrees Celsius|35 degrees|39 degrees|40 degrees|A|Biology|Human body|Easy|A|Normal core temperature is about 37 degrees Celsius.|NCERT Biology|Basic fact
+Insulin is secreted by the|pancreas|liver|kidney|thyroid|A|Biology|Human body|Easy|A|Beta cells of the pancreas release insulin.|NCERT Biology|Organ question
+Thyroxine is produced by the|thyroid gland|adrenal gland|pituitary|pancreas|A|Biology|Human body|Moderate|A|Thyroxine regulates metabolism.|NCERT Biology|Hormone question
+Deficiency of iodine causes|goitre|rickets|scurvy|beriberi|A|Biology|Nutrition|Moderate|A|Low iodine reduces thyroxine and enlarges the thyroid.|NCERT Biology|Deficiency question
+Deficiency of vitamin C causes|scurvy|rickets|night blindness|beriberi|A|Biology|Nutrition|Easy|A|Vitamin C is needed for collagen synthesis.|NCERT Biology|Deficiency question
+Deficiency of vitamin A causes|night blindness|scurvy|rickets|anaemia|A|Biology|Nutrition|Easy|A|Vitamin A is needed for rhodopsin in the retina.|NCERT Biology|Deficiency question
+Rickets is caused by deficiency of vitamin|D|A|C|B12|A|Biology|Nutrition|Easy|A|Vitamin D helps calcium absorption for bone growth.|NCERT Biology|Deficiency question
+Beriberi is caused by deficiency of vitamin|B1|B12|C|K|A|Biology|Nutrition|Moderate|B|Thiamine deficiency affects nerves and heart.|NCERT Biology|Deficiency question
+Pellagra is caused by deficiency of|niacin|iron|iodine|calcium|A|Biology|Nutrition|Moderate|C|Niacin or vitamin B3 deficiency causes pellagra.|NCERT Biology|Deficiency question
+Anaemia in India is most commonly caused by deficiency of|iron|iodine|vitamin D|calcium|A|Biology|Nutrition|Easy|A|Iron deficiency reduces haemoglobin.|NFHS reports|Public health question
+Protein energy malnutrition in children includes|kwashiorkor and marasmus|scurvy and rickets|goitre and cretinism|night blindness and xerophthalmia|A|Biology|Nutrition|Moderate|A|Both result from inadequate protein and energy.|NCERT Biology|Classification
+The normal human blood pressure is about|120 over 80 mm Hg|140 over 100 mm Hg|90 over 60 mm Hg|160 over 90 mm Hg|A|Biology|Human body|Easy|A|The standard reference is 120 over 80.|NCERT Biology|Basic fact
+Blood is pumped from the heart to the body by the|left ventricle|right ventricle|left atrium|right atrium|A|Biology|Human body|Moderate|A|The left ventricle pushes blood into the aorta.|NCERT Biology|Anatomy question
+Gas exchange in the lungs occurs in the|alveoli|bronchi|trachea|pleura|A|Biology|Human body|Easy|A|Thin alveolar walls exchange oxygen and carbon dioxide.|NCERT Biology|Anatomy question
+Digestion of starch begins in the|mouth|stomach|small intestine|large intestine|A|Biology|Human body|Easy|A|Salivary amylase starts starch digestion.|NCERT Biology|Process question
+Bile is produced by the|liver|gall bladder|pancreas|stomach|A|Biology|Human body|Moderate|A|The liver makes bile; the gall bladder stores it.|NCERT Biology|Organ question
+The enzyme in saliva that begins starch digestion is|salivary amylase|pepsin|trypsin|lipase|A|Biology|Human body|Easy|A|Salivary amylase breaks starch into simpler sugars in the mouth.|NCERT Biology|Enzyme question
+The basic unit of the nervous system is the|neuron|nephron|axon only|synapse|A|Biology|Human body|Easy|A|Neurons carry electrical signals.|NCERT Biology|Anatomy question
+The largest part of the human brain is the|cerebrum|cerebellum|medulla|pons|A|Biology|Human body|Moderate|A|The cerebrum controls thought and voluntary action.|NCERT Biology|Anatomy question
+The cerebellum controls|balance and coordination|memory|speech only|hormone release|A|Biology|Human body|Moderate|A|The cerebellum coordinates movement and posture.|NCERT Biology|Function question
+A bacterium differs from a virus because a bacterium|has cellular structure and can reproduce independently|has no genetic material|cannot cause disease|is always larger than a cell|A|Biology|Microorganisms|Moderate|A|Viruses need a host cell to replicate.|NCERT Biology|Comparison
+Tuberculosis is caused by|a bacterium|a virus|a fungus|a protozoan|A|Biology|Diseases|Easy|A|Mycobacterium tuberculosis causes TB.|NCERT Biology|Pathogen question
+Malaria is caused by a|protozoan|bacterium|virus|fungus|A|Biology|Diseases|Easy|A|Plasmodium is transmitted by female Anopheles mosquitoes.|NCERT Biology|Pathogen question
+Dengue is transmitted by the|Aedes mosquito|Anopheles mosquito|Culex mosquito|housefly|A|Biology|Diseases|Easy|A|Aedes aegypti spreads dengue and chikungunya.|NCERT Biology|Vector question
+Japanese encephalitis is spread by|Culex mosquitoes|Aedes mosquitoes|sandflies|ticks|A|Biology|Diseases|Moderate|B|Culex breeds in paddy water and spreads JE in Bihar and UP.|NCERT Biology|Regional disease
+Kala-azar is transmitted by|sandflies|mosquitoes|ticks|houseflies|A|Biology|Diseases|Moderate|A|Leishmania is carried by Phlebotomus sandflies.|NCERT Biology|Regional disease
+Cholera is caused by|a bacterium|a virus|a fungus|a helminth|A|Biology|Diseases|Easy|A|Vibrio cholerae spreads through contaminated water.|NCERT Biology|Pathogen question
+Typhoid is caused by|Salmonella typhi|a virus|a protozoan|a fungus|A|Biology|Diseases|Moderate|A|It spreads through contaminated food and water.|NCERT Biology|Pathogen question
+Hepatitis B is caused by a|virus|bacterium|fungus|protozoan|A|Biology|Diseases|Easy|A|It spreads through blood and body fluids.|NCERT Biology|Pathogen question
+Antibiotics are effective against|bacteria|viruses|cancer cells only|fungi only|A|Biology|Medicine|Moderate|A|Antibiotics do not work on viral infections.|NCERT Biology|Concept question
+AIDS is caused by|HIV|a bacterium|a fungus|an amoeba|A|Biology|Diseases|Easy|A|HIV attacks the immune system.|NCERT Biology|Basic fact
+The BCG vaccine protects against|tuberculosis|polio|measles|malaria|A|Biology|Immunology|Easy|A|BCG is given at birth in India.|National immunisation schedule|Vaccine question
+Oral polio vaccine is given|at birth and in early childhood|only to adults|only to pregnant women|after age ten|A|Biology|Immunology|Easy|A|OPV doses start at birth under the national schedule.|National immunisation schedule|Schedule question
+Biotechnology's polymerase chain reaction is used to|amplify DNA|kill bacteria|measure blood pressure|produce insulin directly|A|Biology|Biotechnology|Moderate|A|PCR makes many copies of a DNA segment.|NCERT Biology|Technique question
+DNA fingerprinting uses|variable repeat sequences|whole chromosomes|blood group antigens|protein shapes|A|Biology|Biotechnology|Moderate|A|Repeat sequences differ between individuals.|NCERT Biology|Technique question
+Genetic engineering transfers|genes between organisms|organs between species|water between cells|proteins from soil|A|Biology|Biotechnology|Easy|A|Recombinant DNA technology moves genes.|NCERT Biology|Definition
+Bt cotton is genetically modified to resist|bollworm|drought only|salt|heat|A|Biology|Biotechnology|Moderate|A|It carries a Bacillus thuringiensis gene.|GEAC documents|Application question
+Golden rice was developed to address deficiency of|vitamin A|iron|iodine|zinc|A|Biology|Biotechnology|Moderate|B|It is enriched with beta carotene.|NCERT Biology|Application question
+Tissue culture is used to|grow plants from small tissue pieces|clone animals only|test soil|purify water|A|Biology|Biotechnology|Moderate|A|Sterile nutrient media grow many plantlets.|NCERT Biology|Technique question
+Biofortification improves|nutrient content of crops|yield only|pest resistance only|drought tolerance|A|Biology|Biotechnology|Moderate|B|Breeding raises micronutrients in staple crops.|ICAR documents|Concept question
+The term 'vaccine' was introduced by|Edward Jenner|Louis Pasteur|Robert Koch|Alexander Fleming|A|Biology|Medicine|Moderate|C|Jenner used cowpox material against smallpox.|NCERT Biology|History question
+Penicillin was discovered by|Alexander Fleming|Louis Pasteur|Robert Koch|Edward Jenner|A|Biology|Medicine|Easy|A|Fleming noticed mould inhibiting bacteria in 1928.|NCERT Biology|Discovery question
+Insulin for diabetics was first extracted from|animal pancreas|plant leaves|bacterial cultures only|human urine|A|Biology|Medicine|Moderate|B|Banting and Best used dog and cattle pancreas in 1921.|NCERT Biology|Medical history
+Human insulin is now produced by|recombinant bacteria|chemical synthesis from coal|plant extraction|fish liver|A|Biology|Biotechnology|Moderate|B|Bacteria carrying the human insulin gene make the hormone.|NCERT Biology|Application question
+The average life expectancy at birth in India is now about|70 years|55 years|80 years|60 years|A|Biology|Public health|Moderate|B|Life expectancy has risen above 70 years.|SRS reports|Data question
+Infant mortality rate measures deaths of children|under one year per 1000 live births|under five years per 10000|at birth only|under one month only|A|Biology|Public health|Moderate|A|IMR uses deaths under one year per thousand live births.|SRS reports|Indicator definition
+The maternal mortality ratio counts maternal deaths per|100,000 live births|1,000 births|10,000 women|million population|A|Biology|Public health|Moderate|B|MMR is expressed per lakh live births.|SRS reports|Indicator definition

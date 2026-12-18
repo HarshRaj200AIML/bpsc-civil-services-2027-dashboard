@@ -1,0 +1,22 @@
+# Geography practice questions - batch 3 (finishing set to 200). Generated practice material.
+India lies entirely in the|northern and eastern hemispheres|southern hemisphere|western hemisphere|southern and western hemispheres|A|Physical Geography|Location|Easy|A|India lies north of the equator and east of the prime meridian.|NCERT Geography|Basic location
+India's latitudinal extent is about|8 degrees 4 minutes to 37 degrees 6 minutes north|6 to 35 degrees north|10 to 40 degrees north|8 to 30 degrees north|A|Physical Geography|Location|Moderate|A|The mainland stretches about 29 degrees of latitude.|NCERT Geography|Data question
+India's longitudinal extent is about|68 to 97 degrees east|60 to 90 degrees east|70 to 100 degrees east|75 to 95 degrees east|A|Physical Geography|Location|Moderate|A|The spread is about 29 degrees of longitude.|NCERT Geography|Data question
+The Indian Standard Time is based on the meridian of|82 degrees 30 minutes east|80 degrees east|85 degrees east|75 degrees east|A|Physical Geography|Location|Easy|A|IST is five and a half hours ahead of GMT.|NCERT Geography|Frequently asked
+India's land frontier is longest with|Bangladesh|China|Pakistan|Nepal|A|Physical Geography|Boundaries|Moderate|A|The Bangladesh border is the longest land boundary.|NCERT Geography|Boundary question
+India shares its longest river boundary with|Bangladesh|Nepal|Myanmar|Bhutan|A|Physical Geography|Boundaries|Moderate|B|Rivers such as the Ganga and Brahmaputra cross into Bangladesh.|NCERT Geography|Boundary question
+The Radcliffe line separates India from|Pakistan|China|Nepal|Myanmar|A|Physical Geography|Boundaries|Easy|A|The line was drawn in 1947.|NCERT Geography|Boundary name
+The McMahon line is the boundary between India and|China|Pakistan|Nepal|Bhutan|A|Physical Geography|Boundaries|Moderate|B|It runs along the eastern Himalayan frontier.|NCERT Geography|Boundary name
+The Durand line separates Pakistan from|Afghanistan|Iran|India|China|A|Physical Geography|Boundaries|Moderate|C|It was drawn in 1893.|NCERT Geography|Boundary name
+The Gulf of Mannar lies between India and|Sri Lanka|Maldives|Indonesia|Myanmar|A|Physical Geography|Boundaries|Easy|A|The gulf lies between the Tamil Nadu coast and Sri Lanka.|NCERT Geography|Water body question
+The Ten Degree Channel separates|the Andaman and Nicobar groups|India and Sri Lanka|Lakshadweep and Maldives|India and Myanmar|A|Physical Geography|Islands|Moderate|B|The channel near ten degrees latitude divides the two island groups.|NCERT Geography|Channel question
+The Nine Degree Channel separates|Lakshadweep from Minicoy|Andaman from Nicobar|India from Sri Lanka|Maldives from Sri Lanka|A|Physical Geography|Islands|Hard|C|Minicoy lies south of the nine degree channel.|NCERT Geography|Detail question
+India's total coastline is about|7,500 km|5,000 km|10,000 km|6,000 km|A|Physical Geography|Coastline|Moderate|B|The mainland and island coastlines together are about 7,500 km.|NCERT Geography|Data question
+The Bay of Bengal lies to the|east of India|west of India|south-west|north|A|Physical Geography|Location|Easy|A|The bay borders the eastern coast.|NCERT Geography|Basic fact
+The Arabian Sea lies to the|west of India|east|north|south-east|A|Physical Geography|Location|Easy|A|The sea borders the western coast.|NCERT Geography|Basic fact
+The highest peak entirely within India is|Kangchenjunga|K2|Nanda Devi|Kamet|A|Physical Geography|Himalayas|Moderate|B|K2 lies in Pakistan-occupied territory; Kangchenjunga is the highest in India.|Survey of India|Peak question
+Nanda Devi is in|Uttarakhand|Himachal Pradesh|Sikkim|Arunachal Pradesh|A|Physical Geography|Himalayas|Moderate|B|The peak stands in the Garhwal Himalaya.|Survey of India|Peak location
+The Karakoram Pass links|Ladakh with Xinjiang|Sikkim with Tibet|Uttarakhand with Nepal|Arunachal with Myanmar|A|Physical Geography|Passes|Moderate|C|The pass lies on the old trade route to Yarkand.|NCERT Geography|Pass question
+The Nathu La pass is in|Sikkim|Ladakh|Himachal Pradesh|Arunachal Pradesh|A|Physical Geography|Passes|Moderate|B|Nathu La connects Sikkim with Tibet.|NCERT Geography|Pass question
+The Zoji La pass lies on the route to|Leh|Shimla|Gangtok|Itanagar|A|Physical Geography|Passes|Moderate|B|The pass is on the Srinagar to Leh road.|NCERT Geography|Pass question
+The Bhor Ghat connects Mumbai with|Pune|Nagpur|Nashik|Goa|A|Physical Geography|Passes|Hard|C|The ghat crosses the Western Ghats to Pune.|NCERT Geography|Pass question

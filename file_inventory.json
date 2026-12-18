@@ -1,2570 +1,3266 @@
 [
-    {
-        "path":  "01_OFFICIAL_SYLLABUS/BPSC_CCE_OFFICIAL_SYLLABUS.pdf",
-        "name":  "BPSC_CCE_OFFICIAL_SYLLABUS.pdf",
-        "ext":  ".pdf",
-        "size":  653655,
-        "category":  "Syllabus",
-        "type":  "PDF"
-    },
-    {
-        "path":  "01_OFFICIAL_SYLLABUS/BPSC_CCE_SYLLABUS_ENGLISH_SUMMARY.pdf",
-        "name":  "BPSC_CCE_SYLLABUS_ENGLISH_SUMMARY.pdf",
-        "ext":  ".pdf",
-        "size":  9759,
-        "category":  "Syllabus",
-        "type":  "PDF"
-    },
-    {
-        "path":  "02_MASTER_DATABASE/FLAGGED_QUESTIONS.csv",
-        "name":  "FLAGGED_QUESTIONS.csv",
-        "ext":  ".csv",
-        "size":  2307,
-        "category":  "Quality and Audit Reports",
-        "type":  "CSV"
-    },
-    {
-        "path":  "02_MASTER_DATABASE/MASTER_PRELIMS_PYQ_DATABASE.csv",
-        "name":  "MASTER_PRELIMS_PYQ_DATABASE.csv",
-        "ext":  ".csv",
-        "size":  1415266,
-        "category":  "Official Prelims PYQs",
-        "type":  "CSV"
-    },
-    {
-        "path":  "02_MASTER_DATABASE/OCR_CORRECTIONS_LOG.csv",
-        "name":  "OCR_CORRECTIONS_LOG.csv",
-        "ext":  ".csv",
-        "size":  1045766,
-        "category":  "Quality and Audit Reports",
-        "type":  "CSV"
-    },
-    {
-        "path":  "02_MASTER_DATABASE/OFFICIAL_ANSWER_KEY_AUDIT.csv",
-        "name":  "OFFICIAL_ANSWER_KEY_AUDIT.csv",
-        "ext":  ".csv",
-        "size":  36356,
-        "category":  "Quality and Audit Reports",
-        "type":  "CSV"
-    },
-    {
-        "path":  "02_MASTER_DATABASE/QUESTION_ID_MAPPING.csv",
-        "name":  "QUESTION_ID_MAPPING.csv",
-        "ext":  ".csv",
-        "size":  370575,
-        "category":  "Official Prelims PYQs",
-        "type":  "CSV"
-    },
-    {
-        "path":  "02_MASTER_DATABASE/SYLLABUS_MASTER.csv",
-        "name":  "SYLLABUS_MASTER.csv",
-        "ext":  ".csv",
-        "size":  2891,
-        "category":  "Official Prelims PYQs",
-        "type":  "CSV"
-    },
-    {
-        "path":  "02_MASTER_DATABASE/VERIFICATION_REGISTER.csv",
-        "name":  "VERIFICATION_REGISTER.csv",
-        "ext":  ".csv",
-        "size":  1266,
-        "category":  "Quality and Audit Reports",
-        "type":  "CSV"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/66th_CCE_Prelims_GS.pdf",
-        "name":  "66th_CCE_Prelims_GS.pdf",
-        "ext":  ".pdf",
-        "size":  11295355,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/67th_CCE_Prelims_GS.pdf",
-        "name":  "67th_CCE_Prelims_GS.pdf",
-        "ext":  ".pdf",
-        "size":  14403390,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/67th_CCE_Prelims_RE-EXAM_GS.pdf",
-        "name":  "67th_CCE_Prelims_RE-EXAM_GS.pdf",
-        "ext":  ".pdf",
-        "size":  21305642,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/68th_CCE_Prelims_GS.pdf",
-        "name":  "68th_CCE_Prelims_GS.pdf",
-        "ext":  ".pdf",
-        "size":  21818845,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/69th_CCE_Prelims_GS.pdf",
-        "name":  "69th_CCE_Prelims_GS.pdf",
-        "ext":  ".pdf",
-        "size":  285830,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/69th_CCE_Prelims_GS_raw_text_layer.txt",
-        "name":  "69th_CCE_Prelims_GS_raw_text_layer.txt",
-        "ext":  ".txt",
-        "size":  189114,
-        "category":  "Official Prelims PYQs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/70th_CCE_Prelims_04-01-2025_GS.pdf",
-        "name":  "70th_CCE_Prelims_04-01-2025_GS.pdf",
-        "ext":  ".pdf",
-        "size":  9771929,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/70th_CCE_Prelims_13-12-2024_GS.pdf",
-        "name":  "70th_CCE_Prelims_13-12-2024_GS.pdf",
-        "ext":  ".pdf",
-        "size":  9924396,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/71st_CCE_Prelims_GS.pdf",
-        "name":  "71st_CCE_Prelims_GS.pdf",
-        "ext":  ".pdf",
-        "size":  3117837,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/OCR_TEXT/66th_CCE_Prelims_GS_OCR.txt",
-        "name":  "66th_CCE_Prelims_GS_OCR.txt",
-        "ext":  ".txt",
-        "size":  130460,
-        "category":  "Official Prelims PYQs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/OCR_TEXT/67th_CCE_Prelims_GS_OCR.txt",
-        "name":  "67th_CCE_Prelims_GS_OCR.txt",
-        "ext":  ".txt",
-        "size":  132530,
-        "category":  "Official Prelims PYQs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/OCR_TEXT/67th_CCE_Prelims_RE_EXAM_GS_OCR.txt",
-        "name":  "67th_CCE_Prelims_RE_EXAM_GS_OCR.txt",
-        "ext":  ".txt",
-        "size":  136667,
-        "category":  "Official Prelims PYQs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/OCR_TEXT/68th_CCE_Prelims_GS_OCR.txt",
-        "name":  "68th_CCE_Prelims_GS_OCR.txt",
-        "ext":  ".txt",
-        "size":  143909,
-        "category":  "Official Prelims PYQs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/OCR_TEXT/69th_CCE_Prelims_GS_OCR.txt",
-        "name":  "69th_CCE_Prelims_GS_OCR.txt",
-        "ext":  ".txt",
-        "size":  153436,
-        "category":  "Official Prelims PYQs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/OCR_TEXT/70th_CCE_Prelims_04_01_2025_GS_OCR.txt",
-        "name":  "70th_CCE_Prelims_04_01_2025_GS_OCR.txt",
-        "ext":  ".txt",
-        "size":  104966,
-        "category":  "Official Prelims PYQs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/OCR_TEXT/70th_CCE_Prelims_13_12_2024_GS_OCR.txt",
-        "name":  "70th_CCE_Prelims_13_12_2024_GS_OCR.txt",
-        "ext":  ".txt",
-        "size":  112275,
-        "category":  "Official Prelims PYQs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/OCR_TEXT/71st_CCE_Prelims_GS_OCR.txt",
-        "name":  "71st_CCE_Prelims_GS_OCR.txt",
-        "ext":  ".txt",
-        "size":  120516,
-        "category":  "Official Prelims PYQs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/keys/71st_CCE_Prelims_Final_Answer_Key.pdf",
-        "name":  "71st_CCE_Prelims_Final_Answer_Key.pdf",
-        "ext":  ".pdf",
-        "size":  523383,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/keys/71st_CCE_Prelims_Provisional_Answer_Key.pdf",
-        "name":  "71st_CCE_Prelims_Provisional_Answer_Key.pdf",
-        "ext":  ".pdf",
-        "size":  391632,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/year_wise/66th_CCE_2020-12-27_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
-        "name":  "66th_CCE_2020-12-27_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
-        "ext":  ".pdf",
-        "size":  163529,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/year_wise/67th_CCE_(re-exam)_2022-04-08_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
-        "name":  "67th_CCE_(re-exam)_2022-04-08_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
-        "ext":  ".pdf",
-        "size":  141049,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/year_wise/67th_CCE_2021-09-12_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
-        "name":  "67th_CCE_2021-09-12_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
-        "ext":  ".pdf",
-        "size":  139533,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/year_wise/68th_CCE_2022-11-13_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
-        "name":  "68th_CCE_2022-11-13_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
-        "ext":  ".pdf",
-        "size":  144184,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/year_wise/69th_CCE_2023-10-01_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
-        "name":  "69th_CCE_2023-10-01_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
-        "ext":  ".pdf",
-        "size":  149911,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/year_wise/70th_CCE_2024-12-13_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
-        "name":  "70th_CCE_2024-12-13_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
-        "ext":  ".pdf",
-        "size":  129874,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/year_wise/70th_CCE_2025-01-04_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
-        "name":  "70th_CCE_2025-01-04_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
-        "ext":  ".pdf",
-        "size":  138270,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "03_VERIFIED_PRELIMS_PYQ/year_wise/71st_CCE_2025-09-13_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
-        "name":  "71st_CCE_2025-09-13_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
-        "ext":  ".pdf",
-        "size":  291700,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "04_SUBJECT_WISE_BOOKS/BIH_Bihar_Special_PRACTICE_BOOK.pdf",
-        "name":  "BIH_Bihar_Special_PRACTICE_BOOK.pdf",
-        "ext":  ".pdf",
-        "size":  115713,
-        "category":  "Subject-wise Question Banks",
-        "type":  "PDF"
-    },
-    {
-        "path":  "04_SUBJECT_WISE_BOOKS/ECO_Indian_Economy_PRACTICE_BOOK.pdf",
-        "name":  "ECO_Indian_Economy_PRACTICE_BOOK.pdf",
-        "ext":  ".pdf",
-        "size":  115511,
-        "category":  "Subject-wise Question Banks",
-        "type":  "PDF"
-    },
-    {
-        "path":  "04_SUBJECT_WISE_BOOKS/GEO_Geography_and_Environment_PRACTICE_BOOK.pdf",
-        "name":  "GEO_Geography_and_Environment_PRACTICE_BOOK.pdf",
-        "ext":  ".pdf",
-        "size":  111402,
-        "category":  "Subject-wise Question Banks",
-        "type":  "PDF"
-    },
-    {
-        "path":  "04_SUBJECT_WISE_BOOKS/GMA_General_Mental_Ability_PRACTICE_BOOK.pdf",
-        "name":  "GMA_General_Mental_Ability_PRACTICE_BOOK.pdf",
-        "ext":  ".pdf",
-        "size":  101143,
-        "category":  "Subject-wise Question Banks",
-        "type":  "PDF"
-    },
-    {
-        "path":  "04_SUBJECT_WISE_BOOKS/HIS_Indian_History_PRACTICE_BOOK.pdf",
-        "name":  "HIS_Indian_History_PRACTICE_BOOK.pdf",
-        "ext":  ".pdf",
-        "size":  110189,
-        "category":  "Subject-wise Question Banks",
-        "type":  "PDF"
-    },
-    {
-        "path":  "04_SUBJECT_WISE_BOOKS/POL_Indian_Polity_PRACTICE_BOOK.pdf",
-        "name":  "POL_Indian_Polity_PRACTICE_BOOK.pdf",
-        "ext":  ".pdf",
-        "size":  115937,
-        "category":  "Subject-wise Question Banks",
-        "type":  "PDF"
-    },
-    {
-        "path":  "04_SUBJECT_WISE_BOOKS/SCI_Science_and_Technology_PRACTICE_BOOK.pdf",
-        "name":  "SCI_Science_and_Technology_PRACTICE_BOOK.pdf",
-        "ext":  ".pdf",
-        "size":  104375,
-        "category":  "Subject-wise Question Banks",
-        "type":  "PDF"
-    },
-    {
-        "path":  "05_TOPIC_WISE_BOOKS/STATUS.md",
-        "name":  "STATUS.md",
-        "ext":  ".md",
-        "size":  953,
-        "category":  "Subject-wise Question Banks",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "06_BIHAR_SPECIAL/BIH_Bihar_Special.csv",
-        "name":  "BIH_Bihar_Special.csv",
-        "ext":  ".csv",
-        "size":  20156,
-        "category":  "Bihar Special",
-        "type":  "CSV"
-    },
-    {
-        "path":  "06_BIHAR_SPECIAL/BIH_Bihar_Special_PRACTICE_BOOK.pdf",
-        "name":  "BIH_Bihar_Special_PRACTICE_BOOK.pdf",
-        "ext":  ".pdf",
-        "size":  33899,
-        "category":  "Bihar Special",
-        "type":  "PDF"
-    },
-    {
-        "path":  "07_TREND_ANALYSIS/BPSC_PYQ_TREND_ANALYSIS.pdf",
-        "name":  "BPSC_PYQ_TREND_ANALYSIS.pdf",
-        "ext":  ".pdf",
-        "size":  11911,
-        "category":  "Quality and Audit Reports",
-        "type":  "PDF"
-    },
-    {
-        "path":  "07_TREND_ANALYSIS/PAPER_WISE_QUESTION_COUNTS.csv",
-        "name":  "PAPER_WISE_QUESTION_COUNTS.csv",
-        "ext":  ".csv",
-        "size":  248,
-        "category":  "Quality and Audit Reports",
-        "type":  "CSV"
-    },
-    {
-        "path":  "07_TREND_ANALYSIS/REPEATED_QUESTIONS_CONCEPTUAL.csv",
-        "name":  "REPEATED_QUESTIONS_CONCEPTUAL.csv",
-        "ext":  ".csv",
-        "size":  741,
-        "category":  "Quality and Audit Reports",
-        "type":  "CSV"
-    },
-    {
-        "path":  "07_TREND_ANALYSIS/REPEATED_QUESTIONS_EXACT.csv",
-        "name":  "REPEATED_QUESTIONS_EXACT.csv",
-        "ext":  ".csv",
-        "size":  70,
-        "category":  "Quality and Audit Reports",
-        "type":  "CSV"
-    },
-    {
-        "path":  "07_TREND_ANALYSIS/STATUS.md",
-        "name":  "STATUS.md",
-        "ext":  ".md",
-        "size":  1054,
-        "category":  "Quality and Audit Reports",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "07_TREND_ANALYSIS/SUBJECT_FREQUENCY_OCR.csv",
-        "name":  "SUBJECT_FREQUENCY_OCR.csv",
-        "ext":  ".csv",
-        "size":  1831,
-        "category":  "Quality and Audit Reports",
-        "type":  "CSV"
-    },
-    {
-        "path":  "08_PREDICTION_AND_PRACTICE/csv/BIH_Bihar_Special.csv",
-        "name":  "BIH_Bihar_Special.csv",
-        "ext":  ".csv",
-        "size":  89726,
-        "category":  "Practice Questions",
-        "type":  "CSV"
-    },
-    {
-        "path":  "08_PREDICTION_AND_PRACTICE/csv/BPSC_2027_ALL_PRACTICE_QUESTIONS.csv",
-        "name":  "BPSC_2027_ALL_PRACTICE_QUESTIONS.csv",
-        "ext":  ".csv",
-        "size":  633491,
-        "category":  "Practice Questions",
-        "type":  "CSV"
-    },
-    {
-        "path":  "08_PREDICTION_AND_PRACTICE/csv/ECO_Indian_Economy.csv",
-        "name":  "ECO_Indian_Economy.csv",
-        "ext":  ".csv",
-        "size":  94254,
-        "category":  "Practice Questions",
-        "type":  "CSV"
-    },
-    {
-        "path":  "08_PREDICTION_AND_PRACTICE/csv/GEO_Geography_and_Environment.csv",
-        "name":  "GEO_Geography_and_Environment.csv",
-        "ext":  ".csv",
-        "size":  90499,
-        "category":  "Practice Questions",
-        "type":  "CSV"
-    },
-    {
-        "path":  "08_PREDICTION_AND_PRACTICE/csv/GMA_General_Mental_Ability.csv",
-        "name":  "GMA_General_Mental_Ability.csv",
-        "ext":  ".csv",
-        "size":  96832,
-        "category":  "Practice Questions",
-        "type":  "CSV"
-    },
-    {
-        "path":  "08_PREDICTION_AND_PRACTICE/csv/HIS_Indian_History.csv",
-        "name":  "HIS_Indian_History.csv",
-        "ext":  ".csv",
-        "size":  92490,
-        "category":  "Practice Questions",
-        "type":  "CSV"
-    },
-    {
-        "path":  "08_PREDICTION_AND_PRACTICE/csv/POL_Indian_Polity.csv",
-        "name":  "POL_Indian_Polity.csv",
-        "ext":  ".csv",
-        "size":  98028,
-        "category":  "Practice Questions",
-        "type":  "CSV"
-    },
-    {
-        "path":  "08_PREDICTION_AND_PRACTICE/csv/SCI_Science_and_Technology.csv",
-        "name":  "SCI_Science_and_Technology.csv",
-        "ext":  ".csv",
-        "size":  84958,
-        "category":  "Practice Questions",
-        "type":  "CSV"
-    },
-    {
-        "path":  "08_PREDICTION_AND_PRACTICE/csv/TOP_1000_IMPORTANT_QUESTIONS.csv",
-        "name":  "TOP_1000_IMPORTANT_QUESTIONS.csv",
-        "ext":  ".csv",
-        "size":  460639,
-        "category":  "Practice Questions",
-        "type":  "CSV"
-    },
-    {
-        "path":  "08_PREDICTION_AND_PRACTICE/csv/TOP_500_IMPORTANT_QUESTIONS.csv",
-        "name":  "TOP_500_IMPORTANT_QUESTIONS.csv",
-        "ext":  ".csv",
-        "size":  225178,
-        "category":  "Practice Questions",
-        "type":  "CSV"
-    },
-    {
-        "path":  "08_PREDICTION_AND_PRACTICE/pdf/BPSC_2027_CONSOLIDATED_PRACTICE_QUESTION_BANK.pdf",
-        "name":  "BPSC_2027_CONSOLIDATED_PRACTICE_QUESTION_BANK.pdf",
-        "ext":  ".pdf",
-        "size":  622351,
-        "category":  "Practice Questions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "08_PREDICTION_AND_PRACTICE/pdf/TOP_1000_IMPORTANT_QUESTIONS.pdf",
-        "name":  "TOP_1000_IMPORTANT_QUESTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  422406,
-        "category":  "Practice Questions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "08_PREDICTION_AND_PRACTICE/pdf/TOP_500_IMPORTANT_QUESTIONS.pdf",
-        "name":  "TOP_500_IMPORTANT_QUESTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  215661,
-        "category":  "Practice Questions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_01_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_01_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  22224,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_01_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_01_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42752,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_02_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_02_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  21569,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_02_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_02_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42628,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_03_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_03_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  22914,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_03_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_03_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42582,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_04_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_04_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  22025,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_04_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_04_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42204,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_05_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_05_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  22763,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_05_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_05_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42370,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_06_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_06_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  22936,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_06_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_06_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42608,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_07_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_07_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  22181,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_07_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_07_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42567,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_08_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_08_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  21939,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_08_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_08_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42529,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_09_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_09_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  22819,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_09_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_09_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42442,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_10_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_10_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  22262,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_10_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_10_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42950,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_11_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_11_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  22814,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_11_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_11_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42472,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_12_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_12_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  21815,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_12_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_12_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42754,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_13_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_13_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  22976,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_13_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_13_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42222,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_14_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_14_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  22785,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_14_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_14_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  41887,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_15_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_15_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  23056,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_15_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_15_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42780,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_16_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_16_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  22885,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_16_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_16_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42664,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_17_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_17_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  22249,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_17_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_17_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42432,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_18_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_18_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  21881,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_18_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_18_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  41850,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_19_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_19_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  23032,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_19_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_19_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42756,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_20_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_20_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  21890,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/Mock_Test_20_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_20_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42437,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/SECTIONAL_BIH_TEST.pdf",
-        "name":  "SECTIONAL_BIH_TEST.pdf",
-        "ext":  ".pdf",
-        "size":  12203,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/SECTIONAL_ECO_TEST.pdf",
-        "name":  "SECTIONAL_ECO_TEST.pdf",
-        "ext":  ".pdf",
-        "size":  12656,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/SECTIONAL_GEO_TEST.pdf",
-        "name":  "SECTIONAL_GEO_TEST.pdf",
-        "ext":  ".pdf",
-        "size":  12374,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/SECTIONAL_GMA_TEST.pdf",
-        "name":  "SECTIONAL_GMA_TEST.pdf",
-        "ext":  ".pdf",
-        "size":  10954,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/SECTIONAL_HIS_TEST.pdf",
-        "name":  "SECTIONAL_HIS_TEST.pdf",
-        "ext":  ".pdf",
-        "size":  12162,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/SECTIONAL_POL_TEST.pdf",
-        "name":  "SECTIONAL_POL_TEST.pdf",
-        "ext":  ".pdf",
-        "size":  12398,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "09_MOCK_TESTS/SECTIONAL_SCI_TEST.pdf",
-        "name":  "SECTIONAL_SCI_TEST.pdf",
-        "ext":  ".pdf",
-        "size":  11635,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/MAINS_QUESTION_BANK_70TH_71ST.pdf",
-        "name":  "MAINS_QUESTION_BANK_70TH_71ST.pdf",
-        "ext":  ".pdf",
-        "size":  78417,
-        "category":  "Official Mains PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/MAINS_QUESTION_BANK_OCR.csv",
-        "name":  "MAINS_QUESTION_BANK_OCR.csv",
-        "ext":  ".csv",
-        "size":  107746,
-        "category":  "Official Mains PYQs",
-        "type":  "CSV"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/ocr_text/70th_Mains_Essay_OCR.txt",
-        "name":  "70th_Mains_Essay_OCR.txt",
-        "ext":  ".txt",
-        "size":  3714,
-        "category":  "Official Mains PYQs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/ocr_text/70th_Mains_GS1_OCR.txt",
-        "name":  "70th_Mains_GS1_OCR.txt",
-        "ext":  ".txt",
-        "size":  25810,
-        "category":  "Official Mains PYQs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/ocr_text/70th_Mains_GS2_OCR.txt",
-        "name":  "70th_Mains_GS2_OCR.txt",
-        "ext":  ".txt",
-        "size":  14911,
-        "category":  "Official Mains PYQs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/ocr_text/70th_Mains_General_Hindi_OCR.txt",
-        "name":  "70th_Mains_General_Hindi_OCR.txt",
-        "ext":  ".txt",
-        "size":  7469,
-        "category":  "Official Mains PYQs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/ocr_text/71st_Mains_Essay_OCR.txt",
-        "name":  "71st_Mains_Essay_OCR.txt",
-        "ext":  ".txt",
-        "size":  3603,
-        "category":  "Official Mains PYQs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/ocr_text/71st_Mains_GS1_OCR.txt",
-        "name":  "71st_Mains_GS1_OCR.txt",
-        "ext":  ".txt",
-        "size":  23007,
-        "category":  "Official Mains PYQs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/ocr_text/71st_Mains_GS2_OCR.txt",
-        "name":  "71st_Mains_GS2_OCR.txt",
-        "ext":  ".txt",
-        "size":  20056,
-        "category":  "Official Mains PYQs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/ocr_text/71st_Mains_General_Hindi_OCR.txt",
-        "name":  "71st_Mains_General_Hindi_OCR.txt",
-        "ext":  ".txt",
-        "size":  7222,
-        "category":  "Official Mains PYQs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/papers/70th_Mains_Essay.pdf",
-        "name":  "70th_Mains_Essay.pdf",
-        "ext":  ".pdf",
-        "size":  433180,
-        "category":  "Official Mains PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/papers/70th_Mains_GS1.pdf",
-        "name":  "70th_Mains_GS1.pdf",
-        "ext":  ".pdf",
-        "size":  3713315,
-        "category":  "Official Mains PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/papers/70th_Mains_GS2.pdf",
-        "name":  "70th_Mains_GS2.pdf",
-        "ext":  ".pdf",
-        "size":  1470152,
-        "category":  "Official Mains PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/papers/70th_Mains_General_Hindi.pdf",
-        "name":  "70th_Mains_General_Hindi.pdf",
-        "ext":  ".pdf",
-        "size":  760081,
-        "category":  "Official Mains PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/papers/71st_Mains_Essay.pdf",
-        "name":  "71st_Mains_Essay.pdf",
-        "ext":  ".pdf",
-        "size":  726115,
-        "category":  "Official Mains PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/papers/71st_Mains_GS1.pdf",
-        "name":  "71st_Mains_GS1.pdf",
-        "ext":  ".pdf",
-        "size":  5564655,
-        "category":  "Official Mains PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/papers/71st_Mains_GS2.pdf",
-        "name":  "71st_Mains_GS2.pdf",
-        "ext":  ".pdf",
-        "size":  3525496,
-        "category":  "Official Mains PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "10_MAINS_QUESTION_BANK/papers/71st_Mains_General_Hindi.pdf",
-        "name":  "71st_Mains_General_Hindi.pdf",
-        "ext":  ".pdf",
-        "size":  1358837,
-        "category":  "Official Mains PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "11_MAINS_MODEL_ANSWERS/MAINS_MODEL_ANSWERS_BPSC_2027.pdf",
-        "name":  "MAINS_MODEL_ANSWERS_BPSC_2027.pdf",
-        "ext":  ".pdf",
-        "size":  114415,
-        "category":  "Mains Answer Writing",
-        "type":  "PDF"
-    },
-    {
-        "path":  "11_MAINS_MODEL_ANSWERS/STATUS.md",
-        "name":  "STATUS.md",
-        "ext":  ".md",
-        "size":  978,
-        "category":  "Mains Answer Writing",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "12_REVISION_NOTES/REVISION_NOTES_BIH.pdf",
-        "name":  "REVISION_NOTES_BIH.pdf",
-        "ext":  ".pdf",
-        "size":  19241,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "12_REVISION_NOTES/REVISION_NOTES_ECO.pdf",
-        "name":  "REVISION_NOTES_ECO.pdf",
-        "ext":  ".pdf",
-        "size":  19156,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "12_REVISION_NOTES/REVISION_NOTES_GEO.pdf",
-        "name":  "REVISION_NOTES_GEO.pdf",
-        "ext":  ".pdf",
-        "size":  19110,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "12_REVISION_NOTES/REVISION_NOTES_GMA.pdf",
-        "name":  "REVISION_NOTES_GMA.pdf",
-        "ext":  ".pdf",
-        "size":  14427,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "12_REVISION_NOTES/REVISION_NOTES_HIS.pdf",
-        "name":  "REVISION_NOTES_HIS.pdf",
-        "ext":  ".pdf",
-        "size":  19908,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "12_REVISION_NOTES/REVISION_NOTES_POL.pdf",
-        "name":  "REVISION_NOTES_POL.pdf",
-        "ext":  ".pdf",
-        "size":  20033,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "12_REVISION_NOTES/REVISION_NOTES_SCI.pdf",
-        "name":  "REVISION_NOTES_SCI.pdf",
-        "ext":  ".pdf",
-        "size":  16674,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "13_OFFICIAL_SOURCES/MISSING_DOCUMENTS.csv",
-        "name":  "MISSING_DOCUMENTS.csv",
-        "ext":  ".csv",
-        "size":  1489,
-        "category":  "Quality and Audit Reports",
-        "type":  "CSV"
-    },
-    {
-        "path":  "13_OFFICIAL_SOURCES/OFFICIAL_SOURCE_REGISTER.csv",
-        "name":  "OFFICIAL_SOURCE_REGISTER.csv",
-        "ext":  ".csv",
-        "size":  9310,
-        "category":  "Quality and Audit Reports",
-        "type":  "CSV"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/README.md",
-        "name":  "README.md",
-        "ext":  ".md",
-        "size":  741,
-        "category":  "All Files",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/books2.py",
-        "name":  "books2.py",
-        "ext":  ".py",
-        "size":  95078,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/build.py",
-        "name":  "build.py",
-        "ext":  ".py",
-        "size":  24848,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/__init__.py",
-        "name":  "__init__.py",
-        "ext":  ".py",
-        "size":  1686,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/bihar_special.py",
-        "name":  "bihar_special.py",
-        "ext":  ".py",
-        "size":  15682,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/economy.py",
-        "name":  "economy.py",
-        "ext":  ".py",
-        "size":  16593,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/extra/__init__.py",
-        "name":  "__init__.py",
-        "ext":  ".py",
-        "size":  1686,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/extra/bihar_special.txt",
-        "name":  "bihar_special.txt",
-        "ext":  ".txt",
-        "size":  35684,
-        "category":  "All Files",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/extra/bihar_special_2.txt",
-        "name":  "bihar_special_2.txt",
-        "ext":  ".txt",
-        "size":  831,
-        "category":  "All Files",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/extra/economy.txt",
-        "name":  "economy.txt",
-        "ext":  ".txt",
-        "size":  34918,
-        "category":  "All Files",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/extra/economy_2.txt",
-        "name":  "economy_2.txt",
-        "ext":  ".txt",
-        "size":  5021,
-        "category":  "All Files",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/extra/geography_env.txt",
-        "name":  "geography_env.txt",
-        "ext":  ".txt",
-        "size":  30938,
-        "category":  "All Files",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/extra/geography_env_2.txt",
-        "name":  "geography_env_2.txt",
-        "ext":  ".txt",
-        "size":  4488,
-        "category":  "All Files",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/extra/history.txt",
-        "name":  "history.txt",
-        "ext":  ".txt",
-        "size":  42398,
-        "category":  "All Files",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/extra/mental_ability.txt",
-        "name":  "mental_ability.txt",
-        "ext":  ".txt",
-        "size":  45041,
-        "category":  "All Files",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/extra/polity.txt",
-        "name":  "polity.txt",
-        "ext":  ".txt",
-        "size":  42911,
-        "category":  "All Files",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/extra/science_tech.txt",
-        "name":  "science_tech.txt",
-        "ext":  ".txt",
-        "size":  31485,
-        "category":  "All Files",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/extra/science_tech_2.txt",
-        "name":  "science_tech_2.txt",
-        "ext":  ".txt",
-        "size":  313,
-        "category":  "All Files",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/geography_env.py",
-        "name":  "geography_env.py",
-        "ext":  ".py",
-        "size":  15190,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/history.py",
-        "name":  "history.py",
-        "ext":  ".py",
-        "size":  16589,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/mental_ability.py",
-        "name":  "mental_ability.py",
-        "ext":  ".py",
-        "size":  12449,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/polity.py",
-        "name":  "polity.py",
-        "ext":  ".py",
-        "size":  17047,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/science_tech.py",
-        "name":  "science_tech.py",
-        "ext":  ".py",
-        "size":  13924,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/data/sources.py",
-        "name":  "sources.py",
-        "ext":  ".py",
-        "size":  13464,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/excel.py",
-        "name":  "excel.py",
-        "ext":  ".py",
-        "size":  33242,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/finalize.py",
-        "name":  "finalize.py",
-        "ext":  ".py",
-        "size":  51999,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/gen_mental.py",
-        "name":  "gen_mental.py",
-        "ext":  ".py",
-        "size":  8546,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/ocr/ocr.js",
-        "name":  "ocr.js",
-        "ext":  ".js",
-        "size":  1746,
-        "category":  "All Files",
-        "type":  "Data/Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/ocr/prep.py",
-        "name":  "prep.py",
-        "ext":  ".py",
-        "size":  2749,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/ocr/prep_mains.py",
-        "name":  "prep_mains.py",
-        "ext":  ".py",
-        "size":  1653,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/ocr_ingest.py",
-        "name":  "ocr_ingest.py",
-        "ext":  ".py",
-        "size":  18440,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "15_SCRIPTS_AND_LOGS/pdfkit.py",
-        "name":  "pdfkit.py",
-        "ext":  ".py",
-        "size":  6885,
-        "category":  "All Files",
-        "type":  "Script"
-    },
-    {
-        "path":  "16_EXCEL_DASHBOARD/BPSC_2027_MASTER_TRACKER.xlsx",
-        "name":  "BPSC_2027_MASTER_TRACKER.xlsx",
-        "ext":  ".xlsx",
-        "size":  733057,
-        "category":  "Excel Trackers",
-        "type":  "Excel"
-    },
-    {
-        "path":  "90_DAY_PROGRESS_DASHBOARD.xlsx",
-        "name":  "90_DAY_PROGRESS_DASHBOARD.xlsx",
-        "ext":  ".xlsx",
-        "size":  9354,
-        "category":  "Excel Trackers",
-        "type":  "Excel"
-    },
-    {
-        "path":  "BPSC_2027_FINAL_PDF_BOOKS.zip",
-        "name":  "BPSC_2027_FINAL_PDF_BOOKS.zip",
-        "ext":  ".zip",
-        "size":  5883147,
-        "category":  "Backups and ZIP Packages",
-        "type":  "ZIP"
-    },
-    {
-        "path":  "BPSC_2027_PROJECT_PROGRESS.xlsx",
-        "name":  "BPSC_2027_PROJECT_PROGRESS.xlsx",
-        "ext":  ".xlsx",
-        "size":  6150,
-        "category":  "Excel Trackers",
-        "type":  "Excel"
-    },
-    {
-        "path":  "BPSC_90_DAY_MASTER_ROADMAP.md",
-        "name":  "BPSC_90_DAY_MASTER_ROADMAP.md",
-        "ext":  ".md",
-        "size":  961,
-        "category":  "Study Roadmap â€“ 90 Days",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "BPSC_90_DAY_STUDY_PLAN.md",
-        "name":  "BPSC_90_DAY_STUDY_PLAN.md",
-        "ext":  ".md",
-        "size":  709,
-        "category":  "Study Roadmap â€“ 90 Days",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "BPSC_MOCK_PERFORMANCE_ANALYSIS.csv",
-        "name":  "BPSC_MOCK_PERFORMANCE_ANALYSIS.csv",
-        "ext":  ".csv",
-        "size":  1388,
-        "category":  "Performance Reports",
-        "type":  "CSV"
-    },
-    {
-        "path":  "BPSC_PRELIMS_STUDY_TRACKER.csv",
-        "name":  "BPSC_PRELIMS_STUDY_TRACKER.csv",
-        "ext":  ".csv",
-        "size":  3135,
-        "category":  "Daily Study Trackers",
-        "type":  "CSV"
-    },
-    {
-        "path":  "DAILY_STUDY_TIMETABLE.md",
-        "name":  "DAILY_STUDY_TIMETABLE.md",
-        "ext":  ".md",
-        "size":  550,
-        "category":  "Study Roadmap â€“ 90 Days",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "DAILY_STUDY_TRACKER.csv",
-        "name":  "DAILY_STUDY_TRACKER.csv",
-        "ext":  ".csv",
-        "size":  59,
-        "category":  "Daily Study Trackers",
-        "type":  "CSV"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/00_BPSC_2027_FINAL_PDF_DELIVERY_REPORT.pdf",
-        "name":  "00_BPSC_2027_FINAL_PDF_DELIVERY_REPORT.pdf",
-        "ext":  ".pdf",
-        "size":  24036,
-        "category":  "All Files",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/01_OFFICIAL_YEAR_WISE_PYQ/01_66th_BPSC_Prelims_PYQ.pdf",
-        "name":  "01_66th_BPSC_Prelims_PYQ.pdf",
-        "ext":  ".pdf",
-        "size":  145103,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/01_OFFICIAL_YEAR_WISE_PYQ/02_67th_BPSC_Prelims_PYQ.pdf",
-        "name":  "02_67th_BPSC_Prelims_PYQ.pdf",
-        "ext":  ".pdf",
-        "size":  145280,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/01_OFFICIAL_YEAR_WISE_PYQ/03_67th_BPSC_Prelims_ReExam_PYQ.pdf",
-        "name":  "03_67th_BPSC_Prelims_ReExam_PYQ.pdf",
-        "ext":  ".pdf",
-        "size":  151191,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/01_OFFICIAL_YEAR_WISE_PYQ/04_68th_BPSC_Prelims_PYQ.pdf",
-        "name":  "04_68th_BPSC_Prelims_PYQ.pdf",
-        "ext":  ".pdf",
-        "size":  154250,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/01_OFFICIAL_YEAR_WISE_PYQ/05_69th_BPSC_Prelims_PYQ.pdf",
-        "name":  "05_69th_BPSC_Prelims_PYQ.pdf",
-        "ext":  ".pdf",
-        "size":  161992,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/01_OFFICIAL_YEAR_WISE_PYQ/06_70th_BPSC_Prelims_PYQ_Sitting1.pdf",
-        "name":  "06_70th_BPSC_Prelims_PYQ_Sitting1.pdf",
-        "ext":  ".pdf",
-        "size":  138628,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/01_OFFICIAL_YEAR_WISE_PYQ/07_70th_BPSC_Prelims_PYQ_Sitting2.pdf",
-        "name":  "07_70th_BPSC_Prelims_PYQ_Sitting2.pdf",
-        "ext":  ".pdf",
-        "size":  153968,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/01_OFFICIAL_YEAR_WISE_PYQ/08_71st_BPSC_Prelims_PYQ.pdf",
-        "name":  "08_71st_BPSC_Prelims_PYQ.pdf",
-        "ext":  ".pdf",
-        "size":  196788,
-        "category":  "Official Prelims PYQs",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/BIH_Bihar_Special_PYQ.pdf",
-        "name":  "BIH_Bihar_Special_PYQ.pdf",
-        "ext":  ".pdf",
-        "size":  200865,
-        "category":  "Subject-wise Question Banks",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/ECO_Indian_Economy_PYQ.pdf",
-        "name":  "ECO_Indian_Economy_PYQ.pdf",
-        "ext":  ".pdf",
-        "size":  318473,
-        "category":  "Subject-wise Question Banks",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/ENV_Environment_and_Ecology_PYQ.pdf",
-        "name":  "ENV_Environment_and_Ecology_PYQ.pdf",
-        "ext":  ".pdf",
-        "size":  81163,
-        "category":  "Subject-wise Question Banks",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/GEO_Geography_PYQ.pdf",
-        "name":  "GEO_Geography_PYQ.pdf",
-        "ext":  ".pdf",
-        "size":  118680,
-        "category":  "Subject-wise Question Banks",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/GMA_Mental_Ability_PYQ.pdf",
-        "name":  "GMA_Mental_Ability_PYQ.pdf",
-        "ext":  ".pdf",
-        "size":  159095,
-        "category":  "Subject-wise Question Banks",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/GSC_General_Science_PYQ.pdf",
-        "name":  "GSC_General_Science_PYQ.pdf",
-        "ext":  ".pdf",
-        "size":  130107,
-        "category":  "Subject-wise Question Banks",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/HIS_History_PYQ.pdf",
-        "name":  "HIS_History_PYQ.pdf",
-        "ext":  ".pdf",
-        "size":  126598,
-        "category":  "Subject-wise Question Banks",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/POL_Indian_Polity_PYQ.pdf",
-        "name":  "POL_Indian_Polity_PYQ.pdf",
-        "ext":  ".pdf",
-        "size":  154178,
-        "category":  "Subject-wise Question Banks",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/SCT_Science_and_Technology_PYQ.pdf",
-        "name":  "SCT_Science_and_Technology_PYQ.pdf",
-        "ext":  ".pdf",
-        "size":  61562,
-        "category":  "Subject-wise Question Banks",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/03_BPSC_2027_PREDICTIONS/BPSC_2027_EXPECTED_AND_PREDICTED_QUESTIONS.pdf",
-        "name":  "BPSC_2027_EXPECTED_AND_PREDICTED_QUESTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  447468,
-        "category":  "AI Prediction Questions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/04_PRACTICE_QUESTION_BANK/BPSC_2027_PRACTICE_QUESTION_BANK_1400_QUESTIONS.pdf",
-        "name":  "BPSC_2027_PRACTICE_QUESTION_BANK_1400_QUESTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  636624,
-        "category":  "Practice Questions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/05_TOP_500_TOP_1000/BPSC_2027_TOP_1000_IMPORTANT_QUESTIONS.pdf",
-        "name":  "BPSC_2027_TOP_1000_IMPORTANT_QUESTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  422406,
-        "category":  "Practice Questions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/05_TOP_500_TOP_1000/BPSC_2027_TOP_500_IMPORTANT_QUESTIONS.pdf",
-        "name":  "BPSC_2027_TOP_500_IMPORTANT_QUESTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  215661,
-        "category":  "Practice Questions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_01_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_01_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42752,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_02_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_02_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42628,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_03_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_03_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42582,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_04_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_04_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42204,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_05_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_05_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42370,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_06_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_06_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42608,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_07_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_07_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42567,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_08_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_08_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42529,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_09_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_09_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42442,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_10_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_10_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42950,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_11_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_11_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42472,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_12_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_12_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42754,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_13_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_13_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42222,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_14_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_14_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  41887,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_15_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_15_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42780,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_16_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_16_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42664,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_17_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_17_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42432,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_18_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_18_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  41850,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_19_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_19_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42756,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_20_QUESTION_PAPER.pdf",
-        "name":  "Mock_Test_20_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  42437,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/07_SECTIONAL_TESTS/SECTIONAL_BIH_QUESTION_PAPER.pdf",
-        "name":  "SECTIONAL_BIH_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  9581,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/07_SECTIONAL_TESTS/SECTIONAL_ECO_QUESTION_PAPER.pdf",
-        "name":  "SECTIONAL_ECO_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  9957,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/07_SECTIONAL_TESTS/SECTIONAL_GEO_QUESTION_PAPER.pdf",
-        "name":  "SECTIONAL_GEO_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  9749,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/07_SECTIONAL_TESTS/SECTIONAL_GMA_QUESTION_PAPER.pdf",
-        "name":  "SECTIONAL_GMA_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  9124,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/07_SECTIONAL_TESTS/SECTIONAL_HIS_QUESTION_PAPER.pdf",
-        "name":  "SECTIONAL_HIS_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  9695,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/07_SECTIONAL_TESTS/SECTIONAL_POL_QUESTION_PAPER.pdf",
-        "name":  "SECTIONAL_POL_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  9719,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/07_SECTIONAL_TESTS/SECTIONAL_SCI_QUESTION_PAPER.pdf",
-        "name":  "SECTIONAL_SCI_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  9353,
-        "category":  "Mock Tests",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/08_SUBJECT_WISE_NOTES/BPSC_2027_Bihar_Special_Notes.pdf",
-        "name":  "BPSC_2027_Bihar_Special_Notes.pdf",
-        "ext":  ".pdf",
-        "size":  72867,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/08_SUBJECT_WISE_NOTES/BPSC_2027_Economy_Notes.pdf",
-        "name":  "BPSC_2027_Economy_Notes.pdf",
-        "ext":  ".pdf",
-        "size":  69680,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/08_SUBJECT_WISE_NOTES/BPSC_2027_Environment_Notes.pdf",
-        "name":  "BPSC_2027_Environment_Notes.pdf",
-        "ext":  ".pdf",
-        "size":  36181,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/08_SUBJECT_WISE_NOTES/BPSC_2027_Geography_Notes.pdf",
-        "name":  "BPSC_2027_Geography_Notes.pdf",
-        "ext":  ".pdf",
-        "size":  38463,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/08_SUBJECT_WISE_NOTES/BPSC_2027_History_Notes.pdf",
-        "name":  "BPSC_2027_History_Notes.pdf",
-        "ext":  ".pdf",
-        "size":  63092,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/08_SUBJECT_WISE_NOTES/BPSC_2027_Polity_Notes.pdf",
-        "name":  "BPSC_2027_Polity_Notes.pdf",
-        "ext":  ".pdf",
-        "size":  73147,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/08_SUBJECT_WISE_NOTES/BPSC_2027_Science_and_Technology_Notes.pdf",
-        "name":  "BPSC_2027_Science_and_Technology_Notes.pdf",
-        "ext":  ".pdf",
-        "size":  54621,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/09_BIHAR_SPECIAL/BPSC_2027_BIHAR_SPECIAL_COMPLETE_BOOK.pdf",
-        "name":  "BPSC_2027_BIHAR_SPECIAL_COMPLETE_BOOK.pdf",
-        "ext":  ".pdf",
-        "size":  233473,
-        "category":  "Bihar Special",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/10_MAINS_QUESTION_ANSWERS/ESSAY_MODEL_ANSWERS.pdf",
-        "name":  "ESSAY_MODEL_ANSWERS.pdf",
-        "ext":  ".pdf",
-        "size":  68604,
-        "category":  "Mains Answer Writing",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/10_MAINS_QUESTION_ANSWERS/ESSAY_QUESTION_PAPER.pdf",
-        "name":  "ESSAY_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  45374,
-        "category":  "Mains Answer Writing",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/10_MAINS_QUESTION_ANSWERS/GS1_MODEL_ANSWERS.pdf",
-        "name":  "GS1_MODEL_ANSWERS.pdf",
-        "ext":  ".pdf",
-        "size":  53914,
-        "category":  "Mains Answer Writing",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/10_MAINS_QUESTION_ANSWERS/GS1_QUESTION_PAPER.pdf",
-        "name":  "GS1_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  60510,
-        "category":  "Mains Answer Writing",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/10_MAINS_QUESTION_ANSWERS/GS2_MODEL_ANSWERS.pdf",
-        "name":  "GS2_MODEL_ANSWERS.pdf",
-        "ext":  ".pdf",
-        "size":  40057,
-        "category":  "Mains Answer Writing",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/10_MAINS_QUESTION_ANSWERS/GS2_QUESTION_PAPER.pdf",
-        "name":  "GS2_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  59122,
-        "category":  "Mains Answer Writing",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/10_MAINS_QUESTION_ANSWERS/HINDI_MODEL_ANSWERS.pdf",
-        "name":  "HINDI_MODEL_ANSWERS.pdf",
-        "ext":  ".pdf",
-        "size":  61923,
-        "category":  "Mains Answer Writing",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/10_MAINS_QUESTION_ANSWERS/HINDI_QUESTION_PAPER.pdf",
-        "name":  "HINDI_QUESTION_PAPER.pdf",
-        "ext":  ".pdf",
-        "size":  45193,
-        "category":  "Mains Answer Writing",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/11_LAST_MINUTE_REVISION/BPSC_2027_LAST_15_DAYS_REVISION.pdf",
-        "name":  "BPSC_2027_LAST_15_DAYS_REVISION.pdf",
-        "ext":  ".pdf",
-        "size":  20169,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/11_LAST_MINUTE_REVISION/BPSC_2027_LAST_30_DAYS_REVISION.pdf",
-        "name":  "BPSC_2027_LAST_30_DAYS_REVISION.pdf",
-        "ext":  ".pdf",
-        "size":  27991,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/11_LAST_MINUTE_REVISION/BPSC_2027_LAST_7_DAYS_REVISION.pdf",
-        "name":  "BPSC_2027_LAST_7_DAYS_REVISION.pdf",
-        "ext":  ".pdf",
-        "size":  16585,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/11_LAST_MINUTE_REVISION/BPSC_2027_ONE_DAY_REVISION.pdf",
-        "name":  "BPSC_2027_ONE_DAY_REVISION.pdf",
-        "ext":  ".pdf",
-        "size":  14377,
-        "category":  "Revision Notes",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/71ST_OFFICIAL_ANSWER_KEY_SET_E.pdf",
-        "name":  "71ST_OFFICIAL_ANSWER_KEY_SET_E.pdf",
-        "ext":  ".pdf",
-        "size":  9409,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_01_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_01_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12389,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_01_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_01_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  72358,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_02_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_02_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12394,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_02_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_02_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  71714,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_03_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_03_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12415,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_03_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_03_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  72305,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_04_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_04_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12498,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_04_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_04_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  71703,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_05_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_05_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12355,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_05_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_05_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  71626,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_06_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_06_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12426,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_06_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_06_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  72971,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_07_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_07_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12392,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_07_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_07_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  71857,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_08_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_08_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12418,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_08_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_08_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  71691,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_09_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_09_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12382,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_09_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_09_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  71718,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_10_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_10_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12482,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_10_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_10_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  72543,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_11_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_11_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12477,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_11_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_11_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  71892,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_12_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_12_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12420,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_12_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_12_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  71929,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_13_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_13_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12438,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_13_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_13_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  71929,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_14_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_14_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12398,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_14_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_14_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  71208,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_15_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_15_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12495,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_15_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_15_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  72512,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_16_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_16_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12438,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_16_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_16_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  72391,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_17_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_17_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12474,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_17_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_17_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  71891,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_18_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_18_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12429,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_18_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_18_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  71054,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_19_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_19_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12430,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_19_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_19_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  72266,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_20_ANSWER_KEY.pdf",
-        "name":  "Mock_Test_20_ANSWER_KEY.pdf",
-        "ext":  ".pdf",
-        "size":  12371,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_20_DETAILED_SOLUTIONS.pdf",
-        "name":  "Mock_Test_20_DETAILED_SOLUTIONS.pdf",
-        "ext":  ".pdf",
-        "size":  71679,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/SECTIONAL_BIH_ANSWER_KEY_AND_EXPLANATIONS.pdf",
-        "name":  "SECTIONAL_BIH_ANSWER_KEY_AND_EXPLANATIONS.pdf",
-        "ext":  ".pdf",
-        "size":  15749,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/SECTIONAL_ECO_ANSWER_KEY_AND_EXPLANATIONS.pdf",
-        "name":  "SECTIONAL_ECO_ANSWER_KEY_AND_EXPLANATIONS.pdf",
-        "ext":  ".pdf",
-        "size":  16214,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/SECTIONAL_GEO_ANSWER_KEY_AND_EXPLANATIONS.pdf",
-        "name":  "SECTIONAL_GEO_ANSWER_KEY_AND_EXPLANATIONS.pdf",
-        "ext":  ".pdf",
-        "size":  16001,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/SECTIONAL_GMA_ANSWER_KEY_AND_EXPLANATIONS.pdf",
-        "name":  "SECTIONAL_GMA_ANSWER_KEY_AND_EXPLANATIONS.pdf",
-        "ext":  ".pdf",
-        "size":  14387,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/SECTIONAL_HIS_ANSWER_KEY_AND_EXPLANATIONS.pdf",
-        "name":  "SECTIONAL_HIS_ANSWER_KEY_AND_EXPLANATIONS.pdf",
-        "ext":  ".pdf",
-        "size":  15641,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/SECTIONAL_POL_ANSWER_KEY_AND_EXPLANATIONS.pdf",
-        "name":  "SECTIONAL_POL_ANSWER_KEY_AND_EXPLANATIONS.pdf",
-        "ext":  ".pdf",
-        "size":  15946,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/SECTIONAL_SCI_ANSWER_KEY_AND_EXPLANATIONS.pdf",
-        "name":  "SECTIONAL_SCI_ANSWER_KEY_AND_EXPLANATIONS.pdf",
-        "ext":  ".pdf",
-        "size":  15049,
-        "category":  "Answer Keys and Solutions",
-        "type":  "PDF"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/PDF_INVENTORY.csv",
-        "name":  "PDF_INVENTORY.csv",
-        "ext":  ".csv",
-        "size":  27330,
-        "category":  "All Files",
-        "type":  "CSV"
-    },
-    {
-        "path":  "FINAL_PDF_BOOKS/VERIFICATION_AND_QA_REPORT.pdf",
-        "name":  "VERIFICATION_AND_QA_REPORT.pdf",
-        "ext":  ".pdf",
-        "size":  15251,
-        "category":  "All Files",
-        "type":  "PDF"
-    },
-    {
-        "path":  "MAINS_ANSWER_WRITING_PRACTICE/ANSWER_FRAMEWORKS.md",
-        "name":  "ANSWER_FRAMEWORKS.md",
-        "ext":  ".md",
-        "size":  617,
-        "category":  "Mains Answer Writing",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "MAINS_ANSWER_WRITING_TRACKER.csv",
-        "name":  "MAINS_ANSWER_WRITING_TRACKER.csv",
-        "ext":  ".csv",
-        "size":  82,
-        "category":  "Performance Reports",
-        "type":  "CSV"
-    },
-    {
-        "path":  "MAINS_MISSING_AREAS_NOTES/BIHAR_SPECIAL_MODULE.md",
-        "name":  "BIHAR_SPECIAL_MODULE.md",
-        "ext":  ".md",
-        "size":  958,
-        "category":  "Bihar Special",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "MAINS_MISSING_AREAS_NOTES/CURRENT_AFFAIRS.md",
-        "name":  "CURRENT_AFFAIRS.md",
-        "ext":  ".md",
-        "size":  1148,
-        "category":  "Current Affairs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "MAINS_MISSING_AREAS_NOTES/CURRENT_AFFAIRS_MODULE.md",
-        "name":  "CURRENT_AFFAIRS_MODULE.md",
-        "ext":  ".md",
-        "size":  616,
-        "category":  "Current Affairs",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "MAINS_MISSING_AREAS_NOTES/ESSAY.md",
-        "name":  "ESSAY.md",
-        "ext":  ".md",
-        "size":  807,
-        "category":  "Essay Preparation",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "MAINS_MISSING_AREAS_NOTES/GENERAL_HINDI.md",
-        "name":  "GENERAL_HINDI.md",
-        "ext":  ".md",
-        "size":  960,
-        "category":  "Mains Answer Writing",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "MAINS_MISSING_AREAS_NOTES/GS_PAPER_I.md",
-        "name":  "GS_PAPER_I.md",
-        "ext":  ".md",
-        "size":  899,
-        "category":  "Mains Answer Writing",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "MAINS_MISSING_AREAS_NOTES/GS_PAPER_II.md",
-        "name":  "GS_PAPER_II.md",
-        "ext":  ".md",
-        "size":  1062,
-        "category":  "Mains Answer Writing",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "MAINS_MISSING_AREAS_NOTES/OPTIONAL_SUBJECT.md",
-        "name":  "OPTIONAL_SUBJECT.md",
-        "ext":  ".md",
-        "size":  755,
-        "category":  "Mains Answer Writing",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "MCQ_PERFORMANCE_TRACKER.csv",
-        "name":  "MCQ_PERFORMANCE_TRACKER.csv",
-        "ext":  ".csv",
-        "size":  63,
-        "category":  "Performance Reports",
-        "type":  "CSV"
-    },
-    {
-        "path":  "MOCK_PERFORMANCE_TRACKER.csv",
-        "name":  "MOCK_PERFORMANCE_TRACKER.csv",
-        "ext":  ".csv",
-        "size":  124,
-        "category":  "Performance Reports",
-        "type":  "CSV"
-    },
-    {
-        "path":  "MONTHLY_TARGET_TRACKER.csv",
-        "name":  "MONTHLY_TARGET_TRACKER.csv",
-        "ext":  ".csv",
-        "size":  29,
-        "category":  "Daily Study Trackers",
-        "type":  "CSV"
-    },
-    {
-        "path":  "PRELIMS_MAINS_INTEGRATION_MATRIX.csv",
-        "name":  "PRELIMS_MAINS_INTEGRATION_MATRIX.csv",
-        "ext":  ".csv",
-        "size":  384,
-        "category":  "Study Roadmap â€“ 90 Days",
-        "type":  "CSV"
-    },
-    {
-        "path":  "SUBJECT_WISE_PROGRESS.csv",
-        "name":  "SUBJECT_WISE_PROGRESS.csv",
-        "ext":  ".csv",
-        "size":  58,
-        "category":  "Performance Reports",
-        "type":  "CSV"
-    },
-    {
-        "path":  "SUBJECT_WISE_STUDY_PLAN.md",
-        "name":  "SUBJECT_WISE_STUDY_PLAN.md",
-        "ext":  ".md",
-        "size":  5024,
-        "category":  "Study Roadmap â€“ 90 Days",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "WEAK_TOPIC_TRACKER.csv",
-        "name":  "WEAK_TOPIC_TRACKER.csv",
-        "ext":  ".csv",
-        "size":  38,
-        "category":  "Performance Reports",
-        "type":  "CSV"
-    },
-    {
-        "path":  "WEEKLY_PERFORMANCE_REPORT_TEMPLATE.md",
-        "name":  "WEEKLY_PERFORMANCE_REPORT_TEMPLATE.md",
-        "ext":  ".md",
-        "size":  213,
-        "category":  "Quality and Audit Reports",
-        "type":  "Text/Markdown"
-    },
-    {
-        "path":  "WEEKLY_REVISION_TRACKER.csv",
-        "name":  "WEEKLY_REVISION_TRACKER.csv",
-        "ext":  ".csv",
-        "size":  46,
-        "category":  "Daily Study Trackers",
-        "type":  "CSV"
-    }
+  {
+    "path": "01_OFFICIAL_SYLLABUS/BPSC_CCE_OFFICIAL_SYLLABUS.pdf",
+    "name": "BPSC_CCE_OFFICIAL_SYLLABUS.pdf",
+    "ext": ".pdf",
+    "size": 653655,
+    "category": "Syllabus",
+    "type": "PDF"
+  },
+  {
+    "path": "01_OFFICIAL_SYLLABUS/BPSC_CCE_SYLLABUS_ENGLISH_SUMMARY.pdf",
+    "name": "BPSC_CCE_SYLLABUS_ENGLISH_SUMMARY.pdf",
+    "ext": ".pdf",
+    "size": 9759,
+    "category": "Syllabus",
+    "type": "PDF"
+  },
+  {
+    "path": "02_MASTER_DATABASE/FLAGGED_QUESTIONS.csv",
+    "name": "FLAGGED_QUESTIONS.csv",
+    "ext": ".csv",
+    "size": 2307,
+    "category": "Official Prelims PYQs",
+    "type": "CSV"
+  },
+  {
+    "path": "02_MASTER_DATABASE/MASTER_PRELIMS_PYQ_DATABASE.csv",
+    "name": "MASTER_PRELIMS_PYQ_DATABASE.csv",
+    "ext": ".csv",
+    "size": 1415266,
+    "category": "Official Prelims PYQs",
+    "type": "CSV"
+  },
+  {
+    "path": "02_MASTER_DATABASE/OCR_CORRECTIONS_LOG.csv",
+    "name": "OCR_CORRECTIONS_LOG.csv",
+    "ext": ".csv",
+    "size": 1045766,
+    "category": "Official Prelims PYQs",
+    "type": "CSV"
+  },
+  {
+    "path": "02_MASTER_DATABASE/OFFICIAL_ANSWER_KEY_AUDIT.csv",
+    "name": "OFFICIAL_ANSWER_KEY_AUDIT.csv",
+    "ext": ".csv",
+    "size": 36356,
+    "category": "Official Prelims PYQs",
+    "type": "CSV"
+  },
+  {
+    "path": "02_MASTER_DATABASE/QUESTION_ID_MAPPING.csv",
+    "name": "QUESTION_ID_MAPPING.csv",
+    "ext": ".csv",
+    "size": 370575,
+    "category": "Official Prelims PYQs",
+    "type": "CSV"
+  },
+  {
+    "path": "02_MASTER_DATABASE/SYLLABUS_MASTER.csv",
+    "name": "SYLLABUS_MASTER.csv",
+    "ext": ".csv",
+    "size": 2891,
+    "category": "Official Prelims PYQs",
+    "type": "CSV"
+  },
+  {
+    "path": "02_MASTER_DATABASE/VERIFICATION_REGISTER.csv",
+    "name": "VERIFICATION_REGISTER.csv",
+    "ext": ".csv",
+    "size": 1266,
+    "category": "Official Prelims PYQs",
+    "type": "CSV"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/66th_CCE_Prelims_GS.pdf",
+    "name": "66th_CCE_Prelims_GS.pdf",
+    "ext": ".pdf",
+    "size": 11295355,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/67th_CCE_Prelims_GS.pdf",
+    "name": "67th_CCE_Prelims_GS.pdf",
+    "ext": ".pdf",
+    "size": 14403390,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/67th_CCE_Prelims_RE-EXAM_GS.pdf",
+    "name": "67th_CCE_Prelims_RE-EXAM_GS.pdf",
+    "ext": ".pdf",
+    "size": 21305642,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/68th_CCE_Prelims_GS.pdf",
+    "name": "68th_CCE_Prelims_GS.pdf",
+    "ext": ".pdf",
+    "size": 21818845,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/69th_CCE_Prelims_GS.pdf",
+    "name": "69th_CCE_Prelims_GS.pdf",
+    "ext": ".pdf",
+    "size": 285830,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/69th_CCE_Prelims_GS_raw_text_layer.txt",
+    "name": "69th_CCE_Prelims_GS_raw_text_layer.txt",
+    "ext": ".txt",
+    "size": 189114,
+    "category": "Official Prelims PYQs",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/70th_CCE_Prelims_04-01-2025_GS.pdf",
+    "name": "70th_CCE_Prelims_04-01-2025_GS.pdf",
+    "ext": ".pdf",
+    "size": 9771929,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/70th_CCE_Prelims_13-12-2024_GS.pdf",
+    "name": "70th_CCE_Prelims_13-12-2024_GS.pdf",
+    "ext": ".pdf",
+    "size": 9924396,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/71st_CCE_Prelims_GS.pdf",
+    "name": "71st_CCE_Prelims_GS.pdf",
+    "ext": ".pdf",
+    "size": 3117837,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/OCR_TEXT/66th_CCE_Prelims_GS_OCR.txt",
+    "name": "66th_CCE_Prelims_GS_OCR.txt",
+    "ext": ".txt",
+    "size": 130460,
+    "category": "Official Prelims PYQs",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/OCR_TEXT/67th_CCE_Prelims_GS_OCR.txt",
+    "name": "67th_CCE_Prelims_GS_OCR.txt",
+    "ext": ".txt",
+    "size": 132530,
+    "category": "Official Prelims PYQs",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/OCR_TEXT/67th_CCE_Prelims_RE_EXAM_GS_OCR.txt",
+    "name": "67th_CCE_Prelims_RE_EXAM_GS_OCR.txt",
+    "ext": ".txt",
+    "size": 136667,
+    "category": "Official Prelims PYQs",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/OCR_TEXT/68th_CCE_Prelims_GS_OCR.txt",
+    "name": "68th_CCE_Prelims_GS_OCR.txt",
+    "ext": ".txt",
+    "size": 143909,
+    "category": "Official Prelims PYQs",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/OCR_TEXT/69th_CCE_Prelims_GS_OCR.txt",
+    "name": "69th_CCE_Prelims_GS_OCR.txt",
+    "ext": ".txt",
+    "size": 153436,
+    "category": "Official Prelims PYQs",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/OCR_TEXT/70th_CCE_Prelims_04_01_2025_GS_OCR.txt",
+    "name": "70th_CCE_Prelims_04_01_2025_GS_OCR.txt",
+    "ext": ".txt",
+    "size": 104966,
+    "category": "Official Prelims PYQs",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/OCR_TEXT/70th_CCE_Prelims_13_12_2024_GS_OCR.txt",
+    "name": "70th_CCE_Prelims_13_12_2024_GS_OCR.txt",
+    "ext": ".txt",
+    "size": 112275,
+    "category": "Official Prelims PYQs",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/OCR_TEXT/71st_CCE_Prelims_GS_OCR.txt",
+    "name": "71st_CCE_Prelims_GS_OCR.txt",
+    "ext": ".txt",
+    "size": 120516,
+    "category": "Official Prelims PYQs",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/keys/71st_CCE_Prelims_Final_Answer_Key.pdf",
+    "name": "71st_CCE_Prelims_Final_Answer_Key.pdf",
+    "ext": ".pdf",
+    "size": 523383,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/keys/71st_CCE_Prelims_Provisional_Answer_Key.pdf",
+    "name": "71st_CCE_Prelims_Provisional_Answer_Key.pdf",
+    "ext": ".pdf",
+    "size": 391632,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/year_wise/66th_CCE_2020-12-27_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
+    "name": "66th_CCE_2020-12-27_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
+    "ext": ".pdf",
+    "size": 163529,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/year_wise/67th_CCE_(re-exam)_2022-04-08_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
+    "name": "67th_CCE_(re-exam)_2022-04-08_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
+    "ext": ".pdf",
+    "size": 141049,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/year_wise/67th_CCE_2021-09-12_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
+    "name": "67th_CCE_2021-09-12_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
+    "ext": ".pdf",
+    "size": 139533,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/year_wise/68th_CCE_2022-11-13_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
+    "name": "68th_CCE_2022-11-13_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
+    "ext": ".pdf",
+    "size": 144184,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/year_wise/69th_CCE_2023-10-01_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
+    "name": "69th_CCE_2023-10-01_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
+    "ext": ".pdf",
+    "size": 149911,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/year_wise/70th_CCE_2024-12-13_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
+    "name": "70th_CCE_2024-12-13_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
+    "ext": ".pdf",
+    "size": 129874,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/year_wise/70th_CCE_2025-01-04_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
+    "name": "70th_CCE_2025-01-04_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
+    "ext": ".pdf",
+    "size": 138270,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "03_VERIFIED_PRELIMS_PYQ/year_wise/71st_CCE_2025-09-13_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
+    "name": "71st_CCE_2025-09-13_QUESTION_PAPER_WITH_OCR_TEXT.pdf",
+    "ext": ".pdf",
+    "size": 291700,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "04_SUBJECT_WISE_BOOKS/BIH_Bihar_Special_PRACTICE_BOOK.pdf",
+    "name": "BIH_Bihar_Special_PRACTICE_BOOK.pdf",
+    "ext": ".pdf",
+    "size": 115713,
+    "category": "Subject-wise Question Banks",
+    "type": "PDF"
+  },
+  {
+    "path": "04_SUBJECT_WISE_BOOKS/ECO_Indian_Economy_PRACTICE_BOOK.pdf",
+    "name": "ECO_Indian_Economy_PRACTICE_BOOK.pdf",
+    "ext": ".pdf",
+    "size": 115511,
+    "category": "Subject-wise Question Banks",
+    "type": "PDF"
+  },
+  {
+    "path": "04_SUBJECT_WISE_BOOKS/GEO_Geography_and_Environment_PRACTICE_BOOK.pdf",
+    "name": "GEO_Geography_and_Environment_PRACTICE_BOOK.pdf",
+    "ext": ".pdf",
+    "size": 111402,
+    "category": "Subject-wise Question Banks",
+    "type": "PDF"
+  },
+  {
+    "path": "04_SUBJECT_WISE_BOOKS/GMA_General_Mental_Ability_PRACTICE_BOOK.pdf",
+    "name": "GMA_General_Mental_Ability_PRACTICE_BOOK.pdf",
+    "ext": ".pdf",
+    "size": 101143,
+    "category": "Subject-wise Question Banks",
+    "type": "PDF"
+  },
+  {
+    "path": "04_SUBJECT_WISE_BOOKS/HIS_Indian_History_PRACTICE_BOOK.pdf",
+    "name": "HIS_Indian_History_PRACTICE_BOOK.pdf",
+    "ext": ".pdf",
+    "size": 110189,
+    "category": "Subject-wise Question Banks",
+    "type": "PDF"
+  },
+  {
+    "path": "04_SUBJECT_WISE_BOOKS/POL_Indian_Polity_PRACTICE_BOOK.pdf",
+    "name": "POL_Indian_Polity_PRACTICE_BOOK.pdf",
+    "ext": ".pdf",
+    "size": 115937,
+    "category": "Subject-wise Question Banks",
+    "type": "PDF"
+  },
+  {
+    "path": "04_SUBJECT_WISE_BOOKS/SCI_Science_and_Technology_PRACTICE_BOOK.pdf",
+    "name": "SCI_Science_and_Technology_PRACTICE_BOOK.pdf",
+    "ext": ".pdf",
+    "size": 104375,
+    "category": "Subject-wise Question Banks",
+    "type": "PDF"
+  },
+  {
+    "path": "05_TOPIC_WISE_BOOKS/STATUS.md",
+    "name": "STATUS.md",
+    "ext": ".md",
+    "size": 953,
+    "category": "Subject-wise Question Banks",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "06_BIHAR_SPECIAL/BIH_Bihar_Special.csv",
+    "name": "BIH_Bihar_Special.csv",
+    "ext": ".csv",
+    "size": 20156,
+    "category": "Bihar Special",
+    "type": "CSV"
+  },
+  {
+    "path": "06_BIHAR_SPECIAL/BIH_Bihar_Special_PRACTICE_BOOK.pdf",
+    "name": "BIH_Bihar_Special_PRACTICE_BOOK.pdf",
+    "ext": ".pdf",
+    "size": 33899,
+    "category": "Bihar Special",
+    "type": "PDF"
+  },
+  {
+    "path": "07_TREND_ANALYSIS/BPSC_PYQ_TREND_ANALYSIS.pdf",
+    "name": "BPSC_PYQ_TREND_ANALYSIS.pdf",
+    "ext": ".pdf",
+    "size": 11911,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "07_TREND_ANALYSIS/PAPER_WISE_QUESTION_COUNTS.csv",
+    "name": "PAPER_WISE_QUESTION_COUNTS.csv",
+    "ext": ".csv",
+    "size": 248,
+    "category": "Quality and Audit Reports",
+    "type": "CSV"
+  },
+  {
+    "path": "07_TREND_ANALYSIS/REPEATED_QUESTIONS_CONCEPTUAL.csv",
+    "name": "REPEATED_QUESTIONS_CONCEPTUAL.csv",
+    "ext": ".csv",
+    "size": 741,
+    "category": "Quality and Audit Reports",
+    "type": "CSV"
+  },
+  {
+    "path": "07_TREND_ANALYSIS/REPEATED_QUESTIONS_EXACT.csv",
+    "name": "REPEATED_QUESTIONS_EXACT.csv",
+    "ext": ".csv",
+    "size": 70,
+    "category": "Quality and Audit Reports",
+    "type": "CSV"
+  },
+  {
+    "path": "07_TREND_ANALYSIS/STATUS.md",
+    "name": "STATUS.md",
+    "ext": ".md",
+    "size": 1054,
+    "category": "Quality and Audit Reports",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "07_TREND_ANALYSIS/SUBJECT_FREQUENCY_OCR.csv",
+    "name": "SUBJECT_FREQUENCY_OCR.csv",
+    "ext": ".csv",
+    "size": 1831,
+    "category": "Quality and Audit Reports",
+    "type": "CSV"
+  },
+  {
+    "path": "08_PREDICTION_AND_PRACTICE/csv/BIH_Bihar_Special.csv",
+    "name": "BIH_Bihar_Special.csv",
+    "ext": ".csv",
+    "size": 89726,
+    "category": "Practice Questions",
+    "type": "CSV"
+  },
+  {
+    "path": "08_PREDICTION_AND_PRACTICE/csv/BPSC_2027_ALL_PRACTICE_QUESTIONS.csv",
+    "name": "BPSC_2027_ALL_PRACTICE_QUESTIONS.csv",
+    "ext": ".csv",
+    "size": 633491,
+    "category": "Practice Questions",
+    "type": "CSV"
+  },
+  {
+    "path": "08_PREDICTION_AND_PRACTICE/csv/ECO_Indian_Economy.csv",
+    "name": "ECO_Indian_Economy.csv",
+    "ext": ".csv",
+    "size": 94254,
+    "category": "Practice Questions",
+    "type": "CSV"
+  },
+  {
+    "path": "08_PREDICTION_AND_PRACTICE/csv/GEO_Geography_and_Environment.csv",
+    "name": "GEO_Geography_and_Environment.csv",
+    "ext": ".csv",
+    "size": 90499,
+    "category": "Practice Questions",
+    "type": "CSV"
+  },
+  {
+    "path": "08_PREDICTION_AND_PRACTICE/csv/GMA_General_Mental_Ability.csv",
+    "name": "GMA_General_Mental_Ability.csv",
+    "ext": ".csv",
+    "size": 96832,
+    "category": "Practice Questions",
+    "type": "CSV"
+  },
+  {
+    "path": "08_PREDICTION_AND_PRACTICE/csv/HIS_Indian_History.csv",
+    "name": "HIS_Indian_History.csv",
+    "ext": ".csv",
+    "size": 92490,
+    "category": "Practice Questions",
+    "type": "CSV"
+  },
+  {
+    "path": "08_PREDICTION_AND_PRACTICE/csv/POL_Indian_Polity.csv",
+    "name": "POL_Indian_Polity.csv",
+    "ext": ".csv",
+    "size": 98028,
+    "category": "Practice Questions",
+    "type": "CSV"
+  },
+  {
+    "path": "08_PREDICTION_AND_PRACTICE/csv/SCI_Science_and_Technology.csv",
+    "name": "SCI_Science_and_Technology.csv",
+    "ext": ".csv",
+    "size": 84958,
+    "category": "Practice Questions",
+    "type": "CSV"
+  },
+  {
+    "path": "08_PREDICTION_AND_PRACTICE/csv/TOP_1000_IMPORTANT_QUESTIONS.csv",
+    "name": "TOP_1000_IMPORTANT_QUESTIONS.csv",
+    "ext": ".csv",
+    "size": 460639,
+    "category": "Practice Questions",
+    "type": "CSV"
+  },
+  {
+    "path": "08_PREDICTION_AND_PRACTICE/csv/TOP_500_IMPORTANT_QUESTIONS.csv",
+    "name": "TOP_500_IMPORTANT_QUESTIONS.csv",
+    "ext": ".csv",
+    "size": 225178,
+    "category": "Practice Questions",
+    "type": "CSV"
+  },
+  {
+    "path": "08_PREDICTION_AND_PRACTICE/pdf/BPSC_2027_CONSOLIDATED_PRACTICE_QUESTION_BANK.pdf",
+    "name": "BPSC_2027_CONSOLIDATED_PRACTICE_QUESTION_BANK.pdf",
+    "ext": ".pdf",
+    "size": 622351,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "08_PREDICTION_AND_PRACTICE/pdf/TOP_1000_IMPORTANT_QUESTIONS.pdf",
+    "name": "TOP_1000_IMPORTANT_QUESTIONS.pdf",
+    "ext": ".pdf",
+    "size": 422406,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "08_PREDICTION_AND_PRACTICE/pdf/TOP_500_IMPORTANT_QUESTIONS.pdf",
+    "name": "TOP_500_IMPORTANT_QUESTIONS.pdf",
+    "ext": ".pdf",
+    "size": 215661,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_01_ANSWER_KEY.pdf",
+    "name": "Mock_Test_01_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 22224,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_01_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_01_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42752,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_02_ANSWER_KEY.pdf",
+    "name": "Mock_Test_02_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 21569,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_02_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_02_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42628,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_03_ANSWER_KEY.pdf",
+    "name": "Mock_Test_03_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 22914,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_03_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_03_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42582,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_04_ANSWER_KEY.pdf",
+    "name": "Mock_Test_04_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 22025,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_04_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_04_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42204,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_05_ANSWER_KEY.pdf",
+    "name": "Mock_Test_05_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 22763,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_05_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_05_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42370,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_06_ANSWER_KEY.pdf",
+    "name": "Mock_Test_06_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 22936,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_06_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_06_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42608,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_07_ANSWER_KEY.pdf",
+    "name": "Mock_Test_07_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 22181,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_07_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_07_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42567,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_08_ANSWER_KEY.pdf",
+    "name": "Mock_Test_08_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 21939,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_08_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_08_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42529,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_09_ANSWER_KEY.pdf",
+    "name": "Mock_Test_09_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 22819,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_09_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_09_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42442,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_10_ANSWER_KEY.pdf",
+    "name": "Mock_Test_10_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 22262,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_10_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_10_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42950,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_11_ANSWER_KEY.pdf",
+    "name": "Mock_Test_11_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 22814,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_11_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_11_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42472,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_12_ANSWER_KEY.pdf",
+    "name": "Mock_Test_12_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 21815,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_12_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_12_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42754,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_13_ANSWER_KEY.pdf",
+    "name": "Mock_Test_13_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 22976,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_13_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_13_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42222,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_14_ANSWER_KEY.pdf",
+    "name": "Mock_Test_14_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 22785,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_14_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_14_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 41887,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_15_ANSWER_KEY.pdf",
+    "name": "Mock_Test_15_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 23056,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_15_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_15_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42780,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_16_ANSWER_KEY.pdf",
+    "name": "Mock_Test_16_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 22885,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_16_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_16_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42664,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_17_ANSWER_KEY.pdf",
+    "name": "Mock_Test_17_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 22249,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_17_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_17_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42432,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_18_ANSWER_KEY.pdf",
+    "name": "Mock_Test_18_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 21881,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_18_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_18_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 41850,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_19_ANSWER_KEY.pdf",
+    "name": "Mock_Test_19_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 23032,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_19_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_19_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42756,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_20_ANSWER_KEY.pdf",
+    "name": "Mock_Test_20_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 21890,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/Mock_Test_20_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_20_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42437,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/SECTIONAL_BIH_TEST.pdf",
+    "name": "SECTIONAL_BIH_TEST.pdf",
+    "ext": ".pdf",
+    "size": 12203,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/SECTIONAL_ECO_TEST.pdf",
+    "name": "SECTIONAL_ECO_TEST.pdf",
+    "ext": ".pdf",
+    "size": 12656,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/SECTIONAL_GEO_TEST.pdf",
+    "name": "SECTIONAL_GEO_TEST.pdf",
+    "ext": ".pdf",
+    "size": 12374,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/SECTIONAL_GMA_TEST.pdf",
+    "name": "SECTIONAL_GMA_TEST.pdf",
+    "ext": ".pdf",
+    "size": 10954,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/SECTIONAL_HIS_TEST.pdf",
+    "name": "SECTIONAL_HIS_TEST.pdf",
+    "ext": ".pdf",
+    "size": 12162,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/SECTIONAL_POL_TEST.pdf",
+    "name": "SECTIONAL_POL_TEST.pdf",
+    "ext": ".pdf",
+    "size": 12398,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "09_MOCK_TESTS/SECTIONAL_SCI_TEST.pdf",
+    "name": "SECTIONAL_SCI_TEST.pdf",
+    "ext": ".pdf",
+    "size": 11635,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/MAINS_QUESTION_BANK_70TH_71ST.pdf",
+    "name": "MAINS_QUESTION_BANK_70TH_71ST.pdf",
+    "ext": ".pdf",
+    "size": 78417,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/MAINS_QUESTION_BANK_OCR.csv",
+    "name": "MAINS_QUESTION_BANK_OCR.csv",
+    "ext": ".csv",
+    "size": 107746,
+    "category": "Official Mains PYQs",
+    "type": "CSV"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/ocr_text/70th_Mains_Essay_OCR.txt",
+    "name": "70th_Mains_Essay_OCR.txt",
+    "ext": ".txt",
+    "size": 3714,
+    "category": "Official Mains PYQs",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/ocr_text/70th_Mains_GS1_OCR.txt",
+    "name": "70th_Mains_GS1_OCR.txt",
+    "ext": ".txt",
+    "size": 25810,
+    "category": "Official Mains PYQs",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/ocr_text/70th_Mains_GS2_OCR.txt",
+    "name": "70th_Mains_GS2_OCR.txt",
+    "ext": ".txt",
+    "size": 14911,
+    "category": "Official Mains PYQs",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/ocr_text/70th_Mains_General_Hindi_OCR.txt",
+    "name": "70th_Mains_General_Hindi_OCR.txt",
+    "ext": ".txt",
+    "size": 7469,
+    "category": "Official Mains PYQs",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/ocr_text/71st_Mains_Essay_OCR.txt",
+    "name": "71st_Mains_Essay_OCR.txt",
+    "ext": ".txt",
+    "size": 3603,
+    "category": "Official Mains PYQs",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/ocr_text/71st_Mains_GS1_OCR.txt",
+    "name": "71st_Mains_GS1_OCR.txt",
+    "ext": ".txt",
+    "size": 23007,
+    "category": "Official Mains PYQs",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/ocr_text/71st_Mains_GS2_OCR.txt",
+    "name": "71st_Mains_GS2_OCR.txt",
+    "ext": ".txt",
+    "size": 20056,
+    "category": "Official Mains PYQs",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/ocr_text/71st_Mains_General_Hindi_OCR.txt",
+    "name": "71st_Mains_General_Hindi_OCR.txt",
+    "ext": ".txt",
+    "size": 7222,
+    "category": "Official Mains PYQs",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/papers/70th_Mains_Essay.pdf",
+    "name": "70th_Mains_Essay.pdf",
+    "ext": ".pdf",
+    "size": 433180,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/papers/70th_Mains_GS1.pdf",
+    "name": "70th_Mains_GS1.pdf",
+    "ext": ".pdf",
+    "size": 3713315,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/papers/70th_Mains_GS2.pdf",
+    "name": "70th_Mains_GS2.pdf",
+    "ext": ".pdf",
+    "size": 1470152,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/papers/70th_Mains_General_Hindi.pdf",
+    "name": "70th_Mains_General_Hindi.pdf",
+    "ext": ".pdf",
+    "size": 760081,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/papers/71st_Mains_Essay.pdf",
+    "name": "71st_Mains_Essay.pdf",
+    "ext": ".pdf",
+    "size": 726115,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/papers/71st_Mains_GS1.pdf",
+    "name": "71st_Mains_GS1.pdf",
+    "ext": ".pdf",
+    "size": 5564655,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/papers/71st_Mains_GS2.pdf",
+    "name": "71st_Mains_GS2.pdf",
+    "ext": ".pdf",
+    "size": 3525496,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "10_MAINS_QUESTION_BANK/papers/71st_Mains_General_Hindi.pdf",
+    "name": "71st_Mains_General_Hindi.pdf",
+    "ext": ".pdf",
+    "size": 1358837,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "11_MAINS_MODEL_ANSWERS/MAINS_MODEL_ANSWERS_BPSC_2027.pdf",
+    "name": "MAINS_MODEL_ANSWERS_BPSC_2027.pdf",
+    "ext": ".pdf",
+    "size": 114415,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "11_MAINS_MODEL_ANSWERS/STATUS.md",
+    "name": "STATUS.md",
+    "ext": ".md",
+    "size": 978,
+    "category": "Mains Answer Writing",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "12_REVISION_NOTES/REVISION_NOTES_BIH.pdf",
+    "name": "REVISION_NOTES_BIH.pdf",
+    "ext": ".pdf",
+    "size": 19241,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "12_REVISION_NOTES/REVISION_NOTES_ECO.pdf",
+    "name": "REVISION_NOTES_ECO.pdf",
+    "ext": ".pdf",
+    "size": 19156,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "12_REVISION_NOTES/REVISION_NOTES_GEO.pdf",
+    "name": "REVISION_NOTES_GEO.pdf",
+    "ext": ".pdf",
+    "size": 19110,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "12_REVISION_NOTES/REVISION_NOTES_GMA.pdf",
+    "name": "REVISION_NOTES_GMA.pdf",
+    "ext": ".pdf",
+    "size": 14427,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "12_REVISION_NOTES/REVISION_NOTES_HIS.pdf",
+    "name": "REVISION_NOTES_HIS.pdf",
+    "ext": ".pdf",
+    "size": 19908,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "12_REVISION_NOTES/REVISION_NOTES_POL.pdf",
+    "name": "REVISION_NOTES_POL.pdf",
+    "ext": ".pdf",
+    "size": 20033,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "12_REVISION_NOTES/REVISION_NOTES_SCI.pdf",
+    "name": "REVISION_NOTES_SCI.pdf",
+    "ext": ".pdf",
+    "size": 16674,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "13_OFFICIAL_SOURCES/MISSING_DOCUMENTS.csv",
+    "name": "MISSING_DOCUMENTS.csv",
+    "ext": ".csv",
+    "size": 1489,
+    "category": "Quality and Audit Reports",
+    "type": "CSV"
+  },
+  {
+    "path": "13_OFFICIAL_SOURCES/OFFICIAL_SOURCE_REGISTER.csv",
+    "name": "OFFICIAL_SOURCE_REGISTER.csv",
+    "ext": ".csv",
+    "size": 9310,
+    "category": "Quality and Audit Reports",
+    "type": "CSV"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/02_MASTER_DATABASE__FLAGGED_QUESTIONS.pdf",
+    "name": "02_MASTER_DATABASE__FLAGGED_QUESTIONS.pdf",
+    "ext": ".pdf",
+    "size": 32532,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/02_MASTER_DATABASE__MASTER_PRELIMS_PYQ_DATABASE.pdf",
+    "name": "02_MASTER_DATABASE__MASTER_PRELIMS_PYQ_DATABASE.pdf",
+    "ext": ".pdf",
+    "size": 3500285,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/02_MASTER_DATABASE__OCR_CORRECTIONS_LOG.pdf",
+    "name": "02_MASTER_DATABASE__OCR_CORRECTIONS_LOG.pdf",
+    "ext": ".pdf",
+    "size": 1777605,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/02_MASTER_DATABASE__OFFICIAL_ANSWER_KEY_AUDIT.pdf",
+    "name": "02_MASTER_DATABASE__OFFICIAL_ANSWER_KEY_AUDIT.pdf",
+    "ext": ".pdf",
+    "size": 64343,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/02_MASTER_DATABASE__QUESTION_ID_MAPPING.pdf",
+    "name": "02_MASTER_DATABASE__QUESTION_ID_MAPPING.pdf",
+    "ext": ".pdf",
+    "size": 460194,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/02_MASTER_DATABASE__SYLLABUS_MASTER.pdf",
+    "name": "02_MASTER_DATABASE__SYLLABUS_MASTER.pdf",
+    "ext": ".pdf",
+    "size": 27344,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/02_MASTER_DATABASE__VERIFICATION_REGISTER.pdf",
+    "name": "02_MASTER_DATABASE__VERIFICATION_REGISTER.pdf",
+    "ext": ".pdf",
+    "size": 23677,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/06_BIHAR_SPECIAL__BIH_Bihar_Special.pdf",
+    "name": "06_BIHAR_SPECIAL__BIH_Bihar_Special.pdf",
+    "ext": ".pdf",
+    "size": 84389,
+    "category": "Bihar Special",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/07_TREND_ANALYSIS__PAPER_WISE_QUESTION_COUNTS.pdf",
+    "name": "07_TREND_ANALYSIS__PAPER_WISE_QUESTION_COUNTS.pdf",
+    "ext": ".pdf",
+    "size": 23103,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/07_TREND_ANALYSIS__REPEATED_QUESTIONS_CONCEPTUAL.pdf",
+    "name": "07_TREND_ANALYSIS__REPEATED_QUESTIONS_CONCEPTUAL.pdf",
+    "ext": ".pdf",
+    "size": 23322,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/07_TREND_ANALYSIS__REPEATED_QUESTIONS_EXACT.pdf",
+    "name": "07_TREND_ANALYSIS__REPEATED_QUESTIONS_EXACT.pdf",
+    "ext": ".pdf",
+    "size": 22759,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/07_TREND_ANALYSIS__SUBJECT_FREQUENCY_OCR.pdf",
+    "name": "07_TREND_ANALYSIS__SUBJECT_FREQUENCY_OCR.pdf",
+    "ext": ".pdf",
+    "size": 27688,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/08_PREDICTION_AND_PRACTICE__csv__BIH_Bihar_Special.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__BIH_Bihar_Special.pdf",
+    "ext": ".pdf",
+    "size": 328378,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/08_PREDICTION_AND_PRACTICE__csv__BPSC_2027_ALL_PRACTICE_QUESTIONS.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__BPSC_2027_ALL_PRACTICE_QUESTIONS.pdf",
+    "ext": ".pdf",
+    "size": 2183834,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/08_PREDICTION_AND_PRACTICE__csv__ECO_Indian_Economy.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__ECO_Indian_Economy.pdf",
+    "ext": ".pdf",
+    "size": 332882,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/08_PREDICTION_AND_PRACTICE__csv__GEO_Geography_and_Environment.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__GEO_Geography_and_Environment.pdf",
+    "ext": ".pdf",
+    "size": 328811,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/08_PREDICTION_AND_PRACTICE__csv__GMA_General_Mental_Ability.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__GMA_General_Mental_Ability.pdf",
+    "ext": ".pdf",
+    "size": 331123,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/08_PREDICTION_AND_PRACTICE__csv__HIS_Indian_History.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__HIS_Indian_History.pdf",
+    "ext": ".pdf",
+    "size": 330936,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/08_PREDICTION_AND_PRACTICE__csv__POL_Indian_Polity.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__POL_Indian_Polity.pdf",
+    "ext": ".pdf",
+    "size": 332338,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/08_PREDICTION_AND_PRACTICE__csv__SCI_Science_and_Technology.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__SCI_Science_and_Technology.pdf",
+    "ext": ".pdf",
+    "size": 325359,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/08_PREDICTION_AND_PRACTICE__csv__TOP_1000_IMPORTANT_QUESTIONS.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__TOP_1000_IMPORTANT_QUESTIONS.pdf",
+    "ext": ".pdf",
+    "size": 1567372,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/08_PREDICTION_AND_PRACTICE__csv__TOP_500_IMPORTANT_QUESTIONS.pdf",
+    "name": "08_PREDICTION_AND_PRACTICE__csv__TOP_500_IMPORTANT_QUESTIONS.pdf",
+    "ext": ".pdf",
+    "size": 790213,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/10_MAINS_QUESTION_BANK__MAINS_QUESTION_BANK_OCR.pdf",
+    "name": "10_MAINS_QUESTION_BANK__MAINS_QUESTION_BANK_OCR.pdf",
+    "ext": ".pdf",
+    "size": 151109,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/13_OFFICIAL_SOURCES__MISSING_DOCUMENTS.pdf",
+    "name": "13_OFFICIAL_SOURCES__MISSING_DOCUMENTS.pdf",
+    "ext": ".pdf",
+    "size": 23915,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/13_OFFICIAL_SOURCES__OFFICIAL_SOURCE_REGISTER.pdf",
+    "name": "13_OFFICIAL_SOURCES__OFFICIAL_SOURCE_REGISTER.pdf",
+    "ext": ".pdf",
+    "size": 52334,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/BPSC_MOCK_PERFORMANCE_ANALYSIS.pdf",
+    "name": "BPSC_MOCK_PERFORMANCE_ANALYSIS.pdf",
+    "ext": ".pdf",
+    "size": 26206,
+    "category": "Performance Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/BPSC_PRELIMS_STUDY_TRACKER.pdf",
+    "name": "BPSC_PRELIMS_STUDY_TRACKER.pdf",
+    "ext": ".pdf",
+    "size": 28306,
+    "category": "Daily Study Trackers",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/DAILY_STUDY_TRACKER.pdf",
+    "name": "DAILY_STUDY_TRACKER.pdf",
+    "ext": ".pdf",
+    "size": 22755,
+    "category": "Daily Study Trackers",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/FINAL_PDF_BOOKS__PDF_INVENTORY.pdf",
+    "name": "FINAL_PDF_BOOKS__PDF_INVENTORY.pdf",
+    "ext": ".pdf",
+    "size": 173498,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/MAINS_ANSWER_WRITING_TRACKER.pdf",
+    "name": "MAINS_ANSWER_WRITING_TRACKER.pdf",
+    "ext": ".pdf",
+    "size": 22834,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/MCQ_PERFORMANCE_TRACKER.pdf",
+    "name": "MCQ_PERFORMANCE_TRACKER.pdf",
+    "ext": ".pdf",
+    "size": 22765,
+    "category": "Performance Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/MOCK_PERFORMANCE_TRACKER.pdf",
+    "name": "MOCK_PERFORMANCE_TRACKER.pdf",
+    "ext": ".pdf",
+    "size": 22933,
+    "category": "Performance Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/MONTHLY_TARGET_TRACKER.pdf",
+    "name": "MONTHLY_TARGET_TRACKER.pdf",
+    "ext": ".pdf",
+    "size": 22652,
+    "category": "Performance Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/PRELIMS_MAINS_INTEGRATION_MATRIX.pdf",
+    "name": "PRELIMS_MAINS_INTEGRATION_MATRIX.pdf",
+    "ext": ".pdf",
+    "size": 23242,
+    "category": "Syllabus",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/SUBJECT_WISE_PROGRESS.pdf",
+    "name": "SUBJECT_WISE_PROGRESS.pdf",
+    "ext": ".pdf",
+    "size": 22701,
+    "category": "Performance Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/WEAK_TOPIC_TRACKER.pdf",
+    "name": "WEAK_TOPIC_TRACKER.pdf",
+    "ext": ".pdf",
+    "size": 22674,
+    "category": "Performance Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_CSV_PDF/WEEKLY_REVISION_TRACKER.pdf",
+    "name": "WEEKLY_REVISION_TRACKER.pdf",
+    "ext": ".pdf",
+    "size": 22702,
+    "category": "Daily Study Trackers",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/05_TOPIC_WISE_BOOKS__STATUS.pdf",
+    "name": "05_TOPIC_WISE_BOOKS__STATUS.pdf",
+    "ext": ".pdf",
+    "size": 23617,
+    "category": "Subject-wise Question Banks",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/07_TREND_ANALYSIS__STATUS.pdf",
+    "name": "07_TREND_ANALYSIS__STATUS.pdf",
+    "ext": ".pdf",
+    "size": 23679,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/11_MAINS_MODEL_ANSWERS__STATUS.pdf",
+    "name": "11_MAINS_MODEL_ANSWERS__STATUS.pdf",
+    "ext": ".pdf",
+    "size": 23593,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/15_SCRIPTS_AND_LOGS__README.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__README.pdf",
+    "ext": ".pdf",
+    "size": 23429,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/BPSC_90_DAY_MASTER_ROADMAP.pdf",
+    "name": "BPSC_90_DAY_MASTER_ROADMAP.pdf",
+    "ext": ".pdf",
+    "size": 23325,
+    "category": "Study Roadmap – 90 Days",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/BPSC_90_DAY_STUDY_PLAN.pdf",
+    "name": "BPSC_90_DAY_STUDY_PLAN.pdf",
+    "ext": ".pdf",
+    "size": 23175,
+    "category": "Study Roadmap – 90 Days",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/DAILY_STUDY_TIMETABLE.pdf",
+    "name": "DAILY_STUDY_TIMETABLE.pdf",
+    "ext": ".pdf",
+    "size": 22930,
+    "category": "Daily Study Trackers",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/MAINS_ANSWER_WRITING_PRACTICE__ANSWER_FRAMEWORKS.pdf",
+    "name": "MAINS_ANSWER_WRITING_PRACTICE__ANSWER_FRAMEWORKS.pdf",
+    "ext": ".pdf",
+    "size": 23016,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/MAINS_MISSING_AREAS_NOTES__BIHAR_SPECIAL_MODULE.pdf",
+    "name": "MAINS_MISSING_AREAS_NOTES__BIHAR_SPECIAL_MODULE.pdf",
+    "ext": ".pdf",
+    "size": 23423,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/MAINS_MISSING_AREAS_NOTES__CURRENT_AFFAIRS.pdf",
+    "name": "MAINS_MISSING_AREAS_NOTES__CURRENT_AFFAIRS.pdf",
+    "ext": ".pdf",
+    "size": 23525,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/MAINS_MISSING_AREAS_NOTES__CURRENT_AFFAIRS_MODULE.pdf",
+    "name": "MAINS_MISSING_AREAS_NOTES__CURRENT_AFFAIRS_MODULE.pdf",
+    "ext": ".pdf",
+    "size": 23121,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/MAINS_MISSING_AREAS_NOTES__ESSAY.pdf",
+    "name": "MAINS_MISSING_AREAS_NOTES__ESSAY.pdf",
+    "ext": ".pdf",
+    "size": 23292,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/MAINS_MISSING_AREAS_NOTES__GENERAL_HINDI.pdf",
+    "name": "MAINS_MISSING_AREAS_NOTES__GENERAL_HINDI.pdf",
+    "ext": ".pdf",
+    "size": 23427,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/MAINS_MISSING_AREAS_NOTES__GS_PAPER_I.pdf",
+    "name": "MAINS_MISSING_AREAS_NOTES__GS_PAPER_I.pdf",
+    "ext": ".pdf",
+    "size": 23355,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/MAINS_MISSING_AREAS_NOTES__GS_PAPER_II.pdf",
+    "name": "MAINS_MISSING_AREAS_NOTES__GS_PAPER_II.pdf",
+    "ext": ".pdf",
+    "size": 23495,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/MAINS_MISSING_AREAS_NOTES__OPTIONAL_SUBJECT.pdf",
+    "name": "MAINS_MISSING_AREAS_NOTES__OPTIONAL_SUBJECT.pdf",
+    "ext": ".pdf",
+    "size": 23243,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/README.pdf",
+    "name": "README.pdf",
+    "ext": ".pdf",
+    "size": 26023,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/README_PORTAL.pdf",
+    "name": "README_PORTAL.pdf",
+    "ext": ".pdf",
+    "size": 23823,
+    "category": "Quality and Audit Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/SUBJECT_WISE_STUDY_PLAN.pdf",
+    "name": "SUBJECT_WISE_STUDY_PLAN.pdf",
+    "ext": ".pdf",
+    "size": 26153,
+    "category": "Study Roadmap – 90 Days",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_MARKDOWN_PDF/WEEKLY_PERFORMANCE_REPORT_TEMPLATE.pdf",
+    "name": "WEEKLY_PERFORMANCE_REPORT_TEMPLATE.pdf",
+    "ext": ".pdf",
+    "size": 22713,
+    "category": "Performance Reports",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__69th_CCE_Prelims_GS_raw_text_layer__v2.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__69th_CCE_Prelims_GS_raw_text_layer__v2.pdf",
+    "ext": ".pdf",
+    "size": 158601,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__66th_CCE_Prelims_GS_OCR__v2.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__66th_CCE_Prelims_GS_OCR__v2.pdf",
+    "ext": ".pdf",
+    "size": 146553,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__67th_CCE_Prelims_GS_OCR__v2.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__67th_CCE_Prelims_GS_OCR__v2.pdf",
+    "ext": ".pdf",
+    "size": 149573,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__67th_CCE_Prelims_RE_EXAM_GS_OCR__v2.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__67th_CCE_Prelims_RE_EXAM_GS_OCR__v2.pdf",
+    "ext": ".pdf",
+    "size": 155164,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__68th_CCE_Prelims_GS_OCR__v2.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__68th_CCE_Prelims_GS_OCR__v2.pdf",
+    "ext": ".pdf",
+    "size": 154790,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__69th_CCE_Prelims_GS_OCR__v2.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__69th_CCE_Prelims_GS_OCR__v2.pdf",
+    "ext": ".pdf",
+    "size": 181047,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__70th_CCE_Prelims_04_01_2025_GS_OCR__v2.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__70th_CCE_Prelims_04_01_2025_GS_OCR__v2.pdf",
+    "ext": ".pdf",
+    "size": 139528,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__70th_CCE_Prelims_13_12_2024_GS_OCR__v2.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__70th_CCE_Prelims_13_12_2024_GS_OCR__v2.pdf",
+    "ext": ".pdf",
+    "size": 151898,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__71st_CCE_Prelims_GS_OCR__v2.pdf",
+    "name": "03_VERIFIED_PRELIMS_PYQ__OCR_TEXT__71st_CCE_Prelims_GS_OCR__v2.pdf",
+    "ext": ".pdf",
+    "size": 154765,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/10_MAINS_QUESTION_BANK__ocr_text__70th_Mains_Essay_OCR__v2.pdf",
+    "name": "10_MAINS_QUESTION_BANK__ocr_text__70th_Mains_Essay_OCR__v2.pdf",
+    "ext": ".pdf",
+    "size": 34432,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/10_MAINS_QUESTION_BANK__ocr_text__70th_Mains_GS1_OCR__v2.pdf",
+    "name": "10_MAINS_QUESTION_BANK__ocr_text__70th_Mains_GS1_OCR__v2.pdf",
+    "ext": ".pdf",
+    "size": 53539,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/10_MAINS_QUESTION_BANK__ocr_text__70th_Mains_GS2_OCR__v2.pdf",
+    "name": "10_MAINS_QUESTION_BANK__ocr_text__70th_Mains_GS2_OCR__v2.pdf",
+    "ext": ".pdf",
+    "size": 43588,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/10_MAINS_QUESTION_BANK__ocr_text__70th_Mains_General_Hindi_OCR__v2.pdf",
+    "name": "10_MAINS_QUESTION_BANK__ocr_text__70th_Mains_General_Hindi_OCR__v2.pdf",
+    "ext": ".pdf",
+    "size": 36416,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/10_MAINS_QUESTION_BANK__ocr_text__71st_Mains_Essay_OCR__v2.pdf",
+    "name": "10_MAINS_QUESTION_BANK__ocr_text__71st_Mains_Essay_OCR__v2.pdf",
+    "ext": ".pdf",
+    "size": 34710,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/10_MAINS_QUESTION_BANK__ocr_text__71st_Mains_GS1_OCR__v2.pdf",
+    "name": "10_MAINS_QUESTION_BANK__ocr_text__71st_Mains_GS1_OCR__v2.pdf",
+    "ext": ".pdf",
+    "size": 51861,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/10_MAINS_QUESTION_BANK__ocr_text__71st_Mains_GS2_OCR__v2.pdf",
+    "name": "10_MAINS_QUESTION_BANK__ocr_text__71st_Mains_GS2_OCR__v2.pdf",
+    "ext": ".pdf",
+    "size": 46208,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/10_MAINS_QUESTION_BANK__ocr_text__71st_Mains_General_Hindi_OCR__v2.pdf",
+    "name": "10_MAINS_QUESTION_BANK__ocr_text__71st_Mains_General_Hindi_OCR__v2.pdf",
+    "ext": ".pdf",
+    "size": 35747,
+    "category": "Official Mains PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__bihar_special_2__v2.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__bihar_special_2__v2.pdf",
+    "ext": ".pdf",
+    "size": 23118,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__bihar_special__v2.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__bihar_special__v2.pdf",
+    "ext": ".pdf",
+    "size": 45792,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__economy_2__v2.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__economy_2__v2.pdf",
+    "ext": ".pdf",
+    "size": 25857,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__economy__v2.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__economy__v2.pdf",
+    "ext": ".pdf",
+    "size": 45699,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__geography_env_2__v2.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__geography_env_2__v2.pdf",
+    "ext": ".pdf",
+    "size": 25183,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__geography_env__v2.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__geography_env__v2.pdf",
+    "ext": ".pdf",
+    "size": 42364,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__history__v2.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__history__v2.pdf",
+    "ext": ".pdf",
+    "size": 50019,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__mental_ability__v2.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__mental_ability__v2.pdf",
+    "ext": ".pdf",
+    "size": 41782,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__polity__v2.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__polity__v2.pdf",
+    "ext": ".pdf",
+    "size": 48184,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__science_tech_2__v2.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__science_tech_2__v2.pdf",
+    "ext": ".pdf",
+    "size": 22709,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "14_QUALITY_REPORTS/CONVERTED_TEXT_PDF/15_SCRIPTS_AND_LOGS__data__extra__science_tech__v2.pdf",
+    "name": "15_SCRIPTS_AND_LOGS__data__extra__science_tech__v2.pdf",
+    "ext": ".pdf",
+    "size": 42342,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/README.md",
+    "name": "README.md",
+    "ext": ".md",
+    "size": 741,
+    "category": "Quality and Audit Reports",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/books2.py",
+    "name": "books2.py",
+    "ext": ".py",
+    "size": 95078,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/build.py",
+    "name": "build.py",
+    "ext": ".py",
+    "size": 24848,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/__init__.py",
+    "name": "__init__.py",
+    "ext": ".py",
+    "size": 1686,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/bihar_special.py",
+    "name": "bihar_special.py",
+    "ext": ".py",
+    "size": 15682,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/economy.py",
+    "name": "economy.py",
+    "ext": ".py",
+    "size": 16593,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/extra/__init__.py",
+    "name": "__init__.py",
+    "ext": ".py",
+    "size": 1686,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/extra/bihar_special.txt",
+    "name": "bihar_special.txt",
+    "ext": ".txt",
+    "size": 35684,
+    "category": "Practice Questions",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/extra/bihar_special_2.txt",
+    "name": "bihar_special_2.txt",
+    "ext": ".txt",
+    "size": 831,
+    "category": "Practice Questions",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/extra/economy.txt",
+    "name": "economy.txt",
+    "ext": ".txt",
+    "size": 34918,
+    "category": "Practice Questions",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/extra/economy_2.txt",
+    "name": "economy_2.txt",
+    "ext": ".txt",
+    "size": 5021,
+    "category": "Practice Questions",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/extra/geography_env.txt",
+    "name": "geography_env.txt",
+    "ext": ".txt",
+    "size": 30938,
+    "category": "Practice Questions",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/extra/geography_env_2.txt",
+    "name": "geography_env_2.txt",
+    "ext": ".txt",
+    "size": 4488,
+    "category": "Practice Questions",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/extra/history.txt",
+    "name": "history.txt",
+    "ext": ".txt",
+    "size": 42398,
+    "category": "Practice Questions",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/extra/mental_ability.txt",
+    "name": "mental_ability.txt",
+    "ext": ".txt",
+    "size": 45041,
+    "category": "Practice Questions",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/extra/polity.txt",
+    "name": "polity.txt",
+    "ext": ".txt",
+    "size": 42911,
+    "category": "Practice Questions",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/extra/science_tech.txt",
+    "name": "science_tech.txt",
+    "ext": ".txt",
+    "size": 31485,
+    "category": "Practice Questions",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/extra/science_tech_2.txt",
+    "name": "science_tech_2.txt",
+    "ext": ".txt",
+    "size": 313,
+    "category": "Practice Questions",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/geography_env.py",
+    "name": "geography_env.py",
+    "ext": ".py",
+    "size": 15190,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/history.py",
+    "name": "history.py",
+    "ext": ".py",
+    "size": 16589,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/mental_ability.py",
+    "name": "mental_ability.py",
+    "ext": ".py",
+    "size": 12449,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/polity.py",
+    "name": "polity.py",
+    "ext": ".py",
+    "size": 17047,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/science_tech.py",
+    "name": "science_tech.py",
+    "ext": ".py",
+    "size": 13924,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/data/sources.py",
+    "name": "sources.py",
+    "ext": ".py",
+    "size": 13464,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/excel.py",
+    "name": "excel.py",
+    "ext": ".py",
+    "size": 33242,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/finalize.py",
+    "name": "finalize.py",
+    "ext": ".py",
+    "size": 51999,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/gen_mental.py",
+    "name": "gen_mental.py",
+    "ext": ".py",
+    "size": 8546,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/ocr/ocr.js",
+    "name": "ocr.js",
+    "ext": ".js",
+    "size": 1746,
+    "category": "All Files",
+    "type": "Data/Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/ocr/prep.py",
+    "name": "prep.py",
+    "ext": ".py",
+    "size": 2749,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/ocr/prep_mains.py",
+    "name": "prep_mains.py",
+    "ext": ".py",
+    "size": 1653,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/ocr_ingest.py",
+    "name": "ocr_ingest.py",
+    "ext": ".py",
+    "size": 18440,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "15_SCRIPTS_AND_LOGS/pdfkit.py",
+    "name": "pdfkit.py",
+    "ext": ".py",
+    "size": 6885,
+    "category": "All Files",
+    "type": "Script"
+  },
+  {
+    "path": "16_EXCEL_DASHBOARD/BPSC_2027_MASTER_TRACKER.xlsx",
+    "name": "BPSC_2027_MASTER_TRACKER.xlsx",
+    "ext": ".xlsx",
+    "size": 733057,
+    "category": "Excel Trackers",
+    "type": "Excel"
+  },
+  {
+    "path": "90_DAY_PROGRESS_DASHBOARD.xlsx",
+    "name": "90_DAY_PROGRESS_DASHBOARD.xlsx",
+    "ext": ".xlsx",
+    "size": 9354,
+    "category": "Excel Trackers",
+    "type": "Excel"
+  },
+  {
+    "path": "BPSC_2027_FINAL_PDF_BOOKS.zip",
+    "name": "BPSC_2027_FINAL_PDF_BOOKS.zip",
+    "ext": ".zip",
+    "size": 5883147,
+    "category": "Backups and ZIP Packages",
+    "type": "ZIP"
+  },
+  {
+    "path": "BPSC_2027_PROJECT_PROGRESS.xlsx",
+    "name": "BPSC_2027_PROJECT_PROGRESS.xlsx",
+    "ext": ".xlsx",
+    "size": 6150,
+    "category": "Excel Trackers",
+    "type": "Excel"
+  },
+  {
+    "path": "BPSC_90_DAY_MASTER_ROADMAP.md",
+    "name": "BPSC_90_DAY_MASTER_ROADMAP.md",
+    "ext": ".md",
+    "size": 961,
+    "category": "Study Roadmap – 90 Days",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "BPSC_90_DAY_STUDY_PLAN.md",
+    "name": "BPSC_90_DAY_STUDY_PLAN.md",
+    "ext": ".md",
+    "size": 709,
+    "category": "Study Roadmap – 90 Days",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "BPSC_MOCK_PERFORMANCE_ANALYSIS.csv",
+    "name": "BPSC_MOCK_PERFORMANCE_ANALYSIS.csv",
+    "ext": ".csv",
+    "size": 1388,
+    "category": "Performance Reports",
+    "type": "CSV"
+  },
+  {
+    "path": "BPSC_PRELIMS_STUDY_TRACKER.csv",
+    "name": "BPSC_PRELIMS_STUDY_TRACKER.csv",
+    "ext": ".csv",
+    "size": 3135,
+    "category": "Daily Study Trackers",
+    "type": "CSV"
+  },
+  {
+    "path": "DAILY_STUDY_TIMETABLE.md",
+    "name": "DAILY_STUDY_TIMETABLE.md",
+    "ext": ".md",
+    "size": 550,
+    "category": "Daily Study Trackers",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "DAILY_STUDY_TRACKER.csv",
+    "name": "DAILY_STUDY_TRACKER.csv",
+    "ext": ".csv",
+    "size": 59,
+    "category": "Daily Study Trackers",
+    "type": "CSV"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/00_BPSC_2027_FINAL_PDF_DELIVERY_REPORT.pdf",
+    "name": "00_BPSC_2027_FINAL_PDF_DELIVERY_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 24036,
+    "category": "All Files",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/01_OFFICIAL_YEAR_WISE_PYQ/01_66th_BPSC_Prelims_PYQ.pdf",
+    "name": "01_66th_BPSC_Prelims_PYQ.pdf",
+    "ext": ".pdf",
+    "size": 145103,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/01_OFFICIAL_YEAR_WISE_PYQ/02_67th_BPSC_Prelims_PYQ.pdf",
+    "name": "02_67th_BPSC_Prelims_PYQ.pdf",
+    "ext": ".pdf",
+    "size": 145280,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/01_OFFICIAL_YEAR_WISE_PYQ/03_67th_BPSC_Prelims_ReExam_PYQ.pdf",
+    "name": "03_67th_BPSC_Prelims_ReExam_PYQ.pdf",
+    "ext": ".pdf",
+    "size": 151191,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/01_OFFICIAL_YEAR_WISE_PYQ/04_68th_BPSC_Prelims_PYQ.pdf",
+    "name": "04_68th_BPSC_Prelims_PYQ.pdf",
+    "ext": ".pdf",
+    "size": 154250,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/01_OFFICIAL_YEAR_WISE_PYQ/05_69th_BPSC_Prelims_PYQ.pdf",
+    "name": "05_69th_BPSC_Prelims_PYQ.pdf",
+    "ext": ".pdf",
+    "size": 161992,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/01_OFFICIAL_YEAR_WISE_PYQ/06_70th_BPSC_Prelims_PYQ_Sitting1.pdf",
+    "name": "06_70th_BPSC_Prelims_PYQ_Sitting1.pdf",
+    "ext": ".pdf",
+    "size": 138628,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/01_OFFICIAL_YEAR_WISE_PYQ/07_70th_BPSC_Prelims_PYQ_Sitting2.pdf",
+    "name": "07_70th_BPSC_Prelims_PYQ_Sitting2.pdf",
+    "ext": ".pdf",
+    "size": 153968,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/01_OFFICIAL_YEAR_WISE_PYQ/08_71st_BPSC_Prelims_PYQ.pdf",
+    "name": "08_71st_BPSC_Prelims_PYQ.pdf",
+    "ext": ".pdf",
+    "size": 196788,
+    "category": "Official Prelims PYQs",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/BIH_Bihar_Special_PYQ.pdf",
+    "name": "BIH_Bihar_Special_PYQ.pdf",
+    "ext": ".pdf",
+    "size": 200865,
+    "category": "Subject-wise Question Banks",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/ECO_Indian_Economy_PYQ.pdf",
+    "name": "ECO_Indian_Economy_PYQ.pdf",
+    "ext": ".pdf",
+    "size": 318473,
+    "category": "Subject-wise Question Banks",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/ENV_Environment_and_Ecology_PYQ.pdf",
+    "name": "ENV_Environment_and_Ecology_PYQ.pdf",
+    "ext": ".pdf",
+    "size": 81163,
+    "category": "Subject-wise Question Banks",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/GEO_Geography_PYQ.pdf",
+    "name": "GEO_Geography_PYQ.pdf",
+    "ext": ".pdf",
+    "size": 118680,
+    "category": "Subject-wise Question Banks",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/GMA_Mental_Ability_PYQ.pdf",
+    "name": "GMA_Mental_Ability_PYQ.pdf",
+    "ext": ".pdf",
+    "size": 159095,
+    "category": "Subject-wise Question Banks",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/GSC_General_Science_PYQ.pdf",
+    "name": "GSC_General_Science_PYQ.pdf",
+    "ext": ".pdf",
+    "size": 130107,
+    "category": "Subject-wise Question Banks",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/HIS_History_PYQ.pdf",
+    "name": "HIS_History_PYQ.pdf",
+    "ext": ".pdf",
+    "size": 126598,
+    "category": "Subject-wise Question Banks",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/POL_Indian_Polity_PYQ.pdf",
+    "name": "POL_Indian_Polity_PYQ.pdf",
+    "ext": ".pdf",
+    "size": 154178,
+    "category": "Subject-wise Question Banks",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/02_SUBJECT_WISE_PYQ/SCT_Science_and_Technology_PYQ.pdf",
+    "name": "SCT_Science_and_Technology_PYQ.pdf",
+    "ext": ".pdf",
+    "size": 61562,
+    "category": "Subject-wise Question Banks",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/03_BPSC_2027_PREDICTIONS/BPSC_2027_EXPECTED_AND_PREDICTED_QUESTIONS.pdf",
+    "name": "BPSC_2027_EXPECTED_AND_PREDICTED_QUESTIONS.pdf",
+    "ext": ".pdf",
+    "size": 447468,
+    "category": "AI Prediction Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/04_PRACTICE_QUESTION_BANK/BPSC_2027_PRACTICE_QUESTION_BANK_1400_QUESTIONS.pdf",
+    "name": "BPSC_2027_PRACTICE_QUESTION_BANK_1400_QUESTIONS.pdf",
+    "ext": ".pdf",
+    "size": 636624,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/05_TOP_500_TOP_1000/BPSC_2027_TOP_1000_IMPORTANT_QUESTIONS.pdf",
+    "name": "BPSC_2027_TOP_1000_IMPORTANT_QUESTIONS.pdf",
+    "ext": ".pdf",
+    "size": 422406,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/05_TOP_500_TOP_1000/BPSC_2027_TOP_500_IMPORTANT_QUESTIONS.pdf",
+    "name": "BPSC_2027_TOP_500_IMPORTANT_QUESTIONS.pdf",
+    "ext": ".pdf",
+    "size": 215661,
+    "category": "Practice Questions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_01_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_01_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42752,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_02_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_02_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42628,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_03_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_03_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42582,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_04_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_04_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42204,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_05_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_05_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42370,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_06_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_06_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42608,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_07_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_07_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42567,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_08_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_08_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42529,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_09_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_09_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42442,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_10_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_10_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42950,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_11_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_11_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42472,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_12_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_12_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42754,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_13_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_13_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42222,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_14_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_14_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 41887,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_15_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_15_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42780,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_16_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_16_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42664,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_17_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_17_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42432,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_18_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_18_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 41850,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_19_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_19_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42756,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/06_FULL_LENGTH_MOCK_TESTS/Mock_Test_20_QUESTION_PAPER.pdf",
+    "name": "Mock_Test_20_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 42437,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/07_SECTIONAL_TESTS/SECTIONAL_BIH_QUESTION_PAPER.pdf",
+    "name": "SECTIONAL_BIH_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 9581,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/07_SECTIONAL_TESTS/SECTIONAL_ECO_QUESTION_PAPER.pdf",
+    "name": "SECTIONAL_ECO_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 9957,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/07_SECTIONAL_TESTS/SECTIONAL_GEO_QUESTION_PAPER.pdf",
+    "name": "SECTIONAL_GEO_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 9749,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/07_SECTIONAL_TESTS/SECTIONAL_GMA_QUESTION_PAPER.pdf",
+    "name": "SECTIONAL_GMA_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 9124,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/07_SECTIONAL_TESTS/SECTIONAL_HIS_QUESTION_PAPER.pdf",
+    "name": "SECTIONAL_HIS_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 9695,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/07_SECTIONAL_TESTS/SECTIONAL_POL_QUESTION_PAPER.pdf",
+    "name": "SECTIONAL_POL_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 9719,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/07_SECTIONAL_TESTS/SECTIONAL_SCI_QUESTION_PAPER.pdf",
+    "name": "SECTIONAL_SCI_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 9353,
+    "category": "Mock Tests",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/08_SUBJECT_WISE_NOTES/BPSC_2027_Bihar_Special_Notes.pdf",
+    "name": "BPSC_2027_Bihar_Special_Notes.pdf",
+    "ext": ".pdf",
+    "size": 72867,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/08_SUBJECT_WISE_NOTES/BPSC_2027_Economy_Notes.pdf",
+    "name": "BPSC_2027_Economy_Notes.pdf",
+    "ext": ".pdf",
+    "size": 69680,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/08_SUBJECT_WISE_NOTES/BPSC_2027_Environment_Notes.pdf",
+    "name": "BPSC_2027_Environment_Notes.pdf",
+    "ext": ".pdf",
+    "size": 36181,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/08_SUBJECT_WISE_NOTES/BPSC_2027_Geography_Notes.pdf",
+    "name": "BPSC_2027_Geography_Notes.pdf",
+    "ext": ".pdf",
+    "size": 38463,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/08_SUBJECT_WISE_NOTES/BPSC_2027_History_Notes.pdf",
+    "name": "BPSC_2027_History_Notes.pdf",
+    "ext": ".pdf",
+    "size": 63092,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/08_SUBJECT_WISE_NOTES/BPSC_2027_Polity_Notes.pdf",
+    "name": "BPSC_2027_Polity_Notes.pdf",
+    "ext": ".pdf",
+    "size": 73147,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/08_SUBJECT_WISE_NOTES/BPSC_2027_Science_and_Technology_Notes.pdf",
+    "name": "BPSC_2027_Science_and_Technology_Notes.pdf",
+    "ext": ".pdf",
+    "size": 54621,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/09_BIHAR_SPECIAL/BPSC_2027_BIHAR_SPECIAL_COMPLETE_BOOK.pdf",
+    "name": "BPSC_2027_BIHAR_SPECIAL_COMPLETE_BOOK.pdf",
+    "ext": ".pdf",
+    "size": 233473,
+    "category": "Bihar Special",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/10_MAINS_QUESTION_ANSWERS/ESSAY_MODEL_ANSWERS.pdf",
+    "name": "ESSAY_MODEL_ANSWERS.pdf",
+    "ext": ".pdf",
+    "size": 68604,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/10_MAINS_QUESTION_ANSWERS/ESSAY_QUESTION_PAPER.pdf",
+    "name": "ESSAY_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 45374,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/10_MAINS_QUESTION_ANSWERS/GS1_MODEL_ANSWERS.pdf",
+    "name": "GS1_MODEL_ANSWERS.pdf",
+    "ext": ".pdf",
+    "size": 53914,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/10_MAINS_QUESTION_ANSWERS/GS1_QUESTION_PAPER.pdf",
+    "name": "GS1_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 60510,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/10_MAINS_QUESTION_ANSWERS/GS2_MODEL_ANSWERS.pdf",
+    "name": "GS2_MODEL_ANSWERS.pdf",
+    "ext": ".pdf",
+    "size": 40057,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/10_MAINS_QUESTION_ANSWERS/GS2_QUESTION_PAPER.pdf",
+    "name": "GS2_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 59122,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/10_MAINS_QUESTION_ANSWERS/HINDI_MODEL_ANSWERS.pdf",
+    "name": "HINDI_MODEL_ANSWERS.pdf",
+    "ext": ".pdf",
+    "size": 61923,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/10_MAINS_QUESTION_ANSWERS/HINDI_QUESTION_PAPER.pdf",
+    "name": "HINDI_QUESTION_PAPER.pdf",
+    "ext": ".pdf",
+    "size": 45193,
+    "category": "Mains Answer Writing",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/11_LAST_MINUTE_REVISION/BPSC_2027_LAST_15_DAYS_REVISION.pdf",
+    "name": "BPSC_2027_LAST_15_DAYS_REVISION.pdf",
+    "ext": ".pdf",
+    "size": 20169,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/11_LAST_MINUTE_REVISION/BPSC_2027_LAST_30_DAYS_REVISION.pdf",
+    "name": "BPSC_2027_LAST_30_DAYS_REVISION.pdf",
+    "ext": ".pdf",
+    "size": 27991,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/11_LAST_MINUTE_REVISION/BPSC_2027_LAST_7_DAYS_REVISION.pdf",
+    "name": "BPSC_2027_LAST_7_DAYS_REVISION.pdf",
+    "ext": ".pdf",
+    "size": 16585,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/11_LAST_MINUTE_REVISION/BPSC_2027_ONE_DAY_REVISION.pdf",
+    "name": "BPSC_2027_ONE_DAY_REVISION.pdf",
+    "ext": ".pdf",
+    "size": 14377,
+    "category": "Revision Notes",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/71ST_OFFICIAL_ANSWER_KEY_SET_E.pdf",
+    "name": "71ST_OFFICIAL_ANSWER_KEY_SET_E.pdf",
+    "ext": ".pdf",
+    "size": 9409,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_01_ANSWER_KEY.pdf",
+    "name": "Mock_Test_01_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12389,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_01_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_01_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 72358,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_02_ANSWER_KEY.pdf",
+    "name": "Mock_Test_02_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12394,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_02_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_02_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 71714,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_03_ANSWER_KEY.pdf",
+    "name": "Mock_Test_03_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12415,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_03_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_03_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 72305,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_04_ANSWER_KEY.pdf",
+    "name": "Mock_Test_04_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12498,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_04_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_04_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 71703,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_05_ANSWER_KEY.pdf",
+    "name": "Mock_Test_05_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12355,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_05_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_05_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 71626,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_06_ANSWER_KEY.pdf",
+    "name": "Mock_Test_06_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12426,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_06_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_06_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 72971,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_07_ANSWER_KEY.pdf",
+    "name": "Mock_Test_07_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12392,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_07_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_07_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 71857,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_08_ANSWER_KEY.pdf",
+    "name": "Mock_Test_08_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12418,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_08_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_08_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 71691,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_09_ANSWER_KEY.pdf",
+    "name": "Mock_Test_09_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12382,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_09_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_09_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 71718,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_10_ANSWER_KEY.pdf",
+    "name": "Mock_Test_10_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12482,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_10_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_10_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 72543,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_11_ANSWER_KEY.pdf",
+    "name": "Mock_Test_11_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12477,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_11_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_11_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 71892,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_12_ANSWER_KEY.pdf",
+    "name": "Mock_Test_12_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12420,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_12_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_12_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 71929,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_13_ANSWER_KEY.pdf",
+    "name": "Mock_Test_13_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12438,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_13_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_13_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 71929,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_14_ANSWER_KEY.pdf",
+    "name": "Mock_Test_14_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12398,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_14_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_14_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 71208,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_15_ANSWER_KEY.pdf",
+    "name": "Mock_Test_15_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12495,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_15_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_15_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 72512,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_16_ANSWER_KEY.pdf",
+    "name": "Mock_Test_16_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12438,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_16_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_16_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 72391,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_17_ANSWER_KEY.pdf",
+    "name": "Mock_Test_17_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12474,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_17_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_17_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 71891,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_18_ANSWER_KEY.pdf",
+    "name": "Mock_Test_18_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12429,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_18_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_18_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 71054,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_19_ANSWER_KEY.pdf",
+    "name": "Mock_Test_19_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12430,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_19_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_19_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 72266,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_20_ANSWER_KEY.pdf",
+    "name": "Mock_Test_20_ANSWER_KEY.pdf",
+    "ext": ".pdf",
+    "size": 12371,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/Mock_Test_20_DETAILED_SOLUTIONS.pdf",
+    "name": "Mock_Test_20_DETAILED_SOLUTIONS.pdf",
+    "ext": ".pdf",
+    "size": 71679,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/SECTIONAL_BIH_ANSWER_KEY_AND_EXPLANATIONS.pdf",
+    "name": "SECTIONAL_BIH_ANSWER_KEY_AND_EXPLANATIONS.pdf",
+    "ext": ".pdf",
+    "size": 15749,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/SECTIONAL_ECO_ANSWER_KEY_AND_EXPLANATIONS.pdf",
+    "name": "SECTIONAL_ECO_ANSWER_KEY_AND_EXPLANATIONS.pdf",
+    "ext": ".pdf",
+    "size": 16214,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/SECTIONAL_GEO_ANSWER_KEY_AND_EXPLANATIONS.pdf",
+    "name": "SECTIONAL_GEO_ANSWER_KEY_AND_EXPLANATIONS.pdf",
+    "ext": ".pdf",
+    "size": 16001,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/SECTIONAL_GMA_ANSWER_KEY_AND_EXPLANATIONS.pdf",
+    "name": "SECTIONAL_GMA_ANSWER_KEY_AND_EXPLANATIONS.pdf",
+    "ext": ".pdf",
+    "size": 14387,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/SECTIONAL_HIS_ANSWER_KEY_AND_EXPLANATIONS.pdf",
+    "name": "SECTIONAL_HIS_ANSWER_KEY_AND_EXPLANATIONS.pdf",
+    "ext": ".pdf",
+    "size": 15641,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/SECTIONAL_POL_ANSWER_KEY_AND_EXPLANATIONS.pdf",
+    "name": "SECTIONAL_POL_ANSWER_KEY_AND_EXPLANATIONS.pdf",
+    "ext": ".pdf",
+    "size": 15946,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/12_ANSWER_KEYS_AND_SOLUTIONS/SECTIONAL_SCI_ANSWER_KEY_AND_EXPLANATIONS.pdf",
+    "name": "SECTIONAL_SCI_ANSWER_KEY_AND_EXPLANATIONS.pdf",
+    "ext": ".pdf",
+    "size": 15049,
+    "category": "Answer Keys and Solutions",
+    "type": "PDF"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/PDF_INVENTORY.csv",
+    "name": "PDF_INVENTORY.csv",
+    "ext": ".csv",
+    "size": 27330,
+    "category": "Quality and Audit Reports",
+    "type": "CSV"
+  },
+  {
+    "path": "FINAL_PDF_BOOKS/VERIFICATION_AND_QA_REPORT.pdf",
+    "name": "VERIFICATION_AND_QA_REPORT.pdf",
+    "ext": ".pdf",
+    "size": 15251,
+    "category": "All Files",
+    "type": "PDF"
+  },
+  {
+    "path": "MAINS_ANSWER_WRITING_PRACTICE/ANSWER_FRAMEWORKS.md",
+    "name": "ANSWER_FRAMEWORKS.md",
+    "ext": ".md",
+    "size": 617,
+    "category": "Mains Answer Writing",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "MAINS_ANSWER_WRITING_TRACKER.csv",
+    "name": "MAINS_ANSWER_WRITING_TRACKER.csv",
+    "ext": ".csv",
+    "size": 82,
+    "category": "Mains Answer Writing",
+    "type": "CSV"
+  },
+  {
+    "path": "MAINS_MISSING_AREAS_NOTES/BIHAR_SPECIAL_MODULE.md",
+    "name": "BIHAR_SPECIAL_MODULE.md",
+    "ext": ".md",
+    "size": 958,
+    "category": "Mains Answer Writing",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "MAINS_MISSING_AREAS_NOTES/CURRENT_AFFAIRS.md",
+    "name": "CURRENT_AFFAIRS.md",
+    "ext": ".md",
+    "size": 1148,
+    "category": "Mains Answer Writing",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "MAINS_MISSING_AREAS_NOTES/CURRENT_AFFAIRS_MODULE.md",
+    "name": "CURRENT_AFFAIRS_MODULE.md",
+    "ext": ".md",
+    "size": 616,
+    "category": "Mains Answer Writing",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "MAINS_MISSING_AREAS_NOTES/ESSAY.md",
+    "name": "ESSAY.md",
+    "ext": ".md",
+    "size": 807,
+    "category": "Mains Answer Writing",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "MAINS_MISSING_AREAS_NOTES/GENERAL_HINDI.md",
+    "name": "GENERAL_HINDI.md",
+    "ext": ".md",
+    "size": 960,
+    "category": "Mains Answer Writing",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "MAINS_MISSING_AREAS_NOTES/GS_PAPER_I.md",
+    "name": "GS_PAPER_I.md",
+    "ext": ".md",
+    "size": 899,
+    "category": "Mains Answer Writing",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "MAINS_MISSING_AREAS_NOTES/GS_PAPER_II.md",
+    "name": "GS_PAPER_II.md",
+    "ext": ".md",
+    "size": 1062,
+    "category": "Mains Answer Writing",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "MAINS_MISSING_AREAS_NOTES/OPTIONAL_SUBJECT.md",
+    "name": "OPTIONAL_SUBJECT.md",
+    "ext": ".md",
+    "size": 755,
+    "category": "Mains Answer Writing",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "MCQ_PERFORMANCE_TRACKER.csv",
+    "name": "MCQ_PERFORMANCE_TRACKER.csv",
+    "ext": ".csv",
+    "size": 63,
+    "category": "Performance Reports",
+    "type": "CSV"
+  },
+  {
+    "path": "MOCK_PERFORMANCE_TRACKER.csv",
+    "name": "MOCK_PERFORMANCE_TRACKER.csv",
+    "ext": ".csv",
+    "size": 124,
+    "category": "Performance Reports",
+    "type": "CSV"
+  },
+  {
+    "path": "MONTHLY_TARGET_TRACKER.csv",
+    "name": "MONTHLY_TARGET_TRACKER.csv",
+    "ext": ".csv",
+    "size": 29,
+    "category": "Performance Reports",
+    "type": "CSV"
+  },
+  {
+    "path": "PRELIMS_MAINS_INTEGRATION_MATRIX.csv",
+    "name": "PRELIMS_MAINS_INTEGRATION_MATRIX.csv",
+    "ext": ".csv",
+    "size": 384,
+    "category": "Syllabus",
+    "type": "CSV"
+  },
+  {
+    "path": "README.md",
+    "name": "README.md",
+    "ext": ".md",
+    "size": 3385,
+    "category": "Quality and Audit Reports",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "README_PORTAL.md",
+    "name": "README_PORTAL.md",
+    "ext": ".md",
+    "size": 1175,
+    "category": "Quality and Audit Reports",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "SUBJECT_WISE_PROGRESS.csv",
+    "name": "SUBJECT_WISE_PROGRESS.csv",
+    "ext": ".csv",
+    "size": 58,
+    "category": "Performance Reports",
+    "type": "CSV"
+  },
+  {
+    "path": "SUBJECT_WISE_STUDY_PLAN.md",
+    "name": "SUBJECT_WISE_STUDY_PLAN.md",
+    "ext": ".md",
+    "size": 5024,
+    "category": "Study Roadmap – 90 Days",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "WEAK_TOPIC_TRACKER.csv",
+    "name": "WEAK_TOPIC_TRACKER.csv",
+    "ext": ".csv",
+    "size": 38,
+    "category": "Performance Reports",
+    "type": "CSV"
+  },
+  {
+    "path": "WEEKLY_PERFORMANCE_REPORT_TEMPLATE.md",
+    "name": "WEEKLY_PERFORMANCE_REPORT_TEMPLATE.md",
+    "ext": ".md",
+    "size": 213,
+    "category": "Performance Reports",
+    "type": "Text/Markdown"
+  },
+  {
+    "path": "WEEKLY_REVISION_TRACKER.csv",
+    "name": "WEEKLY_REVISION_TRACKER.csv",
+    "ext": ".csv",
+    "size": 46,
+    "category": "Daily Study Trackers",
+    "type": "CSV"
+  }
 ]
